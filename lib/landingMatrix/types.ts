@@ -32,6 +32,8 @@ export type MatrixPage = {
   /** Same config the six hand-written landers use. `projectSlugs` must be set: the real jobs that prove this cell. */
   config: PaidSearchPageConfig
   /** Unique paragraphs for this cell only (e.g. how ceiling panels are fixed in a restaurant). 80+ words in total. */
+  /** Heading above the intro. Defaults to a generic one. */
+  introTitle?: string
   intro?: string[]
   /** Real numbers from real jobs. */
   facts?: MatrixFact[]

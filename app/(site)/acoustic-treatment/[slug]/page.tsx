@@ -69,7 +69,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
         {...data}
         relatedLinks={SPACE_LINKS_BY_SERVICE[space.serviceKey]}
         estimator={space.estimatorSpace ? <PriceEstimator defaultSpace={space.estimatorSpace} compact id="estimator" /> : undefined}
-        intro={page.intro?.length ? { title: `How ${solution.noun} work in a ${space.noun}`, paragraphs: page.intro } : undefined}
+        intro={page.intro?.length ? { title: page.introTitle ?? 'How it works on a real job', paragraphs: page.intro } : undefined}
         facts={page.facts}
         related={related}
         hideProjectLocation
