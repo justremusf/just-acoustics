@@ -1,4 +1,124 @@
 import type { MatrixPage } from './types'
 
-// No pages yet. Add entries here (see docs/MATRIX-LANDERS.md).
-export const PAGES: MatrixPage[] = []
+export const PAGES: MatrixPage[] = [
+  {
+    slug: 'acoustic-panels-for-classrooms',
+    solution: 'wall-panels',
+    space: 'schools',
+    status: 'live',
+    metaTitle: 'Acoustic Panels for Classrooms in Singapore',
+    metaDescription: 'Acoustic panels for classrooms and tuition rooms. Upright wall panels so students hear the teacher. Fitted around your lessons. Free quote in 1 hour.',
+    primaryKeyword: 'acoustic panels for classrooms',
+    config: {
+      eyebrow: 'Wall panels for classrooms',
+      title: 'Acoustic panels for classrooms: students hear the teacher, the teacher stops shouting.',
+      summary: 'Upright acoustic panels on the walls of Singapore classrooms, tuition rooms and learning centres take out the echo. Fitted around your lessons, often with no drilling.',
+      projectCategory: 'schools',
+      // Wall-panel jobs in teaching rooms. Written case studies first.
+      projectSlugs: ['home-tuition-room', 'drone-centre-grantral-mall', 'the-nuggets-academy', 'vibratone-academy', 'bhaskars-arts-academy'],
+      spaceLabel: 'classroom',
+      whatsappText: 'Hi Just Acoustics, I would like a free quote for acoustic wall panels in our classroom / tuition room.',
+      heroImage: '/assets/process/installation.webp',
+      heroAlt: 'Just Acoustics team installing fabric wall panels in a Singapore classroom',
+      soundproofing: {
+        fixes: 'echo inside the classroom, so the teacher’s voice is clear in every seat.',
+        doesNot: 'sound leaking to the next room or the corridor. That depends on the walls, doors and door seals.',
+      },
+      problemTitle: 'A room of hard walls turns every lesson into an effort.',
+      problems: [
+        'Students at the back catch only part of what the teacher says.',
+        'Teachers push their voice all day and go home hoarse.',
+        'Group work makes the whole room too loud to think in.',
+        'Whiteboards, glass and a bare corridor wall leave nothing soft to absorb the sound.',
+      ],
+      approachTitle: 'Treat the walls around the students, around your timetable.',
+      approach: [
+        { title: 'Send photos of the room', copy: 'A photo or short video of each wall, the rough room size and how many students sit in it. Tell us where the whiteboard, door, windows and cupboards are.' },
+        { title: 'Panels on the open wall space', copy: 'We place tall upright panels on the solid wall that is free. If a cupboard or window blocks a wall, we move the panels to other open wall or door space and keep the same count.' },
+        { title: 'Fitted around lessons', copy: 'We agree the time with you, after lessons or in the holidays. On our school and tuition jobs the panels went up with no drilling.' },
+      ],
+      pricing: 'A small classroom or tuition room under about 15 m² usually falls between S$1,000 and S$2,000. A medium classroom of 15 to 40 m² is usually S$2,000 to S$3,500. Larger rooms run S$3,500 to S$6,500. Panels are from S$185 each, supplied and installed. Night work, Sunday work and custom sizes cost extra.',
+      proof: ['Tall upright panels, usually no drilling', 'Fitted after lessons or in the holidays', 'Colours to suit the room', 'Made to order, usually 4 to 6 weeks'],
+      faq: [
+        { q: 'How many acoustic panels does a classroom need?', a: 'It depends on the room size and how bare the walls are. Our tuition room for 4 to 6 students took 4 slim panels in a row on one wall. A drone training centre took 32 tall panels. Send photos and we will count for your room.' },
+        { q: 'Which classroom walls should get panels?', a: 'We usually start with the back and side walls and keep the whiteboard wall clear. We check your photos before we confirm.' },
+        { q: 'Can the panels go on windows or glass doors?', a: 'No. They go on solid walls and the door leaf where there is space. In one centre the windows were not the main cause of the echo, so we left them alone.' },
+        { q: 'Can you fit panels during term time?', a: 'Yes. We work after lessons, at weekends or in the holidays. Several of our jobs went up with no drilling in a few hours, so there is little mess.' },
+        { q: 'Will panels stop noise from the next classroom?', a: 'Not much. Wall panels mainly clear the echo inside the room. How much sound leaks next door depends on the walls and how well the door seals.' },
+      ],
+    },
+    intro: [
+      'A classroom is a box of hard surfaces. Whiteboard, floor, glass and bare walls all bounce the teacher’s voice around, so words blur by the back row and everyone has to speak louder. Upright wall panels soak up that bounce on the walls around the students.',
+      'In a home tuition room for 4 to 6 students, we made the panels narrower so four fit in a row on the tuition-room wall, because the space was already tight. In a drone training centre we fitted 32 tall navy panels on the walls and door, around the class schedule. One wall had a full-length cabinet, so we moved those panels to other open wall and door space, with the same panel count. Both jobs went up with no drilling.',
+      'Before we quote, send photos of each wall, the rough room size and where the whiteboard, door and windows are. Tell us the lesson times and we will plan the install around them.',
+    ],
+    facts: [
+      { label: 'Slim panels in a row on the wall of a tuition room for 4 to 6 students', value: '4', sourceProjectSlug: 'home-tuition-room' },
+      { label: 'Panels fitted across that home’s tuition room, corridor and living room', value: '7', sourceProjectSlug: 'home-tuition-room' },
+      { label: 'Tall navy panels on the walls and door of a training centre', value: '32', sourceProjectSlug: 'drone-centre-grantral-mall' },
+    ],
+    relatedPosts: [
+      { href: '/blog/best-acoustic-panels-for-classrooms', label: 'The Best Acoustic Panels for Classrooms and Tuition Centres' },
+      { href: '/blog/reduce-echo-training-room-classroom-singapore', label: 'How to Reduce Echo in a Classroom or Training Room' },
+      { href: '/blog/acoustic-panels-tuition-centres-singapore', label: 'Acoustic Panels for Tuition Centres in Singapore' },
+      { href: '/blog/music-room-school-acoustic-treatment-singapore', label: 'Acoustic Treatment for School Music Rooms' },
+      { href: '/blog/kids-learning-space-acoustic-panel-colours', label: 'Choosing Acoustic Panel Colours for Kids’ Learning Spaces' },
+    ],
+  },
+  {
+    slug: 'acoustic-ceiling-panels-for-classrooms',
+    solution: 'ceiling-panels',
+    space: 'schools',
+    // Draft: only one real classroom or studio job with ceiling panels, and it is a cover photo only.
+    status: 'draft',
+    metaTitle: 'Acoustic Ceiling Panels for Classrooms in Singapore',
+    metaDescription: 'Acoustic ceiling panels for classrooms and learning rooms when the walls are full. Hung clear of fans and lights, fitted around lessons. Free quote.',
+    primaryKeyword: 'acoustic ceiling panels classroom',
+    config: {
+      eyebrow: 'Ceiling panels for classrooms',
+      title: 'Walls full? Acoustic ceiling panels can calm a classroom from above.',
+      summary: 'Acoustic ceiling panels for classrooms sit above the students and soak up the echo when the walls are taken by whiteboards, glass and cupboards.',
+      projectCategory: 'schools',
+      projectSlugs: ['pei-school-of-dance'],
+      spaceLabel: 'classroom',
+      whatsappText: 'Hi Just Acoustics, I would like a free quote for acoustic ceiling panels in our classroom.',
+      heroImage: '/assets/process/installation.webp',
+      heroAlt: 'Just Acoustics team installing acoustic panels on site',
+      soundproofing: {
+        fixes: 'echo inside the classroom, so the teacher’s voice is clear in every seat.',
+        doesNot: 'sound passing through the ceiling or walls to the next room. That needs building work.',
+      },
+      problemTitle: 'When the walls are taken, the ceiling is what is left.',
+      problems: [
+        'Whiteboards, windows, notice boards and cupboards fill the wall space.',
+        'A bare ceiling above the students sends the teacher’s voice back down.',
+        'Wide rooms and learning studios echo across the whole floor.',
+      ],
+      approachTitle: 'Look up first, then plan around what is there.',
+      approach: [
+        { title: 'Send photos of the ceiling', copy: 'Photos or a short video of the ceiling, plus the room size and ceiling height. Point out the fans, lights, aircon, projector and any sprinkler heads.' },
+        { title: 'Panels in the free gaps', copy: 'Panels are hung or fixed in the gaps between fixtures. Sprinkler heads and fans keep their clearance, and the aircon stays reachable.' },
+        { title: 'Fitted outside lessons', copy: 'We do ceiling work after lessons or in the holidays, so students and desks are never in the way.' },
+      ],
+      pricing: 'A small classroom under about 15 m² usually falls between S$1,000 and S$2,000. A medium classroom of 15 to 40 m² is usually S$2,000 to S$3,500. Ceiling work is quoted after we see photos or visit.',
+      proof: ['Hung clear of fans, lights and sprinklers', 'Fitted after lessons or in the holidays', 'Colours to suit the room', 'Made to order, usually 4 to 6 weeks'],
+      faq: [
+        { q: 'When do ceiling panels make sense in a classroom?', a: 'When the walls are full of whiteboards, windows and cupboards, or the room is wide and echoes across the floor. If a free wall exists, we often start there instead.' },
+        { q: 'Can ceiling panels go around fans and lights?', a: 'Yes. We mark the fans, lights, aircon and sprinkler heads first and place the panels in the gaps.' },
+        { q: 'Do we need ceiling and wall panels together?', a: 'Not always. We can quote the ceiling alone, or the ceiling plus walls, and you choose.' },
+        { q: 'How long does a classroom ceiling take?', a: 'Panels are made to order, usually 4 to 6 weeks. The install depends on room size, and we agree a time outside lessons.' },
+      ],
+    },
+    intro: [
+      'Most classrooms are treated on the walls, because wall panels are quick to fit. Sometimes the walls are not free. Whiteboards, windows, notice boards and cupboards use them up, and the only bare surface left is the ceiling above the students. Panels hung or fixed there catch the sound before it bounces back down to the desks.',
+      'Ceiling work in a school has more to work around than a wall. Fans, tube lights, aircon outlets, projectors and sprinkler heads all need clear space, so we map each one first and place the panels in the gaps. We do the work after lessons or in the holidays, so students and desks are never in the way.',
+      'Send photos of the ceiling, the room size and the ceiling height, and tell us which wall space is already taken. We will say whether the ceiling, the walls or both make sense.',
+    ],
+    relatedPosts: [
+      { href: '/blog/best-acoustic-panels-for-classrooms', label: 'The Best Acoustic Panels for Classrooms and Tuition Centres' },
+      { href: '/blog/reduce-echo-training-room-classroom-singapore', label: 'How to Reduce Echo in a Classroom or Training Room' },
+      { href: '/blog/ceiling-cloud-thickness-guide', label: 'How Thick Should Acoustic Ceiling Clouds Be?' },
+      { href: '/blog/preschool-kindergarten-acoustics-singapore', label: 'Preschool and Kindergarten Acoustics in Singapore' },
+    ],
+  },
+]
