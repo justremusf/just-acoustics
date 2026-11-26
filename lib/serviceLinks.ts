@@ -35,6 +35,7 @@ export const FOOTER_SERVICE_LINKS: ServiceLink[] = [
   { href: SERVICE_PAGES.school.href, label: 'School Acoustics' },
   { href: SERVICE_PAGES.panels.href, label: 'Acoustic Panels Singapore' },
   { href: SERVICE_PAGES.restaurant.href, label: 'Restaurant Echo Reduction' },
+  { href: '/acoustic-treatment', label: 'Acoustic Treatment by Room' },
   { href: '/acoustic-panel-calculator', label: 'Panel Calculator' },
 ]
 
