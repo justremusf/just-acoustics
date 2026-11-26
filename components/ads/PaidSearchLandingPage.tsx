@@ -13,6 +13,7 @@ import type { LandingTestimonial } from '@/lib/paidSearchData'
 import type { ServiceLink } from '@/lib/serviceLinks'
 import type { Project, SanityImage } from '@/lib/types'
 import { urlFor } from '@/sanity/lib/image'
+import { displayProjectAlt, displayProjectTitle } from '@/lib/landingMatrix/projectTitles'
 
 export type PaidSearchPageConfig = {
   eyebrow: string
@@ -166,8 +167,13 @@ export default function PaidSearchLandingPage({ config, projects = [], testimoni
   // Hero: a real project photo of this space type, otherwise a real local photo.
   const heroProject = matching[0]
   const heroSrc = heroProject?.mainImage ? urlFor(heroProject.mainImage).width(1400).height(1050).url() : config.heroImage
+  // Matrix pages (hideProjectLocation) show location-free titles and alt text from the alias map.
+  const shownTitle = (project: Project) => (hideProjectLocation ? displayProjectTitle(project) : project.title)
+  const shownAlt = (project: Project) => (hideProjectLocation ? displayProjectAlt(project) : project.mainImage?.alt || project.title)
   const heroAlt = heroProject
-    ? heroProject.mainImage?.alt || `${heroProject.title}${heroProject.location && !hideProjectLocation ? `, ${heroProject.location}` : ''}`
+    ? hideProjectLocation
+      ? shownAlt(heroProject)
+      : heroProject.mainImage?.alt || `${heroProject.title}${heroProject.location ? `, ${heroProject.location}` : ''}`
     : config.heroAlt
 
   // Proof strip: this space type first, topped up with other recent work.
@@ -282,7 +288,7 @@ export default function PaidSearchLandingPage({ config, projects = [], testimoni
                       <span className="relative block aspect-[4/3] bg-black/5">
                         <Image
                           src={urlFor(project.mainImage!).width(640).height(480).url()}
-                          alt={project.mainImage?.alt || project.title}
+                          alt={shownAlt(project)}
                           fill
                           sizes="(max-width: 640px) 100vw, 30vw"
                           placeholder="blur"
@@ -292,7 +298,7 @@ export default function PaidSearchLandingPage({ config, projects = [], testimoni
                       </span>
                       <span className="flex flex-col gap-1 p-4">
                         <span className="text-[17px] font-medium leading-tight text-[var(--color-dark-100)]" style={{ fontFamily: 'var(--font-heading)' }}>
-                          {project.title}
+                          {shownTitle(project)}
                         </span>
                         {project.location && !hideProjectLocation ? <span className="text-xs text-[var(--color-gray-200)]">{project.location}</span> : null}
                       </span>
@@ -315,7 +321,7 @@ export default function PaidSearchLandingPage({ config, projects = [], testimoni
                         <span className="text-sm leading-6 text-[var(--color-gray-100)]">{fact.label}</span>
                         {source ? (
                           <Link href={`/projects/${source.slug.current}`} className="text-xs text-[var(--color-gray-200)] underline underline-offset-4">
-                            {source.title}
+                            {shownTitle(source)}
                           </Link>
                         ) : null}
                       </li>
