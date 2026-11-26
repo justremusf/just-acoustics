@@ -60,6 +60,14 @@ type Props = {
   estimator?: ReactNode
   /** Matching /spaces pages, linked under the price guide. */
   relatedLinks?: ServiceLink[]
+  /** Matrix pages only: heading + unique paragraphs for this exact solution and space. */
+  intro?: { title: string; paragraphs: string[] }
+  /** Matrix pages only: real numbers from real jobs, each tied to a project in `projects`. */
+  facts?: Array<{ label: string; value: string; sourceProjectSlug: string }>
+  /** Matrix pages only: the same solution in other spaces, other solutions for this space, related posts. */
+  related?: { sameSolution: ServiceLink[]; sameSpace: ServiceLink[]; posts: ServiceLink[] }
+  /** Matrix pages only: do not print the project's location on the proof cards. */
+  hideProjectLocation?: boolean
 }
 
 function CtaButtons({ whatsappText, dark = false }: { whatsappText: string; dark?: boolean }) {
@@ -142,7 +150,7 @@ function sortReviews<T extends { company?: string | null }>(items: T[], prefer: 
   return items.map((item, index) => ({ item, index })).sort((a, b) => rank(a.item) - rank(b.item) || a.index - b.index).map(({ item }) => item)
 }
 
-export default function PaidSearchLandingPage({ config, projects = [], testimonials = [], brandLogos, estimator, relatedLinks = [] }: Props) {
+export default function PaidSearchLandingPage({ config, projects = [], testimonials = [], brandLogos, estimator, relatedLinks = [], intro, facts, related, hideProjectLocation = false }: Props) {
   const withImage = projects.filter((project) => project?.mainImage?.asset && project.slug?.current)
   const slugs = config.projectSlugs
   const isMatch = (project: Project) =>
@@ -159,7 +167,7 @@ export default function PaidSearchLandingPage({ config, projects = [], testimoni
   const heroProject = matching[0]
   const heroSrc = heroProject?.mainImage ? urlFor(heroProject.mainImage).width(1400).height(1050).url() : config.heroImage
   const heroAlt = heroProject
-    ? heroProject.mainImage?.alt || `${heroProject.title}${heroProject.location ? `, ${heroProject.location}` : ''}`
+    ? heroProject.mainImage?.alt || `${heroProject.title}${heroProject.location && !hideProjectLocation ? `, ${heroProject.location}` : ''}`
     : config.heroAlt
 
   // Proof strip: this space type first, topped up with other recent work.
@@ -213,6 +221,17 @@ export default function PaidSearchLandingPage({ config, projects = [], testimoni
           </aside>
 
           <div className="flex min-w-0 flex-col gap-6 lg:col-start-1 lg:row-start-1">
+            {intro && intro.paragraphs.length > 0 ? (
+              <section className="home-shell page-hero-shell">
+                <h2 className="page-card-title max-w-[28ch]">{intro.title}</h2>
+                <div className="mt-5 flex max-w-[68ch] flex-col gap-4">
+                  {intro.paragraphs.map((paragraph) => (
+                    <p className="m-0 text-base leading-7 text-[var(--color-gray-100)]" key={paragraph}>{paragraph}</p>
+                  ))}
+                </div>
+              </section>
+            ) : null}
+
             {/* Problems */}
             <section className="home-shell page-hero-shell">
               <span className="soft-pill w-fit">Sound familiar?</span>
@@ -275,11 +294,34 @@ export default function PaidSearchLandingPage({ config, projects = [], testimoni
                         <span className="text-[17px] font-medium leading-tight text-[var(--color-dark-100)]" style={{ fontFamily: 'var(--font-heading)' }}>
                           {project.title}
                         </span>
-                        {project.location ? <span className="text-xs text-[var(--color-gray-200)]">{project.location}</span> : null}
+                        {project.location && !hideProjectLocation ? <span className="text-xs text-[var(--color-gray-200)]">{project.location}</span> : null}
                       </span>
                     </Link>
                   ))}
                 </div>
+              </section>
+            ) : null}
+
+            {/* Proof: real numbers from real jobs (matrix pages) */}
+            {facts && facts.length > 0 ? (
+              <section className="flex flex-col gap-4" aria-labelledby="real-jobs-facts">
+                <h2 id="real-jobs-facts" className="page-card-title px-1">From real jobs</h2>
+                <ul className="m-0 grid list-none gap-4 p-0 sm:grid-cols-2">
+                  {facts.map((fact) => {
+                    const source = withImage.find((project) => project.slug.current === fact.sourceProjectSlug)
+                    return (
+                      <li className="glass-card flex flex-col gap-1 p-5" key={`${fact.label}-${fact.sourceProjectSlug}`}>
+                        <span className="text-[26px] font-medium leading-tight text-[var(--color-dark-100)]" style={{ fontFamily: 'var(--font-heading)' }}>{fact.value}</span>
+                        <span className="text-sm leading-6 text-[var(--color-gray-100)]">{fact.label}</span>
+                        {source ? (
+                          <Link href={`/projects/${source.slug.current}`} className="text-xs text-[var(--color-gray-200)] underline underline-offset-4">
+                            {source.title}
+                          </Link>
+                        ) : null}
+                      </li>
+                    )
+                  })}
+                </ul>
               </section>
             ) : null}
 
@@ -344,6 +386,34 @@ export default function PaidSearchLandingPage({ config, projects = [], testimoni
 
       <div className="page-wrap page-stack !pt-6">
         <FAQ items={config.faq} title="Common questions" subtitle="Quick answers before you get in touch." flush />
+
+        {related && (related.sameSolution.length > 0 || related.sameSpace.length > 0 || related.posts.length > 0) ? (
+          <section className="home-shell page-hero-shell" aria-labelledby="related-pages">
+            <h2 id="related-pages" className="page-card-title">Related</h2>
+            <div className="mt-5 grid gap-6 md:grid-cols-3">
+              {[
+                { title: 'The same panels in other rooms', links: related.sameSolution },
+                { title: 'More for this room', links: related.sameSpace },
+                { title: 'Worth reading', links: related.posts },
+              ]
+                .filter((group) => group.links.length > 0)
+                .map((group) => (
+                  <div key={group.title}>
+                    <h3 className="m-0 text-base font-semibold text-[var(--color-dark-100)]">{group.title}</h3>
+                    <ul className="m-0 mt-3 flex list-none flex-col gap-2 p-0 text-sm">
+                      {group.links.map((link) => (
+                        <li key={link.href}>
+                          <Link href={link.href} className="text-[var(--color-gray-100)] underline underline-offset-4 hover:text-[var(--color-dark-100)]">
+                            {link.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+            </div>
+          </section>
+        ) : null}
 
         {/* Final CTA */}
         <section className="rounded-[28px] bg-[var(--color-dark-100)] p-6 text-white sm:p-10">
