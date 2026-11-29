@@ -1,6 +1,8 @@
 import { MetadataRoute } from 'next'
-import { getAllPostSlugs, getAllShopItemSlugs, getAllSpaceSlugs, getAllProjectSlugs } from '@/sanity/lib/queries'
+import { getAllPostSlugs, getAllShopItemSlugs, getAllSpaceSlugs, getAllProjectSlugs, getAllProjects } from '@/sanity/lib/queries'
+import { matrixPagePath, publishableMatrixPages } from '@/lib/landingMatrix'
 import { SITE_URL } from '@/lib/seo'
+import type { Project } from '@/lib/types'
 
 const BASE_URL = SITE_URL
 
@@ -8,11 +10,12 @@ const BASE_URL = SITE_URL
 export const revalidate = 86400
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [postSlugs, productSlugs, spaceSlugs, projectSlugs] = await Promise.all([
+  const [postSlugs, productSlugs, spaceSlugs, projectSlugs, allProjects] = await Promise.all([
     getAllPostSlugs().catch(() => []),
     getAllShopItemSlugs().catch(() => []),
     getAllSpaceSlugs().catch(() => []),
     getAllProjectSlugs().catch(() => []),
+    getAllProjects().catch(() => []),
   ])
 
   const staticPages: MetadataRoute.Sitemap = [
@@ -33,6 +36,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE_URL}/church-acoustics`, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE_URL}/school-acoustic-treatment`, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE_URL}/acoustic-panel-calculator`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE_URL}/acoustic-treatment`, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE_URL}/trade`, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE_URL}/trade/interior-designers`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE_URL}/trade/architects`, changeFrequency: 'monthly', priority: 0.8 },
@@ -67,5 +71,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }))
 
-  return [...staticPages, ...posts, ...products, ...spaces, ...projects]
+  // Matrix pages: only those that pass the thin-content guard (lib/landingMatrix/guard.ts).
+  const matrixPages = publishableMatrixPages((allProjects ?? []) as Project[]).map((page) => ({
+    url: `${BASE_URL}${matrixPagePath(page)}`,
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  }))
+
+  return [...staticPages, ...matrixPages, ...posts, ...products, ...spaces, ...projects]
 }
