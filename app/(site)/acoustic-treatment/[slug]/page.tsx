@@ -73,6 +73,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
         facts={page.facts}
         related={related}
         hideProjectLocation
+        polish
       />
     </>
   )

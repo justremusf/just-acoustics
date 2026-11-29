@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { ArrowRight } from 'lucide-react'
 import { getPaidSearchData } from '@/lib/paidSearchData'
 import { groupBySpace, matrixPageLabel, matrixPagePath, publishableMatrixPages } from '@/lib/landingMatrix'
 import { breadcrumbJsonLd, pageMetadata, serializeJsonLd } from '@/lib/seo'
@@ -34,11 +35,12 @@ export default async function Page() {
       {groups.map(({ space, pages }) => (
         <section className="home-shell page-hero-shell" key={space.key} aria-labelledby={`space-${space.key}`}>
           <h2 id={`space-${space.key}`} className="page-card-title">{space.label}</h2>
-          <ul className="m-0 mt-4 flex list-none flex-col gap-2 p-0 text-base">
+          <ul className="m-0 mt-4 list-none p-0 text-base">
             {pages.map((page) => (
-              <li key={page.slug}>
-                <Link href={matrixPagePath(page)} className="text-[var(--color-dark-100)] underline underline-offset-4">
+              <li key={page.slug} className="border-t border-black/10">
+                <Link href={matrixPagePath(page)} className="flex min-h-12 items-center justify-between gap-4 py-3 text-[var(--color-dark-100)] no-underline transition-colors hover:text-[var(--color-brand-orange)]">
                   {matrixPageLabel(page)}
+                  <ArrowRight className="h-4 w-4 shrink-0 text-[var(--color-gray-200)]" aria-hidden="true" />
                 </Link>
               </li>
             ))}
@@ -48,15 +50,15 @@ export default async function Page() {
 
       <section className="home-shell page-hero-shell" aria-labelledby="main-guides">
         <h2 id="main-guides" className="page-card-title">Main guides by room</h2>
-        <ul className="m-0 mt-4 flex list-none flex-col gap-2 p-0 text-base">
-          {landers.map((lander) => (
-            <li key={lander.href}>
-              <Link href={lander.href} className="text-[var(--color-dark-100)] underline underline-offset-4">{lander.label}</Link>
+        <ul className="m-0 mt-4 list-none p-0 text-base">
+          {[...landers, { href: '/pricing', label: 'Pricing guide' }].map((lander) => (
+            <li key={lander.href} className="border-t border-black/10">
+              <Link href={lander.href} className="flex min-h-12 items-center justify-between gap-4 py-3 text-[var(--color-dark-100)] no-underline transition-colors hover:text-[var(--color-brand-orange)]">
+                {lander.label}
+                <ArrowRight className="h-4 w-4 shrink-0 text-[var(--color-gray-200)]" aria-hidden="true" />
+              </Link>
             </li>
           ))}
-          <li>
-            <Link href="/pricing" className="text-[var(--color-dark-100)] underline underline-offset-4">Pricing guide</Link>
-          </li>
         </ul>
       </section>
     </div>
