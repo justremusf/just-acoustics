@@ -27,6 +27,13 @@ export const SERVICE_PAGES = {
 
 export type ServiceKey = keyof typeof SERVICE_PAGES
 
+/** Money pages that are not a room-type lander: kept out of SERVICE_PAGES so lists of landers stay unchanged. */
+export const MONEY_PAGES = {
+  fitness: { href: '/acoustic-treatment/acoustic-panels-for-gyms-and-pilates-studios', label: 'Acoustic panels for gyms and pilates studios' },
+  soundproofing: { href: '/soundproofing-singapore', label: 'Soundproofing in Singapore: doors, windows and panels' },
+  pricing: { href: '/pricing', label: 'Acoustic panel prices in Singapore' },
+} satisfies Record<string, ServicePage>
+
 /** Footer "Services" group, in won-revenue order. */
 export const FOOTER_SERVICE_LINKS: ServiceLink[] = [
   { href: SERVICE_PAGES.studio.href, label: 'Studio Acoustics' },
@@ -35,6 +42,8 @@ export const FOOTER_SERVICE_LINKS: ServiceLink[] = [
   { href: SERVICE_PAGES.school.href, label: 'School Acoustics' },
   { href: SERVICE_PAGES.panels.href, label: 'Acoustic Panels Singapore' },
   { href: SERVICE_PAGES.restaurant.href, label: 'Restaurant Echo Reduction' },
+  { href: MONEY_PAGES.soundproofing.href, label: 'Soundproofing Singapore' },
+  { href: MONEY_PAGES.pricing.href, label: 'Acoustic Panel Prices' },
   { href: '/acoustic-treatment', label: 'Acoustic Treatment by Room' },
   { href: '/acoustic-panel-calculator', label: 'Panel Calculator' },
 ]
@@ -98,9 +107,27 @@ const SERVICE_BY_SLUG_KEYWORD: Array<[RegExp, ServiceKey]> = [
   [PANELS_HEAD_TERM, 'panels'],
 ]
 
+/** Slugs routed to a money page that is not a room-type lander (checked before the room-type keywords). */
+const MONEY_PAGE_BY_SLUG_KEYWORD: Array<[RegExp, ServicePage]> = [
+  [/soundproof|neighbou?r|noise-from|sound-insulation|sound-transmission|acoustic-doors?|door-seal/, MONEY_PAGES.soundproofing],
+  [/gym|fitness|pilates|yoga|dance-studio|spin-studio/, MONEY_PAGES.fitness],
+]
+
 /** The one commercial page a blog article should point to. */
 export function serviceForArticle(slug: string, topic?: string): ServicePage {
+  const money = MONEY_PAGE_BY_SLUG_KEYWORD.find(([pattern]) => pattern.test(slug))?.[1]
+  if (money) return money
   const byKeyword = SERVICE_BY_SLUG_KEYWORD.find(([pattern]) => pattern.test(slug))?.[1]
   const key = byKeyword ?? (topic ? SERVICE_BY_TOPIC[topic] : undefined) ?? 'panels'
   return SERVICE_PAGES[key]
+}
+
+/** Cost-intent articles (price, cost, "how much") get a lead link to the pricing page, the page that ranks for money searches. */
+export const PRICE_INTENT = /price|pricing|cost|how-much|expensive|cheap|budget|quote/
+
+/** Lead link shown under an article's header: the panels page for head terms, the pricing page for cost questions. */
+export function leadServiceForArticle(slug: string): ServicePage | undefined {
+  if (PRICE_INTENT.test(slug)) return MONEY_PAGES.pricing
+  if (PANELS_HEAD_TERM.test(slug)) return SERVICE_PAGES.panels
+  return undefined
 }

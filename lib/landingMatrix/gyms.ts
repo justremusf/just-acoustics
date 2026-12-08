@@ -5,9 +5,10 @@ export const PAGES: MatrixPage[] = [
     slug: 'acoustic-panels-for-gyms-and-pilates-studios',
     solution: 'ceiling-panels',
     space: 'gyms',
-    // Draft: the only real job is one pilates studio with a written case study (ceiling clouds). The
-    // second candidate is a dance studio with a cover photo only. Needs a second written job first.
-    status: 'draft',
+    // Live 8 Dec 2026 (pending owner merge): fitness wins 67% of quotes at ~S$5.9k (insights, Nov 2026) and is
+    // the top-priority space. Proof is one pilates studio with a written case study plus a dance school with
+    // a photo. Replace the dance school with a second pilates or gym case study when one is written.
+    status: 'live',
     metaTitle: 'Acoustic Panels for Gyms and Pilates Studios',
     metaDescription: 'Acoustic panels for gyms and pilates studios: ceiling clouds that keep mirrors clear and tame the echo in classes. Fitted after hours. Free quote.',
     primaryKeyword: 'acoustic panels for gyms',

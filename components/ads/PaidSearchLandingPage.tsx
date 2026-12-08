@@ -34,7 +34,7 @@ export type PaidSearchPageConfig = {
    * The "echo vs soundproofing" note for people who searched "soundproofing". `fixes` is what panels
    * do here; `doesNot` is the noise they will not stop (neighbours, the next room…). Plain words.
    */
-  soundproofing: { fixes: string; doesNot: string }
+  soundproofing: { fixes: string; doesNot: string; /** Heading override for pages that sell soundproofing itself. */ title?: string }
   /** Short plural label for the space type, used in headings, e.g. 'office'. */
   spaceLabel: string
   /** WhatsApp message in the server HTML; after load the session-aware message from lib/whatsappContext replaces it. */
@@ -67,6 +67,8 @@ type Props = {
   facts?: Array<{ label: string; value: string; sourceProjectSlug: string }>
   /** Matrix pages only: the same solution in other spaces, other solutions for this space, related posts. */
   related?: { sameSolution: ServiceLink[]; sameSpace: ServiceLink[]; posts: ServiceLink[] }
+  /** Optional extra content block rendered under the intro (e.g. a spec and price table). */
+  afterIntro?: ReactNode
   /** Matrix pages only: do not print the project's location on the proof cards. */
   hideProjectLocation?: boolean
   /** Matrix pages only: quieter labels (no capital-letter pills, no warning icons). */
@@ -115,11 +117,11 @@ function TrustLine({ dark = false, estimatorLink = false }: { dark?: boolean; es
 }
 
 /** For people who searched "soundproofing": what panels do, and what they don't, in plain words. */
-function SoundproofingNote({ fixes, doesNot }: PaidSearchPageConfig['soundproofing']) {
+function SoundproofingNote({ fixes, doesNot, title }: PaidSearchPageConfig['soundproofing']) {
   return (
     <section className="home-shell rounded-[28px] p-5 sm:p-7" aria-labelledby="soundproofing-note">
       <h2 id="soundproofing-note" className="m-0 text-[clamp(20px,2vw,24px)] font-medium leading-tight text-[var(--color-dark-100)]" style={{ fontFamily: 'var(--font-heading)' }}>
-        Searched for soundproofing? Most rooms need echo fixed.
+        {title ?? 'Searched for soundproofing? Most rooms need echo fixed.'}
       </h2>
       <div className="mt-4 grid gap-3 sm:grid-cols-2">
         <p className="m-0 flex items-start gap-3 rounded-[18px] border border-black/8 bg-white/70 p-4 text-sm leading-6 text-black/75">
@@ -153,7 +155,7 @@ function sortReviews<T extends { company?: string | null }>(items: T[], prefer: 
   return items.map((item, index) => ({ item, index })).sort((a, b) => rank(a.item) - rank(b.item) || a.index - b.index).map(({ item }) => item)
 }
 
-export default function PaidSearchLandingPage({ config, projects = [], testimonials = [], brandLogos, estimator, relatedLinks = [], intro, facts, related, hideProjectLocation = false, polish = false }: Props) {
+export default function PaidSearchLandingPage({ config, projects = [], testimonials = [], brandLogos, estimator, relatedLinks = [], intro, afterIntro, facts, related, hideProjectLocation = false, polish = false }: Props) {
   const withImage = projects.filter((project) => project?.mainImage?.asset && project.slug?.current)
   const slugs = config.projectSlugs
   const isMatch = (project: Project) =>
@@ -243,6 +245,8 @@ export default function PaidSearchLandingPage({ config, projects = [], testimoni
                 </div>
               </section>
             ) : null}
+
+            {afterIntro}
 
             {/* Problems */}
             <section className="home-shell page-hero-shell">
