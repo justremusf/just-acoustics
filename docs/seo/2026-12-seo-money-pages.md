@@ -22,6 +22,7 @@ Data: Search Console, 8 Nov to 5 Dec 2026 (545 clicks, 36,898 impressions). Writ
 | /soundproofing-singapore | Did not exist | New page: soundproof doors, windows, seals vs panels and baffles. Honest about what panels do not fix |
 | /acoustic-treatment/acoustic-panels-for-gyms-and-pilates-studios | Draft (404) | Live (guard passes: check:matrix OK). Needs a second case study eventually |
 | Blog articles | Lead link to the panels page on head-term slugs only | Cost-intent slugs link to /pricing, soundproofing and neighbour-noise slugs to /soundproofing-singapore, gym and pilates slugs to the fitness page. Applies to every article without editing Sanity |
+| /blog hub | 12 article links in the HTML (rest behind a JS "Show more" button), so ~395 articles had no crawlable hub link | plain server-rendered list of every article by topic: 407 crawlable links |
 | Footer | No price or soundproofing link | Soundproofing Singapore and Acoustic Panel Prices added |
 | Sitemap | | /soundproofing-singapore added |
 
