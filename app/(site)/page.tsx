@@ -24,9 +24,11 @@ const FAQ = dynamic(() => import('@/components/sections/FAQ'))
 export const revalidate = 86400
 
 export const metadata: Metadata = pageMetadata({
-  // The homepage leads with "acoustic treatment" (ranks ~2nd); "acoustic panels singapore" belongs to
-  // /acoustic-panels-singapore so the two pages stop splitting the same query.
-  title: 'Acoustic Treatment Singapore, Installed from S$185 | Just Acoustics',
+  // Search Console, Nov 2026: the homepage is the page Google actually shows for "acoustic panel(s) singapore"
+  // (position 5-6, ~500 impressions, 0 clicks) while /acoustic-panels-singapore sits at 37+. A title with only
+  // "acoustic treatment" did not match what people typed, so the homepage names both terms; the panels page
+  // targets "supplier / installer" and the spec and price detail.
+  title: 'Acoustic Panels & Treatment Singapore, from S$185',
   description:
     'Echo in your office, studio, restaurant or home? We supply and install acoustic panels across Singapore from S$185 each. Free quote, reply within 1 hour.',
   path: '/',

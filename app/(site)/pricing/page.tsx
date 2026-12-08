@@ -15,9 +15,9 @@ import { pageMetadata } from '@/lib/seo'
 import { formatSgd } from '@/lib/shopPricing'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Acoustic Panel & Treatment Prices Singapore',
+  title: 'Acoustic Panel Price Singapore: From S$185 Installed',
   description:
-    'Typical installed prices for acoustic treatment in Singapore offices, home studios, churches, schools and restaurants, from about S$1,000 for smaller rooms.',
+    'Acoustic panels cost from S$185 each installed (about S$255 per m²) or S$120 supply only. See typical room prices for offices, studios, churches and restaurants.',
   path: '/pricing',
 })
 
@@ -98,7 +98,21 @@ const INCLUDED = [
   { text: 'Licensed installation team for fitted projects', icon: Hammer },
 ]
 
+const PER_PANEL_PRICES = [
+  { label: 'Supplied and installed', value: 'From S$185 per panel', note: '50 mm panel, standard fixings included. About S$255 per m².' },
+  { label: 'Supply only', value: 'From S$120 per panel', note: '50 mm panel, no installation. For contractors and self-installers.' },
+  { label: 'Quoted separately', value: 'Case by case', note: 'Scaffold for high ceilings, night or Sunday work, and custom sizes. 25 mm panels cost less: ask us.' },
+]
+
 const PRICING_FAQS = [
+  {
+    q: 'How much does one acoustic panel cost in Singapore?',
+    a: 'Our 50 mm fabric acoustic panels are from S$185 each supplied and installed, which works out to about S$255 per square metre. Supply only starts from S$120 per panel. Scaffold, night or Sunday work and custom sizes are quoted separately.',
+  },
+  {
+    q: 'Can I buy acoustic panels without installation?',
+    a: 'Yes. Supply-only panels start from S$120 each (50 mm). We also supply contractors and interior designers.',
+  },
   {
     q: 'Can you give me a price before a site visit?',
     a: 'Yes. Send photos, videos, dimensions, and the type of space you have. We can usually give an indicative range first, then confirm the final quote after checking the details.',
@@ -117,7 +131,7 @@ const PRICING_FAQS = [
   },
   {
     q: 'Is this soundproofing?',
-    a: 'No. We specialise in acoustic treatment, which improves how a room sounds inside by reducing echo and reflections. Soundproofing is about blocking sound between spaces.',
+    a: 'Acoustic panels are not soundproofing: they reduce echo and reflections inside a room. Blocking sound between spaces needs soundproof doors, windows and seals, which we also supply and install. See our soundproofing page for what suits your problem.',
   },
   {
     q: 'How do I get a more accurate quote?',
@@ -135,10 +149,28 @@ export default async function PricingPage() {
         <section className="home-shell page-hero-shell flex flex-col gap-7 p-[clamp(30px,4.6vw,52px)]">
           <span className="soft-pill">Acoustic Treatment Pricing</span>
           <h1 className="page-title max-w-[17ch]">
-            How Much Will Acoustic Treatment Cost?
+            Acoustic Panel Prices in Singapore
           </h1>
           <p className="page-subtitle max-w-[64ch]">
-            Let us make the numbers clearer. Your price depends on the room, the treatment type, and how the space is used.
+            Acoustic panels from Just Acoustics start at S$185 each, supplied and installed. Your total depends on the room, how many panels it needs, and where they go.
+          </p>
+        </section>
+
+        <section className="home-shell page-hero-shell p-[clamp(22px,4vw,42px)]" aria-labelledby="price-per-panel">
+          <h2 id="price-per-panel" className="page-card-title max-w-[28ch]">What one acoustic panel costs</h2>
+          <ul className="m-0 mt-5 grid list-none gap-4 p-0 sm:grid-cols-3">
+            {PER_PANEL_PRICES.map((price) => (
+              <li className="glass-card flex flex-col gap-1 p-5" key={price.label}>
+                <span className="text-sm text-[var(--color-gray-100)]">{price.label}</span>
+                <span className="text-[24px] font-medium leading-tight text-[var(--color-dark-100)]" style={{ fontFamily: 'var(--font-heading)' }}>{price.value}</span>
+                <span className="text-sm leading-6 text-[var(--color-gray-100)]">{price.note}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="m-0 mt-5 max-w-[68ch] text-[15px] leading-7 text-black/75">
+            Example: 8 panels come to about S$1,480, 12 panels to about S$2,220 and 20 panels to about S$3,700, all supplied and installed. Payment is 50% deposit and 50% on completion, and quotes are valid for 30 days.
+            Not sure how many you need? Try the <Link href="/acoustic-panel-calculator" className="underline underline-offset-4">panel calculator</Link>, or read about{' '}
+            <Link href="/acoustic-panels-singapore" className="underline underline-offset-4">our acoustic panels and sizes</Link>.
           </p>
         </section>
 
