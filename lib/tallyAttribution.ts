@@ -115,6 +115,12 @@ function getKnownReferrerSource(referrer: string) {
   }
 }
 
+// Campaign values end up in the WhatsApp lead text and the Tally URL: keep them short and printable.
+function cleanParam(value: string | null) {
+  if (!value) return ''
+  return value.replace(/[\u0000-\u001f\u007f<>"`]/g, '').trim().slice(0, 150)
+}
+
 function attributionFromUrl(url: URL, referrer: string): Attribution {
   const capturedAt = new Date().toISOString()
   const attribution: Attribution = {
@@ -127,17 +133,17 @@ function attributionFromUrl(url: URL, referrer: string): Attribution {
   }
 
   UTM_KEYS.forEach((key) => {
-    const value = url.searchParams.get(key)
+    const value = cleanParam(url.searchParams.get(key))
     if (value) attribution[key] = value
   })
 
   CLICK_ID_KEYS.forEach((key) => {
-    const value = url.searchParams.get(key)
+    const value = cleanParam(url.searchParams.get(key))
     if (value) attribution[key] = value
   })
 
   GOOGLE_ENTITY_KEYS.forEach((key) => {
-    const value = url.searchParams.get(key)
+    const value = cleanParam(url.searchParams.get(key))
     if (value) attribution[key] = value
   })
 

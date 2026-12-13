@@ -4,6 +4,7 @@ import { checkoutSchema, priceOrderItem, type OrderItem } from '@/lib/orders/val
 import { findRequest, publicOrder, queueEmails, requestHash, saveOrder } from '@/lib/orders/store'
 import { flushEmails } from '@/lib/orders/emails'
 import type { ShopItem } from '@/lib/types'
+import { clientIp, readJsonLimited, withinRateLimit } from '@/lib/requestGuards'
 
 const NO_STORE = { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' }
 
@@ -13,12 +14,18 @@ function fail(error: string, status: number) {
 
 // Saves the order (idempotent per requestId), queues the emails and returns the private order link.
 export async function POST(req: NextRequest) {
-  const parsed = checkoutSchema.safeParse(await req.json().catch(() => null))
+  const parsed = checkoutSchema.safeParse(await readJsonLimited(req, 64_000).catch(() => null))
   if (!parsed.success) return fail('Please check your details and try again.', 400)
   const { requestId, customer } = parsed.data
 
   let order = await findRequest(requestId).catch(() => undefined)
+  // A retry of the same checkout must come from the same customer before the private order link is returned.
+  if (order && order.customer?.email?.toLowerCase() !== customer.email.toLowerCase()) return fail('This checkout has changed. Please refresh and try again.', 409)
   if (!order) {
+    // New orders send emails to the address given, so limit how many one visitor or one address can create.
+    if (!(await withinRateLimit('checkout-ip', clientIp(req), 10, 60)) || !(await withinRateLimit('checkout-email', customer.email, 5, 60))) {
+      return fail('Too many orders in a short time. Please wait a little or WhatsApp us.', 429)
+    }
     let items: OrderItem[]
     try {
       items = await Promise.all(
