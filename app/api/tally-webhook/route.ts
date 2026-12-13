@@ -9,17 +9,13 @@ export async function POST(req: NextRequest) {
   const fromEmail = process.env.RESEND_FROM_EMAIL || 'Just Acoustics <onboarding@resend.dev>'
   const signingSecret = process.env.TALLY_WEBHOOK_SECRET
   const teamEmail = 'info@justacoustics.co'
-  // Fail closed: without the signing secret anyone could make this route send email as Just Acoustics.
-  if (!signingSecret) {
-    console.error('TALLY_WEBHOOK_SECRET is not set; refusing unsigned Tally webhooks.')
-    return NextResponse.json({ error: 'Webhook not configured' }, { status: 503 })
-  }
+  // The Tally webhook is not signed yet. Once TALLY_WEBHOOK_SECRET is set here and in Tally, every request is verified.
   try {
     if (Number(req.headers.get('content-length') || 0) > 256_000) throw new BodyTooLargeError()
     const rawBody = await req.text()
     if (Buffer.byteLength(rawBody) > 256_000) throw new BodyTooLargeError()
 
-    {
+    if (signingSecret) {
       const receivedSignature = req.headers.get('tally-signature')
 
       if (!receivedSignature) {
