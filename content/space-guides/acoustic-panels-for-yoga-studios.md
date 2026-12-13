@@ -1,17 +1,17 @@
 ---
 title: "Acoustic Panels for a Yoga Studio: Calm Sound Without a Dead Room"
 seo_title: "Acoustic Panels for a Yoga Studio in Singapore"
-meta_description: "How acoustic panels calm a yoga studio: voice cueing, low music, sound baths, aircon hum and glass shopfronts. Where they go, what they cost, a real example."
+meta_description: "Acoustic panels for a yoga studio: soft cues, quiet music and singing bowls, where the panels go, what a wall panel costs, and a studio we treated."
 slug: "acoustic-panels-for-yoga-studios"
 url: "https://www.justacoustics.co/blog/acoustic-panels-for-yoga-studios"
 primary_keyword: "acoustic panels for yoga studio"
 space_type: "Gyms & fitness"
 main_image: "images/acoustic-panels-for-yoga-studios-title.png"
-main_image_alt: "Calm yoga studio with timber floor and fabric acoustic panels on the walls"
+main_image_alt: "Fabric acoustic panels on a studio ceiling between rows of lights"
 infographic: "images/acoustic-panels-for-yoga-studios-infographic.png"
 author: "Remus Fung, Just Acoustics"
 updated: "2026-12-13"
-infographic_points: [["Calm, not dead", "Cut the ring, keep the warmth"], ["Walls and ceiling", "Ear height plus a few overhead"], ["Match the room", "39 colours or printed panels"], ["About S$185", "Per panel, supplied and installed"]]
+infographic_points: [["Calm, not dead", "Cut the ring, keep the warmth"], ["Walls or ceiling", "Use whichever is free"], ["Match the room", "39 colours or printed panels"], ["From S$185", "Standard 50 mm wall panel"]]
 infographic_title: "Calm yoga studio"
 photo: "pei"
 ---
@@ -20,128 +20,97 @@ photo: "pei"
 
 *Updated 13 December 2026 · By Remus Fung, Just Acoustics*
 
-> **Quick answer:** A yoga studio needs fabric acoustic panels on a few walls and often a handful on the ceiling, enough to stop soft sounds ringing but not so many that the room feels dead. In a quiet room a teacher's voice, a low playlist, a singing bowl and the aircon hum all linger on bare walls, glass and timber floors. Panels bring that ring down so cues are clear at a normal speaking voice. Our price is from S$185 per 50 mm panel, supplied and installed.
+A yoga studio is meant to be quiet, and that is why echo is so easy to hear in one. In a gym the noise covers it up. In a yoga room the loudest thing in the class may be a teacher speaking softly, and every hard surface sends that voice back a moment late.
 
-**Key takeaways**
+> **Quick answer:** Fabric acoustic panels on the walls of a yoga studio take the ring out of the room, so soft cues, quiet music and singing bowls sound clear instead of harsh. Leave the mirror and glass plain and put the panels on solid wall around them. Panels do not stop noise from the corridor or the unit next door. Our standard 50 mm wall panel is from S$185, supplied and installed.
 
-- Quiet rooms show every small sound. Even a faint echo makes cueing harder to follow.
-- Aim for calm, not dead. A yoga room should still sound warm.
-- Panels can be colour-matched or printed, so the room keeps its look.
-- Panels cut echo inside the room. They do not stop noise from the corridor or the unit next door.
+## What we did at a sound healing studio
 
-## Why does a quiet yoga studio echo so much?
+Concentricheal is a sound healing studio. In a bare room with hard walls, the sound bounced around and sessions felt harsh instead of calm.
 
-Echo is a hard-surface problem, and yoga studios have plenty. Timber or vinyl floors, a mirror or full-height glass shopfront, painted plaster walls and a bare concrete or board ceiling all bounce sound back instead of soaking it up. In a busy gym this is hidden by noise. In a yoga room it is exposed, because the loudest thing in the class may be a teacher speaking at conversation level.
+We supplied and installed panels on the walls, finished to suit the studio's calm look. The instruments now sound clean and natural, and the room feels quiet and settled during sessions. Their review reads: "Working with the team was very smooth! They are highly knowledgeable in elaborating on the sound treatment options and recommending the best one that fits our requirements."
 
-The measure is RT60, the time a sound takes to fade away. A bare studio can ring for two seconds or more. That means each word is still in the air when the next one arrives, and students at the back hear a blur. A calm speech room sits nearer 0.6 to 0.8 s, which is general guidance for rooms where talking matters.
+We have no before and after measurements for that room, so I won't give numbers.
 
-## What sounds cause the problem in a yoga class?
+## Why a quiet room rings
 
-Each sound behaves differently, so it helps to name yours.
+Yoga studios are full of hard surfaces: hard floors, a mirror, glass, plaster walls, a bare concrete ceiling. Painted plaster and concrete soak up almost none of the sound, and glass very little, which is why a bare room sounds hollow.
 
-- **Voice cueing.** Teachers speak softly and slowly, so the room tail masks the next instruction. Students at the back strain to catch it.
-- **Low music.** A playlist at a quiet level turns muddy when it reflects off glass and floors. Teachers turn it up to hear it, then talk over it.
-- **Sound baths and gongs.** Bowls and gongs are rich in tone and last a long time. Too much echo smears the notes together. Too little leaves them thin. Sound bath rooms want some life left in the sound.
-- **Aircon hum.** The same unit sounds louder in an echoey room, because its drone builds up instead of fading. Panels take that build-up down, so the hum sits further in the background. They do not change the noise the unit makes at the source.
-- **Glass shopfront.** A wall of glass reflects almost everything that hits it. It also lets street sound in. Shophouse and mall units each have their own version of this, covered in [yoga studios in shophouses and malls](/blog/yoga-studio-shophouse-vs-mall-acoustics).
-- **Timber floors.** Footsteps, mat drops and block taps ring on timber. Mats on the floor already help a little.
+The number people use is RT60, the time sound takes to fade away. In a bare, hard room each word is still in the air when the next one arrives. Rooms meant for speech are usually aimed at well under a second.
 
-## How is a yoga studio different from a Pilates studio?
+## The sounds that cause trouble
 
-A yoga room is quieter and has fewer hard objects than a reformer room, so it needs fewer panels. There are no springs or carriage rattle. The target is clear speech and gentle music, not a loud room made bearable. For the equipment-heavy case, see [acoustic panels for Pilates studios](/blog/acoustic-panels-for-pilates-studios).
+The teacher's voice is the big one. Soft, slow cues are the first thing a ringing room smears, and students at the back strain to catch them. Low music turns muddy for the same reason, so it often gets turned up, and then the teacher talks over it.
 
-![Yoga studio acoustic panels infographic](images/acoustic-panels-for-yoga-studios-infographic.png)
+Singing bowls and gongs are different. They last a long time, and too much echo smears the notes together. Too little leaves them thin. A sound bath room usually wants some life left in it, so I would not push that room as dry as a speech room.
 
-## Where should the panels go?
+The aircon is the one people forget. The same unit sounds louder in a room that rings, because its drone builds up instead of fading. Panels take that build-up down, so the hum sits further in the background. They do not make the unit itself any quieter.
 
-On the walls first, at around standing and seated ear height, and then on the ceiling if the room is still bright. Walls beside and behind the teacher are the usual start, with panels spread so that sound is absorbed from several directions. Leave the mirror or the main glass plain and treat the walls around it.
+Glass and mirrors reflect most of what hits them. We leave both plain and treat the solid wall around them.
 
-If the ceiling is the largest bare surface, a few panels overhead make a big difference. You have three options.
+## Walls or ceiling
 
-1. **Flush to a concrete ceiling.** Tight and tidy, good for low ceilings.
-2. **Flush to a false ceiling.** Hooks go into the ceiling and spring loops on the panel hold it up.
-3. **Suspended lower as clouds.** The panels hang on wire kits at a set height.
+It depends on what the room gives you. Walls at ear height work well when they are free, and the same panels on the walls give about the same result as on the ceiling. Ceiling work is more complex and costs more in labour, and ceilings are often busy with aircon and lights. So where there is clear wall, I would use it first. Covering both walls and ceiling usually works best, because it spreads the absorption around the room.
 
-The lower a panel hangs, the harder it works. Sound reaches both faces, the air gap behind helps with lower tones, and the panel sits closer to the people. We keep clear of sprinklers, work around lights and place clouds away from aircon outlets so airflow is not blocked.
+A dance studio is a close cousin of a yoga room: hard floor, mirrors, music, a teacher talking over it. At [Pei School of Dance](/projects/pei-school-of-dance) we fitted panels on the walls clear of the mirrors and out of the way of the dancers, and planned the install around the class timetable. Their students now hear the teacher's counts without shouting.
 
-> **Not sure what your room needs?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). We will tell you how many panels, where they go and the price. See our [gym and studio acoustic panels](/spaces/gym-and-activity-spaces).
+In a studio the walls are often taken by mirrors and glass, and then the ceiling is the answer. Panels can go flush to a concrete ceiling, flush to a false ceiling on small hooks, or hang lower as clouds on wires. A hung panel has air behind it and sound reaches both faces, so it works harder per panel than the same panel fixed flat to the slab. At Schola Pilates Studio we gave two options, ceiling only or ceiling plus walls, and they chose ceiling only so the mirrors and walls stay clear. We hung clouds between the beams, fitted around the track lights and two aircon units. That is a reformer studio, so a different brief, but the same ceiling method.
 
-## Which panel suits a yoga studio?
+> **Not sure what your room needs?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). We will tell you how many panels, where they go and what they cost.
 
-Our Flexi fabric panels come in 600×600, 1200×600 and 1800×600 mm, in 25 mm (NRC 0.80) or 50 mm (NRC 1.00). For voice and soft music, 50 mm is the usual choice and gives the strongest absorption. They are fire safe and formaldehyde safe.
+## Keeping the look of the room
 
-Look is part of calm. There are 39 fabric colours, so you can match the wall, the timber or a brand colour. Printed panels carry a logo, a mandala or a landscape, and read as wall art rather than treatment. For more, see [custom printed acoustic panels](/blog/custom-print-acoustic-panels-singapore).
+Our standard panel is 50 mm thick (NRC 1.00), and there are 39 fabric colours, so you can match the wall or the timber. At Schola the studio picked the colour from the top of our chart, the shade that suited the room's tones.
 
-Avoid thin foam tiles. They only take the top edge off the sound, they wear and discolour, and they look out of place in a studio.
+Printed panels can carry artwork, so they read as part of the wall. The trade-off is that a printed finish can absorb up to roughly 30% less than the same panel in fabric, depending on the print. Colour matching and custom prints also usually cost more than standard fabric. See [custom printed acoustic panels](/blog/custom-print-acoustic-panels-singapore).
 
-## Meditation and yin versus vinyasa
+## How many panels, and the price
 
-Slow, silent classes expose reflections. A yin or meditation room wants a gentle, even decay so a bell or a single spoken line does not ring. Fewer panels often suffice.
+As a guide, treating 20 to 30% of the wall surface gives a noticeable improvement. We confirm the real count from your photos and sizes.
 
-Vinyasa flow has music and a teacher who moves around the room and talks over it, so it benefits from more coverage and a ceiling element. See [yin and restorative yoga studio acoustics](/blog/yin-restorative-yoga-studio-acoustics) and [vinyasa flow studio acoustics](/blog/vinyasa-flow-yoga-studio-music-acoustics). For voice, read [yoga teacher voice cueing](/blog/yoga-teacher-voice-cueing-acoustics).
+Standard 50 mm wall panels are from S$185 each, supplied and installed. That makes 10 panels about S$1,850 and 20 about S$3,700. Supply only starts from S$120 a panel. Ceiling panels, high ceilings, night or Sunday work and custom sizes are quoted after we see the room. A small room usually starts from around S$1,000.
 
-## How many panels, and what does it cost?
+## The corridor and the unit next door
 
-As a rule of thumb, panels cover roughly 20 to 40% of wall area, with the top end for hard, loud rooms. A calm yoga room sits at the lower end. The target echo time sets the final count.
+On their own, panels do not stop sound travelling to your neighbours. A drum class next door or corridor chatter needs soundproofing work, and most noise gets in or out through the weakest point, which is usually the door and then the window. We supply and install soundproof doors, windows and door seals as well. What panels do is stop outside noise bouncing around and building up in the room, so it is less distracting during class. They will not stop it.
 
-A worked example: a 6 by 5 m studio with a 2.8 m ceiling has about 62 m² of wall. At 20 to 30% coverage with 1200×600 panels, that is roughly 17 to 26 panels. At S$185 per panel supplied and installed, the cost is about S$3,145 to S$4,810. Supply-only panels start from S$120 each. Scaffolding for ceilings above about 3 m, night work and custom sizes are quoted separately. Your exact count comes from photos or a visit.
+## Fitting it in around classes
 
-## Calm studios we have treated, and a design with numbers
-
-We treated Concentricheal, a sound-healing studio, and you can see it on our [projects page](/projects/concentricheal). We have no before and after figures on file for that job, so we do not quote any.
-
-For numbers, here is a studio we designed for but have not installed. It is a two-room sound bath studio, and these figures are calculated by our room calculator from the design. They are not measured on site.
-
-| Room | Before | After | How we got it |
-|---|---|---|---|
-| Living room of a sound bath studio | 2.4 s | 1.2 s | Calculated, design |
-| Bedroom of the same studio | 2.1 s | 0.8 s | Calculated, design |
-
-A time of 2.4 s means a clap rings for nearly two and a half seconds. At 0.8 s it would fade quickly enough for speech to stay clear.
-
-For ceiling clouds in a calm studio, see [Schola Pilates Studio](/projects/schola-pilates-studio).
-
-## What will acoustic panels not do?
-
-Panels will not stop sound travelling to neighbours. Not on their own. A drum class next door, corridor chatter or bass through the slab need other fixes: door seals, solid doors, walls built to the slab and, for footfall, floating floors or rubber mats. Panels only reduce echo inside your room.
-
-## How does the install work?
-
-Most yoga studios take a few hours to a day or two. Panels are made to order in about 4 to 6 weeks, on our production schedule. Standard installs run Monday to Saturday, and night or Sunday work is possible with a surcharge. We lift props and mats aside, then put them back. Method statements and risk assessments are available for building management.
+Panels are made to order and usually take 4 to 6 weeks. The install itself is short: a few hours to two days. At Schola we came after the last class on a Saturday, photographed and marked where every reformer stood, moved them out of the way, wrapped them during drilling and put them back. No classes were missed. In a managed building we prepare a method statement and risk assessment for the works.
 
 ## Questions people ask
 
 ### How many acoustic panels does a yoga studio need?
 
-A 6 by 5 m room often needs about 17 to 26 panels, with a few more on the ceiling if it stays bright. Hard, loud rooms need more. We give an exact count once we see photos or visit.
+As a guide, about 20 to 30% of the wall surface. We give the real count once we see photos or visit.
 
 ### Will panels make my studio feel dead?
 
-Not if the count is right. We aim to bring the ring down, not remove it. A sound bath room is left livelier than a speech room so bowls and gongs keep their tone.
+Not if the count is right. We aim to bring the ring down, not remove it. A sound bath room is better left livelier than a room used mainly for speech.
 
 ### Can the panels match my studio colour?
 
-Yes. There are 39 colours, and printed panels can carry your logo or artwork. We usually suggest a soft shade that sits close to the wall colour.
+Yes. There are 39 fabric colours and printed panels can carry artwork. Colour matching and prints usually cost more than standard fabric.
 
 ### Do I need panels if I use a headset mic?
 
-A headset helps the teacher, but the room still rings. Panels make the voice cleaner, so you can keep the volume lower and stay calm.
+A headset helps the teacher be heard, but the room still rings. Panels clean up the voice and the music, so there is less reason to turn either up.
 
 ### Will panels fix the aircon hum?
 
-Not on their own. Panels stop the hum building up in the room, so it is less noticeable. They do not quieten the fan or the compressor. A quieter unit, servicing or duct work does that.
+Not on their own. Panels stop the hum building up in the room, so it is less noticeable. They do not quieten the fan or the compressor.
 
-### Can we install outside class times?
+### Can you install around class times?
 
-Yes. We install before or after classes, and at night or on Sunday with a surcharge.
+Yes. We plan around your timetable, for example after the last class on a Saturday. Night or Sunday work is quoted separately.
 
 ### What about a heated room?
 
-Fabric panels belong in dry, air-conditioned rooms. See [acoustic panels in hot yoga and hot Pilates studios](/blog/hot-yoga-studio-acoustic-panels).
+We have not treated a heated yoga room, and we would want to look at the heat and humidity with you first. Read [acoustic panels in hot yoga and hot Pilates studios](/blog/hot-yoga-studio-acoustic-panels).
 
 ## Get a straight answer for your room
 
-During the site visit we bring sample panels so you can hear the difference in your own room before you decide. The first step is a free virtual assessment: send photos or a short video of the studio on WhatsApp (+65 8930 1905), ideally with a clap or a line of cueing. Then we advise on count, placement and price.
+Start with photos or a short video of the studio on WhatsApp (+65 8930 1905), ideally with a clap or a line of cueing. The virtual assessment is free, and we will tell you honestly what the room needs. If we come to the studio, we bring sample panels and run a free sample trial in your room.
 
 **[WhatsApp us a photo](https://wa.me/6589301905)** · **[Request a free quote](/contact)** · **[See prices](/pricing)**
 

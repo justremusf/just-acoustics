@@ -1,7 +1,7 @@
 ---
 title: "24-Hour Gym Noise: What Acoustic Panels Can and Cannot Do at Night"
 seo_title: "24-Hour Gym Noise: What Panels Can and Cannot Do"
-meta_description: "Unstaffed hours, music always on, homes above or beside. What panels fix inside a 24-hour gym, and what night complaints really need."
+meta_description: "Weights and bass at 2 am are a structure problem. What panels fix inside a 24-hour gym, and where I would start with a neighbour complaint."
 slug: "24-hour-gym-acoustics"
 url: "https://www.justacoustics.co/blog/24-hour-gym-acoustics"
 primary_keyword: "24 hour gym noise"
@@ -11,7 +11,7 @@ main_image_alt: "Quiet 24-hour gym floor at night with fabric acoustic clouds on
 infographic: "images/24-hour-gym-acoustics-infographic.png"
 author: "Remus Fung, Just Acoustics"
 updated: "2026-12-13"
-infographic_points: [["Panels calm the room", "Less echo, so music can run lower"], ["Night noise is impact", "Weights and bass travel in the slab"], ["Fix the source", "Mats, platforms and isolation"], ["Check the neighbours", "Homes nearby raise the risk"]]
+infographic_points: [["Panels calm the room", "Less echo, music can run lower"], ["Night noise is impact", "Weights and bass travel in the slab"], ["Weakest point rules", "Doors and gaps leak first"], ["Find the source", "Listen where the neighbour hears"]]
 infographic_title: "24-hour gym noise"
 photo: "visit"
 ---
@@ -20,110 +20,83 @@ photo: "visit"
 
 *Updated 13 December 2026 · By Remus Fung, Just Acoustics*
 
-> **Quick answer:** In a 24-hour gym, acoustic panels cut echo inside the room, so the music sounds full at a lower volume and the floor feels calmer at any hour. They will not stop dropped weights, treadmill thuds or bass reaching homes above or beside you. Not on their own. Night complaints need impact fixes, such as rubber flooring, platforms and isolation, with panels as the second step.
+> **Quick answer:** Acoustic panels cut echo inside the room, so a 24-hour gym often sounds calmer and the music can run lower. They will not stop dropped weights, treadmill thuds or bass reaching a home above or beside you. For that you find the source first, then look at the floor, the door and the gaps. We have no finished 24-hour gym to show you, and I would rather say so than dress it up.
 
-**Key takeaways**
+If a neighbour has complained about your gym at night, the honest first answer is that panels probably aren't the fix. I say the same to clients. When someone asks about noise going in or out of a room, my first question is whether soundproofing is the main thing they want. If it is, we are looking at something like a soundproof door. If they just want the room less echoey and less loud inside, that is where panels come in.
 
-- Panels reduce echo and let music run lower, at night too.
-- Most night complaints are about impact and bass, which panels do not stop.
-- Flooring, platforms, door seals and wall build-ups handle neighbour noise.
-- A 24-hour gym near homes should be checked before you sign the lease.
+## Why a thud travels
 
-## Why is a 24-hour gym different?
+A dropped plate or a treadmill footfall shakes the floor. That vibration moves through the slab and the walls of the building. Panels sit in the air of your room and soak up sound that is already travelling through the air. They do nothing for the vibration. Heavy footsteps are carried by the building structure itself, which is why panels are the wrong tool for them.
 
-A normal gym has staff who turn the music down, tell people off for dropping bars and lock up at night. A 24-hour gym runs unstaffed for most of the night. The music is usually on all the time, members come and go through the doors, and nobody is there to notice that the room has become loud. The front desk may be a CCTV camera and a phone, so a member calling for help also has to be heard over the music.
+The weakest point rules. Take a wall that blocks 50 dB and put a 2 m² door in it that blocks 30. The whole wall now blocks about 40. The door drags it down. Stuffing rockwool into a wall, with nothing heavy and sealed over it, only adds a few dB. Noise gets out through the door, especially the gaps at the bottom and sides, and then the window. Fixing those often does more than adding material to a wall. We supply and install soundproof doors, windows and door seals.
 
-At night everything outside is quieter. The same thud that disappears into daytime traffic carries clearly into a bedroom at 2 am. Homes above or beside a 24-hour gym are the biggest risk, and in Singapore a 24-hour gym is often in a shop unit under or next to flats.
+A thin layer on a wall won't stop heavy noise through a shared wall or floor. That needs mass and structure. We will tell you if that is what your room needs.
 
-## What do panels actually fix?
+## Where I would start with a complaint
 
-Panels fix the sound inside the room. A gym floor with a hard ceiling, mirrors and a bare slab echoes for several seconds, so music and clanks smear together. Members turn the music up to hear it. After treatment, the same music is clearer at a lower level, and the room feels calmer. That is the real benefit in a 24-hour gym: a lower, steadier level that is easier to keep to a night limit.
+Listen where the neighbour hears it, at the hour they hear it. Work out whether it is music and voices, or thuds. Music travels through the air and leaks at doors, windows and gaps. Thuds travel through the floor. Test before you spend.
 
-Panels also help at the front. A phone call or a member speaking to a help line is easier to follow when the room is not ringing.
+The simple things come first: a lower music limit after a set hour, speakers that are not fixed to a shared wall, free weights kept away from the shared wall and the floor above or below, and gaps around doors and windows sealed. Where weights land is a flooring job, with platforms and thick rubber from a flooring contractor. Panels inside the gym come after that, so the room is less loud to begin with.
 
-## What do panels not fix?
+I won't promise that complaints stop. What I would suggest is a phone clap test before and after, to see what changed inside the room, and listening again where the neighbour hears it.
 
-Dropped plates, deadlifts, treadmill footfalls and bass from speakers travel through the floor slab and walls as vibration. Panels sit in the air of the room. They do not stop that.
+## What panels do inside a 24-hour gym
 
-Panels will not stop your neighbours hearing the gym. Not on their own. That needs work at the source and in the structure:
+Panels help cut the echo and the loudness inside the room. A hard gym rings, and the echo time (RT60) is how long that ring takes to fade by 60 dB. When the room rings less, the music can often run lower and still sound full, and the floor feels calmer at any hour. A phone call at the front desk can be easier to follow when the room is not ringing.
 
-- thick rubber flooring and lifting platforms in the weights area
-- treadmill pads and isolation under heavy machines
-- music zoned away from shared walls, with a lower limit after a set hour
-- solid doors with seals, kept closed
-- a wall build-up where the gym shares a wall with a home
+I don't have a measured level change from a 24-hour gym to quote, so I won't give you a number.
 
-Read [treatment vs soundproofing](/blog/acoustic-treatment-vs-soundproofing-singapore) and [can panels help with neighbour noise](/blog/can-acoustic-panels-help-neighbour-noise).
+![24-hour gym noise infographic](images/24-hour-gym-acoustics-infographic.png)
 
-## What we proposed for a gym with a night-noise complaint
+## Where the panels would go
 
-One gym came to us with a night-noise complaint from next door. The noise was weights hitting the floor, which is impact noise, so we did not offer echo panels as the answer. We proposed an insulated wall build-up on the shared wall for the airborne part, and told the owner that the impact itself has to be dealt with at the floor, with platforms and thicker rubber. This was a proposal, not finished work. It shows the right order: fix the source and the structure first, then treat the room.
+I would hang clouds over the main floor, about 300 mm below the slab between the beams, working around the lights, aircon and sprinklers. On the walls I would mix heights: some panels above the racks and machines, and some at head height where the wall is free, because that is where you hear the sound. The mirrors stay plain. The ceiling side is covered in [acoustic ceiling panels for gyms](/blog/acoustic-ceiling-panels-for-gyms).
 
-![24-hour gym noise plan infographic](images/24-hour-gym-acoustics-infographic.png)
+## Before you sign the lease
 
-## Where do the panels go?
+A 24-hour gym can run with little or no staff overnight, so nobody is there to turn the music down or tell people to stop dropping bars. A unit with homes above or beside it is high risk. The same thud that disappears into daytime traffic carries into a bedroom at 2 am. If you are choosing a unit, ask what is above and beside it, and where the free weights will go. Moving them is easier before you fit out.
 
-**Ceiling clouds over the main floor.** The ceiling is the biggest free surface. We hang 1200×600×50 clouds about 300 mm below the slab between beams, and lower panels work harder because sound reaches both faces. Work goes around lights, aircon and sprinkler heads. See [acoustic ceiling panels for gyms](/blog/acoustic-ceiling-panels-for-gyms).
+## What it costs
 
-**High on the walls.** Above rack and machine height, away from plates. Keep mirrors plain.
+Our 50 mm wall panels are S$185 each supplied and installed, so 10 panels are about S$1,850 and 20 are about S$3,700. Clouds and ceiling panels are quoted after we see the room. Supply-only wall panels start from S$120. Scaffold for tall ceilings, night or Sunday work and custom sizes cost extra and are quoted separately. Doors, windows and seals depend on the size, the opening and what is there already, so we quote them from photos and measurements.
 
-**Near the front.** A few panels at the desk or entrance help phone calls and CCTV talk-back.
+## Installing in a gym that never closes
 
-> **Not sure what your room needs?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). Tell us what is above and beside the unit.
-
-## What a ceiling does in a gym-type room
-
-We have no finished 24-hour gym to quote, so here is a design for a gym-type room. For two personal training studios, each about 300 m³, our calculator estimated the echo time falling from 3.52 s to about 2.8 to 3.0 s with hung clouds alone. That is a modest 16 to 23 percent. A clap would still ring for nearly 3 seconds. Walls add the rest.
-
-| Room | Before | After ceiling clouds only | How we got it |
-| --- | --- | --- | --- |
-| Studio, about 300 m³ | 3.52 s | 2.79 to 2.97 s | Calculated, design |
-
-These are calculated, not measured. A calm speech room is nearer 0.6 to 0.8 s.
-
-For a finished ceiling install in a fitness studio, see [Schola Pilates Studio on our projects page](/projects/schola-pilates-studio).
-
-## How many panels and what does it cost?
-
-As a rule of thumb, the total panel area is roughly 20 to 40% of the room's wall area, with the top end for loud, hard rooms such as a gym floor. Those panels can go on the walls, the ceiling or both. The target echo time sets the final count. As example maths, a first stage of 15 to 25 panels over one training area at S$185 per 50 mm panel supplied and installed is about S$2,775 to S$4,625. Larger floors are priced from the plan. Supply-only starts from S$120 per panel. Scaffolding for ceilings above about 3 m, night or Sunday work and custom sizes are quoted separately. Flooring and wall build-ups are separate work again. See [acoustic panel prices](/blog/acoustic-panels-singapore-price).
-
-## How does the install work?
-
-Panels are made to order in about 4 to 6 weeks, per our production schedule. A studio-sized area takes a few hours to 1 to 2 days. A 24-hour gym never closes, so we can plan an install in the quietest window. Night or Sunday installs are possible with a surcharge. Equipment is photographed, moved and put back, and we prepare method statements and risk assessments for building management. Fire-safety papers go through your consultants, and we coordinate.
+A gym that never closes still has a quiet window, and that is when we would come. Tell us when yours is. Night or Sunday work is quoted separately. The panels are made to order and take 4 to 6 weeks, and most installs take a few hours to two days. If your building wants a method statement and risk assessment, we prepare them. We would agree any equipment moves at the site visit.
 
 ## Questions people ask
 
 ### Do acoustic panels stop a 24-hour gym disturbing neighbours?
 
-No, not on their own. They reduce echo inside the gym. Dropped weights and bass travel through the slab and walls, and flooring, platforms and wall build-ups address that.
-
-### What causes most night complaints at 24-hour gyms?
-
-Dropped weights, treadmill footfalls and bass from speakers. They are impact and structure-borne sounds.
-
-### Will panels let me turn the music down?
-
-Often yes. A room with less echo sounds clearer at a lower level, so a night limit is easier to keep.
-
-### Should I check the location before leasing?
-
-Yes. A unit with homes above or beside it is high risk. Ask about the structure, the neighbours and any past complaints before you sign.
+Not on their own. They reduce echo inside your room. Music leaking out goes through the air, and the door and its gaps are the first place we look. Thuds from weights go through the floor, and that is a flooring job.
 
 ### What should I do first about neighbour complaints?
 
-Find the source. Weights, treadmills and speakers each need a different fix. Start with flooring and platforms, then walls and doors. Panels come after.
+Find the source. Listen where the neighbour hears it, at the hour they hear it, and work out whether it is music or thuds. Then start with the simple things: night rules, where the speakers are, and where the free weights sit.
 
-### Can panels help with the front-desk phone and CCTV?
+### Will panels let me turn the music down?
 
-Yes. A calmer room makes calls and talk-back easier to follow.
+Often, yes. Less echo means the same music sounds clear at a lower level. It will not make the weights quieter.
+
+### Should I check the location before leasing?
+
+Yes. Ask what is above, below and beside the unit. A unit with homes next to it is high risk, whatever the panels do.
+
+### Can panels help with the front-desk phone and CCTV talk-back?
+
+They can. A member speaking to a help line is easier to follow when the room is not ringing. This is general, not something we have measured in a 24-hour gym.
 
 ### Can you install without closing the gym?
 
-Usually yes. We work one zone at a time in your quietest hours, and night or Sunday installs are possible with a surcharge. Equipment in that zone is photographed, moved and put back.
+We can often install after hours. Tell us your quiet window. Night or Sunday work is quoted separately.
+
+### Can you promise the complaints will stop?
+
+No. I would suggest a phone clap test before and after, to see what changed inside the room, and listening again where the neighbour hears it.
 
 ## Get a straight answer for your room
 
-During the site visit we bring sample panels so you can hear the difference in your own gym before you decide. The first step is a free virtual assessment: send photos or a short video on WhatsApp (+65 8930 1905), and tell us what is above and beside the unit. We will say plainly what panels fix and what they do not.
+Send photos or a short video of the gym by WhatsApp (+65 8930 1905), and tell us what is above and beside the unit and when the neighbour hears it. That is a free virtual assessment, and we will say plainly what panels fix and what they don't. We also do free site visits, and we can bring sample panels.
 
 **[WhatsApp us a photo](https://wa.me/6589301905)** · **[Request a free quote](/contact)** · **[See prices](/pricing)**
 

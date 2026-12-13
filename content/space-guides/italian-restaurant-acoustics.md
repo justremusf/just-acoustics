@@ -1,17 +1,17 @@
 ---
 title: "Italian Restaurant Acoustics: How to Keep a Trattoria Lively but Not Loud"
-seo_title: "Italian Restaurant Acoustics: Tiles, Ovens, Tables"
-meta_description: "Why Italian restaurants get loud, and where acoustic panels go around tiles, an open kitchen and a wood-fired oven. Real jobs, RT60 figures and costs."
+seo_title: "Italian Restaurant Acoustics in Singapore"
+meta_description: "How an Italian restaurant gets loud, what we did over three visits at a shophouse Italian restaurant, and how panels sit around ovens, sprinklers and lights."
 slug: "italian-restaurant-acoustics"
 url: "https://www.justacoustics.co/blog/italian-restaurant-acoustics"
 primary_keyword: "italian restaurant acoustics"
 space_type: "Restaurants & F&B"
 main_image: "images/italian-restaurant-acoustics-title.png"
-main_image_alt: "Italian restaurant dining room with ceiling acoustic clouds above long tables"
+main_image_alt: "Italian restaurant dining room with acoustic panels on the ceiling above a mustard banquette"
 infographic: "images/italian-restaurant-acoustics-infographic.png"
 author: "Remus Fung, Just Acoustics"
 updated: "2026-12-13"
-infographic_points: [["Ceiling first", "The biggest hard surface"], ["Away from the oven", "No fabric near heat or grease"], ["Mind the sprinklers", "Panels stay clear of every head"], ["About S$185", "Per panel, supplied and installed"]]
+infographic_points: [["Start where it fits", "Ceiling or walls, by the room"], ["Away from the oven", "Nothing over ovens or ducts"], ["Mind the sprinklers", "Panels stay clear of every head"], ["From S$185", "Standard 50 mm wall panel"]]
 infographic_title: "Italian restaurant sound"
 photo: "acqdine"
 ---
@@ -20,123 +20,101 @@ photo: "acqdine"
 
 *Updated 13 December 2026 · By Remus Fung, Just Acoustics*
 
-> **Quick answer:** Italian restaurants get loud because they stack hard surfaces: tile or terrazzo floors, bare walls, an open kitchen, long shared tables and a high ceiling. The fix is mostly overhead, with ceiling clouds or flush ceiling panels over the tables, plus wall panels where there is room. Keep fabric well away from the wood-fired oven, grease and the pass. Panels start from S$185 each, supplied and installed.
+Two years after we put ceiling panels into a narrow shophouse Italian restaurant, the owner messaged us: "I'd like to have more panels in the restaurant." That message is why I start with this restaurant. Most of what I can say from experience about Italian rooms comes from it.
 
-**Key takeaways**
+> **Quick answer:** Italian restaurants get loud because the room is hard, the kitchen is often open and a busy night keeps pushing the volume up. Panels on the ceiling and on walls at head height cut the reflections, so people can talk across the table without raising their voices. Keep fabric away from the oven and the pass, and let the sprinklers and lights decide the layout. Wall panels are from S$185 each, supplied and installed, and ceiling work is quoted after we see the room.
 
-- The ceiling is usually the biggest hard surface, so most of the treatment goes there.
-- Fabric panels stay clear of heat, grease and steam, so the oven and pass zone is left alone.
-- Sprinklers set the layout. Panels stay clear of every head, and we follow the sprinkler clearances.
-- Panels cut echo inside the room. They do not stop sound reaching the neighbours.
+## Three visits to one restaurant
 
-## Why is an Italian restaurant so loud?
+[Acqua E Farina](/projects/acqua-e-farina) is a shophouse Italian restaurant with about 30 seats. The problem was simple. A narrow room with hard walls, a hard floor and a busy dinner service gets loud fast, and conversations at one table carried to the next.
 
-A trattoria is meant to feel busy, and the room does the rest. Stone or tile floors, terrazzo bars, glass-fronted wine displays, plastered walls and a bare ceiling reflect almost every word. A shared long table puts a dozen conversations in a row, each guest raising their voice to be heard over the one beside them.
+In 2024 we started with ceiling panels, a cloud and an oval baffle near the shopfront, and came back the same year to add more. In August 2026 we visited with the owner and picked the wall areas that still needed help. The new panels are a row of wide greige fabric panels above the mustard banquette, panels in a rear alcove, and angled ones that follow the slope under the staircase. We matched them to the colour and size of the earlier panels, so the room looks like one design.
 
-The measure is RT60, the time a sound takes to fade. Restaurants feel comfortable at around 0.8 to 1.0 s, which is general guidance. A hard, untreated dining room can sit well over two seconds. At that point guests lean in and shout, staff repeat themselves, and the room gets louder as it fills.
+The restaurant is closed on Mondays, so we installed on a Monday morning, as we had before. The wall panels took about an hour, with very little drilling or dust. Dinner service is calmer now and guests can talk across the table. We have no measured before and after figures for this job, so I won't make any up.
 
-## What makes Italian restaurants specific?
+## Why these rooms get loud
 
-- **Tiles and terrazzo.** Beautiful and hard. We do not cover them. We absorb overhead instead.
-- **Open kitchen and pizza oven.** Pans, extraction and orders travel straight into the dining room. See [open kitchen noise](/blog/open-kitchen-noise-restaurant-singapore).
-- **Long shared tables.** More people within shouting distance, so more voices stack up.
-- **High ceilings in shophouses.** Tall rooms sound bigger and echo longer. See [high ceiling restaurant options](/blog/high-ceiling-restaurant-acoustic-options).
-- **Music.** Lively music invites louder talk. Lowering it helps, and panels let you keep a good volume without competing.
+Hard floors, hard walls, glass and a bare ceiling all send sound back into the room. When voices compete with the reflections, people talk louder, which makes the room louder again. That is the loop a busy dinner service gets stuck in.
 
-## Where should the panels go?
+Many Italian restaurants add an open kitchen, where pans, extraction and orders carry straight into the dining area. See [open kitchen noise](/blog/open-kitchen-noise-restaurant-singapore). A high ceiling adds its own problem. More air means the sound takes longer to die away. See [high ceiling restaurant options](/blog/high-ceiling-restaurant-acoustic-options).
 
-Ceiling first. In a typical restaurant it is the largest bare surface and the one nothing else is hanging on. The lower a panel hangs, the harder it works, because sound reaches both faces and the air gap behind helps with lower tones.
+## What echo time should an Italian restaurant aim for?
 
-You have three ceiling options.
+There is no single RT60 target for a restaurant. RT60 is the time sound takes to fade, and a classroom has a figure to aim for. A restaurant does not. The standard we work from, DIN 18041, asks a restaurant for enough absorption for its size and leaves the decay time open.
 
-1. **Flush to a concrete ceiling.** Neat and low profile.
-2. **Flush to a false ceiling.** Hooks in the ceiling with spring loops on the panel.
-3. **Suspended as clouds or baffles.** Wire kits hang them at a set height, often lined up with the lights.
+So I do not hand you a magic number. What I look for is a room where people at one table can talk at a normal volume and the place still feels lively.
 
-Wall panels go on long runs with no kitchen, display or windows, ideally at head height above banquettes or benches.
+## Ceiling or walls?
 
-![Italian restaurant acoustics infographic](images/italian-restaurant-acoustics-infographic.png)
+Acqua started on the ceiling and moved to the walls, and each round added to the last. My honest view is that the position matters less than people think. Panels absorb the echo wherever they are, so the same panels on the walls give about the same result as on the ceiling. Ceiling installation is more complex and costs more in labour, and ceilings are often busy with aircon, lights and other services.
 
-## How do you keep fabric away from the oven and the pass?
+Where there is free wall at head height, above a banquette for example, walls work well today. At Acqua we began overhead, and the wall above the banquette is where the 2026 panels went. In a restaurant the walls are often taken by windows, shelving or a display, and then the ceiling is the answer. Using both usually works best.
 
-Fabric panels do not like heat, grease, steam, open flames or scent-diffuser mist. The wood-fired oven, the pass and the cooking line are all places where grease and heat build up. We stay well back from them and treat the dining side instead. A short row of clouds above the nearest tables, well back from the heat, still helps.
+The ceiling options are covered in [restaurant ceiling panels: suspended or flat](/blog/restaurant-ceiling-panels-suspended-vs-flat-mounted).
 
-Sprinklers need the same care. We keep panels clear of the heads and follow the sprinkler clearances, and we work around track lights and aircon outlets.
+## Oven, pass and grease
 
-> **Not sure what your room needs?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). We will tell you how many panels, where they go and the price. See our [restaurant acoustic panels](/spaces/restaurants).
+If your kitchen is open, with an oven and a pass facing the room, we keep panels away from wet or grease-heavy zones. My rule is short: nothing over the ovens or on the duct bulkhead. You can still treat the dining room around that. Put the panels on the dining side, well back from the heat and the cooking line.
 
-## Which panel suits an Italian restaurant?
+## Sprinklers and lights decide the layout
 
-Flexi fabric panels come in 600×600, 1200×600 and 1800×600 mm, in 25 mm (NRC 0.80) or 50 mm (NRC 1.00). For a restaurant, 50 mm is the usual choice. There are 39 colours, so clouds can match warm timber, olive green or a plaster tone, and printed panels can carry a mural or a logo. White melamine ceiling panels are also available for ceilings.
+Sprinklers set the layout, so the panel count is only final once we have measured them on site. Panels stay clear of every head, and we do not move, cover or modify one. How far they must sit from a head depends on the building and its fire engineer, who can ask for more room than we first drew.
 
-## How many panels, and what does it cost?
+Track lights decide where rows can sit, and aircon outlets have to stay clear.
 
-As a rule of thumb, the total panel area is roughly 20 to 40% of the room's wall area, with the top end for loud, hard rooms. Those panels can go on the walls, the ceiling or both. The target echo time sets the final count.
+## Keeping the look of the room
 
-A worked example: a dining room with 100 m² of wall and 30% coverage in 1200×600 panels needs about 42 panels. At S$185 per panel, supplied and installed, that is about S$7,770. Supply-only starts from S$120 per panel. Scaffolding for tall shophouse ceilings, night or Sunday work and custom sizes are quoted separately. Your exact count comes from photos or a visit.
+The panels should look like part of the design. At BaconKing we matched wine-red panels to the red feature wall, and when the manager worried the wall might look too full on one side, we did a quick video call to show the layout. They sat evenly, so the wall stayed balanced.
 
-## What did we do at Acqua E Farina?
+Our Flexi fabric panels come in 600×600, 1200×600 and 1800×600 mm, in 50 mm (NRC 1.00, our standard) or 25 mm (NRC 0.80), in 39 colours. Printed panels can carry artwork. Colour matching and custom prints usually cost more than standard fabric. White melamine ceiling panels are also available.
 
-[Acqua E Farina](/projects/acqua-e-farina) is an Italian restaurant where we fitted custom ceiling clouds plus wall panels, about 20 or more panels in all. The ceiling was the biggest hard surface, so most of the treatment went overhead. Guests can talk without shouting. Read the [full case study](/blog/acqua-e-farina-restaurant-acoustic-case-study).
+> **Want a second opinion on your dining room?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). You get a panel count, positions and a price. See our [restaurant acoustic panels](/spaces/restaurants).
 
-We have no measured before and after figures for that job, so we do not quote any.
+## What to budget
 
-For another Italian restaurant we designed, we proposed 18 panels flush to the ceiling. Every panel sits at least 600 mm clear of every sprinkler, and the layout was checked with the fire-protection engineer. It is a design, not finished work, and it shows how sprinklers decide where panels can go. See [restaurant ceiling panels](/blog/restaurant-ceiling-panels-suspended-vs-flat-mounted).
+Standard 50 mm wall panels are from S$185 each, supplied and installed, so ten come to about S$1,850 and 20 to about S$3,700. Supply only is from S$120. Ceiling panels, scaffolding for high ceilings, night or Sunday work and custom sizes are quoted after we see the room. The typical range for restaurants and cafés is S$2,000 to S$6,000, and a larger dining room costs more.
 
-## Why does the ceiling matter? A restaurant we designed
+## Noise that panels leave alone
 
-This is a restaurant design, not an Italian job, but it shows the effect clearly. The room is 632 m³. All figures are calculated by our room calculator.
+Panels do not stop noise from a neighbouring unit, and they do not stop sound travelling through a shared wall, which goes through the structure. A noisy extraction fan or a compressor has to be fixed at the machine. Panels will not do it. We do supply and install soundproof doors, windows and door seals if sound leaking out is the problem.
 
-| Stage | RT60 | How we got it |
-|---|---|---|
-| Untreated room | 3.9 s | Calculated, design |
-| Walls only, first option | 2.1 s | Calculated, design |
-| More wall panels | 1.9 s | Calculated, design |
-| Walls plus 23 ceiling panels | 1.5 s | Calculated, design |
+## Fitting it in around service
 
-A time of 3.9 s means a clap rings for almost four seconds. Walls alone brought it to about 2 s and then barely moved. The ceiling panels took it to 1.5 s. That is still above the 0.8 to 1.0 s comfort range, so a room like this would need more coverage to get there, but it is a very different room from 3.9 s.
-
-## What will panels not do?
-
-Panels do not stop sound reaching the neighbouring unit or the corridor. Not on their own. Extraction fans, compressors and music bass through the slab need quieter equipment, vibration mounts, solid walls and good seals. Panels reduce echo inside the dining room.
-
-## How does the install work?
-
-An install in a restaurant this size usually takes a few hours to one or two days. Panels are made to order in about 4 to 6 weeks, on our production schedule. We install Monday to Saturday, with night or Sunday work possible at a surcharge, so service is not disturbed. We supply method statements and risk assessments for building management.
+Panels are made to order, usually in 4 to 6 weeks. The install is the quick part. We install outside service hours so trading is not disrupted, like the Monday morning at Acqua, or the morning before opening at BaconKing. For managed buildings we prepare a method statement and risk assessment.
 
 ## Questions people ask
 
-### Do tiles and terrazzo make an Italian restaurant louder?
+### How many panels did the Italian restaurant need?
 
-Yes. They reflect nearly all sound. We do not cover them. We absorb on the ceiling and walls above them.
+The 2026 round at Acqua E Farina was nine wall panels, on top of the ceiling panels from 2024. Your count depends on the room, and we confirm it from photos or a visit.
 
 ### Can panels go near a wood-fired oven?
 
-Not close. Fabric panels should stay away from heat, grease and open flames. We place them over the dining area, clear of the oven, the pass and the cooking line.
+Not over it. We keep clear of ovens and duct bulkheads, and away from grease-heavy zones. Treat the dining room around the kitchen.
 
 ### How do panels handle sprinklers?
 
-We keep panels clear of every sprinkler head and follow the sprinkler clearances. On recent layouts that meant at least 600 mm from each head. Your fire consultant confirms the figure for your site. The fire-safety papers are done with third-party consultants. We coordinate with them but do not certify.
+They stay clear of every head, and the final count is confirmed after we measure on site. The fire engineer for your building decides the clearance.
 
 ### Will panels spoil the look of a trattoria?
 
-Not if they are chosen well. Clouds can be colour-matched to timber or plaster, or printed with artwork. They read as part of the design.
+They don't have to. There are 39 colours, and we matched the new panels at Acqua to the colour and size of the old ones. Printed panels can carry artwork.
 
-### What echo time should a restaurant aim for?
+### Should I start with the ceiling or the walls?
 
-Around 0.8 to 1.0 s is comfortable for a restaurant, as general guidance. A hard, untreated room can be well above 2 s.
+Where there is free wall at head height, I would start there, because it is quicker and cheaper to fit. If the walls are taken, the ceiling is the answer, and covering both usually works best.
 
-### Does a long shared table make a difference?
+### Will panels make the room dead?
 
-It does. More guests sit within earshot, so voices pile up. Treating the ceiling above the table helps because the sound is absorbed close to where it is made.
+Not if the coverage is balanced. The aim is a room where people can talk at a normal volume and the place still feels lively.
 
-### Can you install while we are open?
+### Do we have to close for the install?
 
-We usually install outside service hours. Night work and Sunday work are possible with a surcharge.
+Usually not. We install outside service hours, on a closed day or before opening. The wall panels at Acqua took about an hour.
 
 ## Get a straight answer for your room
 
-During the site visit we bring sample panels so you can hear the difference in your own room before you decide. The first step is a free virtual assessment: send photos or a short video of your dining room on WhatsApp (+65 8930 1905), ideally taken at a busy hour.
+WhatsApp us photos or a short video of the dining room (+65 8930 1905), with the ceiling and lights in the shot and the ceiling height if you know it. The assessment from photos is free. If we visit, we bring sample panels and run a free sample trial in the room.
 
 **[WhatsApp us a photo](https://wa.me/6589301905)** · **[Request a free quote](/contact)** · **[See prices](/pricing)**
 

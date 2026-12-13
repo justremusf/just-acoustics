@@ -1,7 +1,7 @@
 ---
-title: "Multi-Purpose Hall Acoustics: Why Walls Alone Are Not Enough"
+title: "Multi-Purpose Hall Acoustics: Walls, Ceiling and the PA"
 seo_title: "Multi-Purpose Hall Acoustics: A Singapore Guide"
-meta_description: "School, community and church halls echo for 3 seconds or more. How to treat a big multi-purpose hall: ceiling, walls, balls and PA, with calculated results."
+meta_description: "How to treat a school, community or church hall: why size sets the target, why big halls need the ceiling too, and what to do about balls and the PA."
 slug: "multi-purpose-hall-acoustics"
 url: "https://www.justacoustics.co/blog/multi-purpose-hall-acoustics"
 primary_keyword: "multi-purpose hall acoustics"
@@ -11,134 +11,106 @@ main_image_alt: "Large multi-purpose hall with a tall ceiling and stage"
 infographic: "images/multi-purpose-hall-acoustics-infographic.png"
 author: "Remus Fung, Just Acoustics"
 updated: "2026-12-13"
-infographic_points: [["3 to 4 seconds", "Far too long for speech"], ["Target 1.2 to 1.5 s", "Comfortable for speech"], ["Walls alone stall", "Walls only left 2.4 s or more"], ["Add the ceiling", "The biggest surface in the hall"]]
+infographic_points: [["Size sets the target", "UK school guide: 0.8 to 1.2 s"], ["Big halls: ceiling too", "One surface leaves a long echo"], ["Reach ear height", "Or bare lower walls keep ringing"], ["Keep clear of balls", "High on walls, or on the ceiling"]]
 infographic_title: "Multi-purpose hall"
 photo: "hall2"
 ---
 
-# Multi-Purpose Hall Acoustics: Why Walls Alone Are Not Enough
+# Multi-Purpose Hall Acoustics: Walls, Ceiling and the PA
 
 *Updated 13 December 2026 · By Remus Fung, Just Acoustics*
 
-> **Quick answer:** A multi-purpose hall (school, community or church) echoes because it is big, hard and tall, so a clap can ring for 3 to 4 seconds. For speech the target is about 1.2 to 1.5 s. Panels on walls help, but in a very large hall they are not enough on their own, so the ceiling is usually needed too. Keep panels high or out of reach where balls are played.
+> **Quick answer:** A multi-purpose hall echoes because it is big, hard and tall, and we estimate a big bare one at 3 to 4 seconds. The target depends on size and use: UK school guidance (BB93) puts a multi-purpose hall at about 0.8 to 1.2 s. In a big hall, panels on the walls alone are unlikely to get there, so plan the ceiling and the walls together. Where balls are played, keep panels high or on the ceiling.
 
-**Key takeaways**
+## The size of the hall sets the target
 
-- A big hall needs a lot of absorption. Walls alone often fall short of the speech target.
-- The ceiling is usually the biggest hard surface, so plan to use it.
-- Where balls fly, mount panels high, out of the strike zone.
-- A good PA still sounds muddy in an echoey hall. Treat the room first.
+One number does not fit every hall. UK school guidance (BB93) asks about 0.8 to 1.2 s in a multi-purpose hall. The German standard DIN 18041 lets the speech target grow with volume, from roughly 0.8 s in a hall of about 300 m³ to roughly 1.2 s at about 5,000 m³. Its targets are for the occupied room, so a full hall rings less than an empty one.
 
-## Why do multi-purpose halls echo so much?
+Aim lower if the hall is used by older people or anyone with hearing aids. DIN has a stricter inclusive curve for that, which works out at about 0.5 s in a hall of 300 m³. If a tender quotes a clause, check it against the standard itself.
 
-Halls are built for flexibility, not for sound. They have a hard floor for PE and events, hard walls, a tall ceiling and few soft surfaces. Sound travels a long way before it hits anything, then bounces back for seconds. That also means each word is still ringing when the next arrives.
+Assemblies, exams and sermons need clear speech. A band or a PE class can live with more echo, but not four seconds of it.
 
-Echo time (RT60) is how long a clap takes to fade. At 3.5 s, a clap rings through a whole sentence. For speech in a hall, about 1.2 to 1.5 s is a good target. It is general guidance, not a promise. See [what is RT60?](/blog/what-is-rt60-acoustic-treatment).
+Be careful with "before" figures too. We have no measured before-and-after figures for any hall job. Our starting figures are estimates, tuned to what I hear when I stand in the room, because the formulas assume the sound is spread evenly and in a hall it seldom is. I would suggest a phone clap test before and after, so you have numbers of your own.
 
-Different uses want different things. Assemblies, exams and sermons need clear speech. A band or PE class can live with more echo, but not 4 seconds of it.
+## Why one surface is not enough in a big hall
 
-## Which halls does this guide cover?
+Size is the problem. Echo time depends on the volume of air against the absorption in the room, so a big hall needs a great deal of absorption. Here is a rough sum, not a design. Take a hall of about 5,000 m³ that starts at an estimated 3.5 s. To reach 1.2 s it needs about 440 m² more absorption. A 50 mm panel at NRC 1.00 gives roughly its own face area, so that is several hundred panels. People, curtains and a stage add some, but not enough to change the picture.
 
-- School halls for assemblies, PE, CCA and exams. See [school hall acoustic treatment](/blog/school-hall-acoustic-treatment-singapore) and [exam hall acoustics](/blog/exam-hall-acoustics-singapore).
-- Community halls and function rooms. See [event venue and function hall acoustics](/blog/event-venue-function-hall-acoustics) and [community centre hall acoustics](/blog/community-centre-hall-acoustics).
-- Church halls and fellowship halls. See [church fellowship hall acoustics](/blog/church-fellowship-hall-acoustics).
-- Smaller school activity rooms, such as a CCA room used for dance, drama and clubs. Mount panels on upper walls and the ceiling, above arm and prop height.
+Wall panels cover a small share of a big hall's surfaces, so walls alone struggle to supply that. The ceiling is a large bare surface that is out of reach, and it usually has to carry part of the job. A hall of a few hundred cubic metres is a different story. It has far less air to treat, so the walls can do much more.
 
-## Why are walls alone not enough?
-
-Size is the problem. A big community hall can hold nearly 7,000 m³ of air. Wall panels cover a small share of its surfaces, and the ceiling and floor stay bare.
-
-In a community hall design of that size, we estimated the bare hall at about 3.5 s. Three wall-only options were worked out:
-
-| Option | Wall panels | Echo time | How it was got |
-| --- | --- | --- | --- |
-| Starting point | None | about 3.5 s | Estimated |
-| Tier 1 | 92 | 2.95 s | Calculated |
-| Tier 2 | 176 | 2.64 s | Calculated |
-| Tier 3 | 224 | 2.40 s | Calculated |
-
-Not one reaches the speech target of 1.2 to 1.5 s, even at 224 panels. Walls alone cannot do it in a hall like this. A ceiling is needed.
+There is a second trap. In our ray tracing of a big hall, putting all the absorption on the ceiling and leaving flat bare walls left about twice the echo time of the same absorption split between the ceiling and two adjacent walls. With the absorption kept high up, the sound kept circulating at ear height between the bare lower walls. So ceiling-only is not the answer either. Panels on the walls must reach ear height, and the ceiling carries the rest.
 
 ![Infographic: multi-purpose hall acoustics](images/multi-purpose-hall-acoustics-infographic.png)
 
-## What happens when you add the ceiling?
+## What the ceiling adds
 
-A condo function room we designed for started near 4.0 s. Two wall-only options gave about 2.1 s and 1.9 s. The third option added 16 ceiling panels and reached a calculated 1.4 s, which is into the speech range. The ceiling was what made the difference. These are calculated design figures, not site measurements.
+Hall ceilings are tall, so panels can hang as clouds. Why hung panels work harder is in [acoustic ceiling panels in Singapore](/blog/acoustic-ceiling-panels-singapore). Above about 3 m we use a mobile scaffold, which is quoted separately.
 
-Hall ceilings are often tall, so panels can hang as clouds to a set height. The lower they hang, the harder they work, because both faces absorb and the air gap helps. High ceilings mean scaffolding, which we quote separately. See [acoustic ceiling panels in Singapore](/blog/acoustic-ceiling-panels-singapore).
+I would skip acoustic curtains in a hall. A heavy curtain does absorb some, but acoustic curtains cost a lot for what they add, and if you want to cover windows for light, a normal curtain is fine. Put the money into panels.
 
-## How do you protect panels from balls?
+## Balls, knocks and keeping panels high
 
-If the hall is used for ball games, keep wall panels well above where balls fly. As a rule we keep them high on the wall, and the ceiling is the safest place because it is out of reach. Fabric panels are not made to take ball strikes, so we do not put them in the strike zone or behind goal ends. If a low wall has to be treated, tell us what is played there and we will say plainly whether it is suitable.
+We have not treated a sports hall, so this is advice, not experience. Fabric panels are not made to take ball strikes. Ceiling and high-wall positions work where impact resistance or clear wall space matters. If you need panels lower down, tell us what is played in the hall and we will say plainly whether they suit. Send a plan with the courts and goals marked.
 
-Mark the courts and goal lines on a plan, and we place panels clear of them.
+## The PA is part of the room
 
-## What about the PA system?
+A good PA does not fix an echoey hall. Each extra loudspeaker adds reverberant sound without adding direct sound at a seat, so fewer, more directional speakers aimed at the audience beat more speakers. Treatment helps the sound system work better. It does not replace it.
 
-A PA makes speech louder, not clearer. In an echoey hall, extra volume feeds more echo and the back rows hear a blur. Treat the room so speech sounds cleaner, then turn the PA down. Place speakers to aim at the audience, not at the bare back wall.
+One hall we looked at had added speakers since it was first fitted out. The processor in the AV rack sits between the mixer and the amplifiers and sets volume, tone and timing for each speaker. If nobody re-sets it when speakers are added, they reach the audience at slightly different times and speech sounds echoey and muddy, even with good acoustics. We asked their AV team for the processor model, whether it was in use and whether it was re-set when the speakers were added. A public address system also needs a speech transmission index of at least 0.5 at the listeners, which is a different test from echo time.
 
-> **Not sure what your room needs?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). We'll tell you how many panels, where they go and the price. See our [education acoustic panels](/spaces/education) and [church acoustic panels](/spaces/churches).
+## Halls and rooms we have treated
 
-## Smaller halls: what we calculated
+At Church of Christ we worked twice. The first job was the hall and the second several meeting rooms, teaching rooms and the youth room, with panels placed to suit each room and installed around church activities. Sermons and talks are now clear in the hall, and music still sounds full. At Leng Kwang Baptist Church we treated a youth room and a basement room over two jobs, scheduled around church activities. Leaders are heard clearly in the youth room and speech carries in the basement.
 
-Smaller halls respond much better to walls alone:
+The aim is not a dead room. Worship needs some warmth, so we spread the panels out and leave the room some life.
 
-| Room | Panels | Echo time | How it was got |
-| --- | --- | --- | --- |
-| Academy hall, 303 m³ | 41 wall panels | 2.07 s to 0.97 s | Calculated design |
-| Eldercare activity hall | 22 wall panels | 2.57 s to 1.47 s | Calculated design |
+## Phasing, install and cost
 
-These are designs, calculated by our room calculator and not measured. Church social halls often ring for 2 to 3 seconds before treatment and respond the same way. In halls of around 300 m³, wall panels alone give a large cut. A room this size should also aim lower than a big hall, because the 1.2 to 1.5 s target is for large volumes. As the hall gets bigger, plan on the ceiling.
+A large hall can take several days, especially with scaffolding. We can phase the work around services or school terms and agree the order with you. Panels are made to order, usually 4 to 6 weeks, so plan a term ahead if you want the holidays.
 
-## What have we installed in halls and churches?
-
-At Church of Christ, we designed, made and installed about 13 tall custom wall panels in a week. At Leng Kwang Baptist Church we matched the fabric to the wood finishes so the panels blend in. See our [church acoustic panels](/acoustic-treatment/church-acoustic-panels).
-
-## How many panels, and what does it cost?
-
-As a rule of thumb, the total panel area is roughly 20 to 40% of the room's wall area, with the top end for loud, hard rooms. Those panels can go on the walls, the ceiling or both. The target echo time sets the final count. Use 50 mm panels (NRC 1.00) in a hall. Tall 1800×600 panels suit high walls, and white melamine panels are an option for the ceiling. At S$185 per 50 mm panel supplied and installed, 100 panels is S$18,500 as example maths. Hall projects are often phased by wall or by term. Scaffolding, night or Sunday work and custom sizes are quoted separately. The exact count comes from photos or a visit.
+Smaller church rooms start around S$1,500, and many hall projects run S$4,000 to S$6,000 and above. A large hall is quoted after we see the room, and scaffold, night or Sunday work and custom sizes are quoted separately.
 
 ## Will panels stop hall noise reaching the classrooms next door?
 
-No, not on their own. Panels cut echo inside the hall. They do not stop a band, drums or PE noise reaching the classrooms next to it. That needs solid walls to the slab, sealed doors and a heavier build-up.
-
-## How does the install work?
-
-A big hall takes several days, so plan a term ahead and use the school holidays. See [school holiday installation](/blog/school-holiday-acoustic-panel-installation). Panels are made to order on our production schedule, about 4 to 6 weeks. Standard installs run Monday to Saturday. Night or Sunday work carries a surcharge. We provide method statements and risk assessments.
+No, not on their own. Panels cut echo inside the hall. A band, drums or PE noise reaching the next room goes through walls, doors and gaps, and that needs soundproofing work. We supply and install soundproof doors, windows and seals, so we can tell you which one is the weak point.
 
 ## Questions people ask
 
 ### What is a good echo time for a multi-purpose hall?
 
-For speech, about 1.2 to 1.5 s. That is general guidance for halls.
+It depends on size and use. UK school guidance puts a multi-purpose hall at about 0.8 to 1.2 s, and a large hall can run a little longer for speech. Anyone with hearing aids needs a lower figure.
 
 ### Can wall panels alone fix a big hall?
 
-Not on their own. In a design for a hall of nearly 7,000 m³, even 224 wall panels only reached a calculated 2.40 s. A ceiling is needed.
+Unlikely. A big hall has so much air that walls alone cover a small share of the absorption it needs. Plan the walls and the ceiling together, and keep the wall panels down to ear height.
 
 ### Will panels get hit by balls?
 
-Not if they are placed high on the walls or on the ceiling, which is where we put them in a sports hall. We keep panels out of the strike zone and clear of goals.
+Keep them high on the wall or on the ceiling. We have not treated a sports hall, and fabric panels are not made to take ball strikes.
 
 ### Do we need to treat the ceiling?
 
-In a tall or large hall, usually yes. It is the largest hard surface and the easiest place to keep out of reach.
+In a tall or large hall, usually yes. It is a big bare surface, and it is out of reach.
 
 ### Will it improve our PA?
 
-A calmer room makes speech easier to follow, so you can often run the PA lower. Aim speakers at the audience.
+A calmer room makes speech easier to follow. Have the processor settings checked and aim the speakers at the audience.
 
 ### Can we do it in phases?
 
-Yes. Start with the rear wall and the ceiling, then add side walls.
+Yes. We agree the order with you, around services or school terms.
 
-### Does it help the room next door?
+### How do we clean the panels?
 
-No. Panels cut echo inside only. Sound reaching neighbours needs seals and solid walls.
+Vacuum gently, or wipe with a dry or slightly damp cloth. Do not soak them.
+
+### Are acoustic curtains worth it?
+
+I would skip them. Put the money into panels.
 
 ## Get a straight answer for your room
 
-During the site visit we bring sample panels so you can hear the difference in your own room before you decide. The first step is a free virtual assessment: send photos or a short video of the hall on WhatsApp (+65 8930 1905), with the rough size and ceiling height.
+WhatsApp photos or a short video of the hall (+65 8930 1905), with the rough size and ceiling height, for a free virtual assessment. Ask for the free sample trial when we visit the site.
 
 **[WhatsApp us a photo](https://wa.me/6589301905)** · **[Request a free quote](/contact)** · **[See prices](/pricing)**
 
@@ -151,4 +123,5 @@ During the site visit we bring sample panels so you can hear the difference in y
 - [Acoustic ceiling panels in Singapore](/blog/acoustic-ceiling-panels-singapore)
 - [Exam hall acoustics](/blog/exam-hall-acoustics-singapore)
 - [What is RT60?](/blog/what-is-rt60-acoustic-treatment)
+- [Church acoustic panels](/acoustic-treatment/church-acoustic-panels)
 - [Our projects](/projects)

@@ -1,7 +1,7 @@
 ---
 title: "How to Reduce Echo in a Conference Room and Make Speech Clear"
 seo_title: "How to Reduce Echo in a Conference Room"
-meta_description: "Long table, glass walls, video-call mics: where echo comes from in a conference room, where panels go, and what we calculated for real meeting rooms."
+meta_description: "Where conference room echo comes from, where the panels go, what to do about glass walls and video-call kit, and how we treated Amazon's meeting room."
 slug: "improve-speech-clarity-conference-room"
 url: "https://www.justacoustics.co/blog/improve-speech-clarity-conference-room"
 primary_keyword: "how to reduce echo in conference room"
@@ -11,7 +11,7 @@ main_image_alt: "Conference room with a long table, acoustic wall panels and a g
 infographic: "images/improve-speech-clarity-conference-room-infographic.png"
 author: "Remus Fung, Just Acoustics"
 updated: "2026-12-13"
-infographic_points: [["Over the table", "The mics sit right under it"], ["Side and rear walls", "The wall facing the camera first"], ["Glass stays glass", "Treat the walls around it"], ["Fix the room first", "Mics can't remove echo"]]
+infographic_points: [["Walls first", "Small rooms: seated head height"], ["Ceiling next", "Bigger, taller rooms need it"], ["Glass", "Treat around it, or cover it"], ["Room before mics", "Mics can't remove the echo"]]
 infographic_title: "Clear conference calls"
 photo: "office"
 ---
@@ -20,122 +20,89 @@ photo: "office"
 
 *Updated 13 December 2026 · By Remus Fung, Just Acoustics*
 
-> **Quick answer:** Echo in a conference room comes from hard surfaces facing each other: a glass wall, a bare ceiling and a long table. To fix it, add acoustic panels to the ceiling over the table, the side walls and the rear wall facing the camera. Aim for about 0.6 to 0.8 s of echo for meetings. Treat the room first, then set up the video-call microphones and speakers.
+> **Quick answer:** Echo in a conference room comes from hard surfaces facing each other: glass, a bare ceiling and a big table. In a small meeting room, panels on the walls at seated head height usually do most of the work. In a bigger or taller room the ceiling matters more, and the ceiling plus two neighbouring walls is the most reliable mix. A small meeting room should land at roughly 0.4 to 0.6 s of echo time, a little more for a big boardroom. Treat the room before you buy new microphones.
 
-**Key takeaways**
+## What the other end of the call heard
 
-- Words blur when each one is still ringing as the next arrives.
-- Treat the ceiling over the table first, then the side walls and the rear wall facing the camera.
-- Glass cannot take panels, so treat the walls around it and the ceiling.
-- A new microphone system captures the echo. It does not remove it.
+Amazon's video-call meeting room was in use all day. The walls were smooth and there was glass, so voices echoed, and the people on the other end heard a boxy, hollow sound. The team wanted a fix that would not change how the room looked, and they needed clear visuals to show people inside the company before anyone could say yes.
 
-## Why does a conference room echo?
+We visited first and matched a fabric to the wall colour on site. Then we sent a short video walk-through, a plan with 3D visuals and the product details, with two options: strips of panels on the walls, or full wall coverage. They chose full coverage, about 30 m² of wall, using our fabric track panel system in a fabric called Champagne. Slim tracks go on the existing walls and the fabric is stretched over an acoustic core. We mounted the TV and video bar back on top afterwards.
 
-A typical conference room is a box of hard surfaces. The table top is hard, the ceiling is concrete or board, one wall is often glass, and another has a whiteboard or screen. Sound from a speaker leaves their mouth, hits several of these and returns to every listener a fraction of a second late. It overlaps the next word.
+The install took two working days during office hours. We picked days with no events in the space or next door, worked with a permit to work and a building escort, and kept the doors closed. The noisy part was mostly day one, and there was no smell, because nothing is painted or glued on site. Every wall now soaks up sound, in a colour so close to the old one that the room looks almost the same as before.
 
-Consonants carry the meaning in speech, and they are quiet and short. They get lost first. That is why a room can feel loud yet hard to follow.
+## Why a conference room echoes
 
-For a long narrow room, sound also runs the length of the table and bounces off the far end. People at the far end hear the speaker plus a repeat.
+Look at what is in the room: a hard table, a concrete or board ceiling, a glass wall, a whiteboard or a screen. Each one throws the sound back, and it reaches every listener a fraction late, on top of the next word. Consonants are short and quiet, so they go first. That is why a room can feel loud and still be hard to follow.
 
-Echo time (RT60) is how long a clap takes to fade. For meetings, about 0.6 to 0.8 s is comfortable. See [what is RT60?](/blog/what-is-rt60-acoustic-treatment).
+In a long narrow room the sound also runs down the table and bounces off the far end, so the people there hear the speaker and a repeat.
 
-## What makes video calls worse?
+## Where the panels go
 
-On a call, the room is heard twice. The people in the room hear the echo, and the people on the other end hear the room through the microphone. A ceiling mic or video bar picks up the far end of the table plus every reflection. The speakers add the remote voice back into the same room, which the system then tries to cancel. In a bare room the echo canceller works much harder, and voices sound thin or boxy.
+In a small meeting room, start with the walls, at seated head height. The panels have to reach where ears are, so use the free wall at that height before anything else. In our own ray tracing of a small room treated only on the ceiling, flat bare walls left the echo about twice as long as walls that scatter sound. That is why the walls come first in a small room.
 
-Panels give the system a cleaner room to work with. See [video-conferencing room acoustics](/blog/video-conferencing-room-acoustics) and [room too echoey for video calls](/blog/room-too-echoey-for-video-calls).
+As the room gets bigger or taller, the ceiling matters more. On a ceiling we line the panels up with the lights, in the same rows, so it looks tidy. We keep clear of lights, vents and sprinklers. Why hung panels work a little harder than flush ones is in [acoustic ceiling panels in Singapore](/blog/acoustic-ceiling-panels-singapore).
 
-## Where do the panels go?
-
-**1. The ceiling over the table.** This is usually the largest bare surface, and it sits directly above the mics and every mouth. Panels flush to the ceiling work well. A suspended cloud hung a little lower works harder, because sound reaches both faces and it sits closer to the table. We work around lights, aircon vents and sprinklers, and keep panels clear of sprinklers.
-
-**2. The side walls.** Fit panels at seated head height and above, on the walls beside the table.
-
-**3. The rear wall facing the camera.** Sound from the screen speakers travels down the table, reflects off the rear wall and returns to the mics. This wall is also what the far end sees on video, so panels here tidy the picture as well.
-
-**4. The wall behind the screen.** This is a lower priority, and often has a TV or whiteboard.
-
-See [ceiling vs wall panels](/blog/ceiling-panels-vs-wall-panels-acoustic-treatment-singapore).
-
-Use 50 mm panels (NRC 1.00) on the ceiling and the rear wall. 25 mm (NRC 0.80) is enough on side walls in a small room. Sizes are 600×600, 1200×600 and 1800×600 mm in 39 colours, and printed panels can carry a logo behind the head of the table.
+If you have to choose, pick the ceiling and two walls that meet at a corner. In our ray tracing the room behaved as calculated when the absorption was split that way, and rang longer than calculated when it all went on one surface. Treating only two walls is a fair budget option, with a smaller result. See [treating only two walls](/blog/treating-only-two-walls-meeting-room-acoustic-panels) and [ceiling vs wall panels](/blog/ceiling-panels-vs-wall-panels-acoustic-treatment-singapore).
 
 ![Infographic: reducing echo in a conference room](images/improve-speech-clarity-conference-room-infographic.png)
 
-## What do you do about glass walls?
+## What to do about glass
 
-Panels cannot go on glass, and we do not cover it. Instead, treat everything around it. Put panels on the opposite wall, add ceiling coverage and use side walls for the rest. If the glass is a full wall, a heavier curtain or blind can help a little when closed. At Capital Asia Investments, one of three meeting rooms we treated had a glass wall and a concrete ceiling, and that room needed more coverage than the others. See [echo in glass-walled meeting rooms](/blog/how-to-reduce-echo-in-glass-walled-meeting-rooms).
+Treat the walls and ceiling around the glass first. A drone training centre we treated asked whether its long run of windows needed panels. We told them the windows were not the main cause of the echo and are hard to cover, and that panels on the walls cut the build-up in the whole room.
 
-## Can we treat only two walls?
+When the glass is the problem, we can fix panels over it. For one glass partition we proposed rows of panels across it, and told the client plainly that they would cut the echo and soften voices from the room next door, but would not fully block speech through glass. A heavy curtain, closed, helps a little. I would not pay extra for an acoustic curtain. Panels do more for the money. See [echo in glass-walled meeting rooms](/blog/how-to-reduce-echo-in-glass-walled-meeting-rooms).
 
-Often yes, when the budget is tight. Choose two walls that meet at a corner, one long and one short. That puts a panel face in the way of the back-and-forth bounce in both directions. Ceiling coverage then does more than a third wall. Keep in mind the result is smaller than treating three sides plus the ceiling. See [treating only two walls](/blog/treating-only-two-walls-meeting-room-acoustic-panels).
+## Microphones, video bars and speakers
 
-> **Not sure what your room needs?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). We'll tell you how many panels, where they go and the price. See our [office acoustic panels](/spaces/offices).
+Do these after the room is treated. A video bar can cancel the far-end voice coming out of your own speakers. It cannot fully take away the room's own ringing, so in a bare room the far end still hears it.
 
-## How should mics and speakers be placed?
-
-Do this after the room is treated, so the system is set up for the finished space.
-
-1. Put microphones close to people: table mics, or a mic bar aimed at seats.
-2. Keep speakers out of corners, which boost low tones.
-3. Place the video bar below the screen, not behind it.
-4. Mark the camera, mic and speaker positions on a simple layout and share it with us, so panels do not block them.
-
-## Two meeting rooms we designed for: calculated before and after
-
-| Room | Panels | Echo time | How it was got |
-| --- | --- | --- | --- |
-| Meeting room we designed for, about 28 m³ | 14 wall panels | 1.30 s to 0.49 s | Calculated by our room calculator |
-| Small meeting room we designed for, about 27 m³ | 12 wall panels | 1.18 s to 0.44 s | Calculated by our room calculator |
-
-These are designs, calculated, not site measurements. A drop from 1.30 s to 0.49 s means a clap that rings for over a second would fade in about half a second. That is a little drier than the 0.6 to 0.8 s guide, which suits a small room used mostly for video calls.
-
-We have also treated the meeting rooms at Amazon, with a fabric track panel system in the colour Champagne, and three rooms at Capital Asia Investments with wall and ceiling panels.
-
-## What do conference-room panels cost?
-
-A meeting room is often treated with 8 to 12 wall panels in one visit. At S$185 per 50 mm panel supplied and installed, 12 panels is S$2,220 as example maths. The two designs above used 12 and 14 panels in small rooms because they aimed for a drier, video-call sound. Supply-only starts from S$120 per panel. See [how many panels for a meeting room](/blog/how-many-acoustic-panels-for-meeting-room). Boardrooms of 30 to 50 m² often need more. Quotes from photos are free, and the exact count comes from photos or a visit.
+Put the mics near people and keep the speakers out of corners, which boost the low tones. Send us a simple layout of the screen, camera and mics before we plan, and the panels stay clear of them. Hoogwegt, a repeat client, has 14 plain mid-grey panels across a meeting room and a private office, mounted upright around the TV, windows and whiteboards. They went up in about an hour.
 
 ## Will panels stop people outside hearing the meeting?
 
-No, not on their own. Panels do not stop sound leaking through the door or the glass into the corridor. That needs door seals, solid doors and walls built to the slab. Panels cut echo inside the room only. See [meeting room sound leakage](/blog/meeting-room-sound-leakage-acoustic-panels-singapore).
+No, not on their own. Panels cut echo inside the room. In one office the partitions stopped short of the slab, so voices travelled over the top. We told the client their contractor would need to run the partitions up to the slab and seal the doors, and offered to point out exactly where on site. Doors, glass, walls and the ceiling are the weak points. We now supply and install soundproof doors, windows and seals, so we can say honestly which one your room needs.
 
-## How does the install work?
+## Working in an occupied office
 
-Usually a few hours to 1 to 2 days. Panels are made to order on our production schedule, about 4 to 6 weeks. Installs run Monday to Saturday. Night or Sunday installs are possible with a surcharge, and suit offices that cannot spare a day. We supply method statements and risk assessments for building management.
+At Capital Asia Investments we treated several spaces across the office. Hard surfaces made voices bounce and calls sound hollow, and we worked around office hours. Franklin Offshore, Mortgage Hub and others had the same pattern: installs planned around working hours so the team kept working. We check what building management needs before we start.
+
+## What it costs
+
+Standard wall panels start from S$185 supplied and installed, or from S$120 supply-only. As an example, 10 standard panels come to about S$1,850. Meeting rooms usually start from about S$2,500. Tall panels, ceiling work and custom sizes are quoted after we see the room. Panels are made to order, usually 4 to 6 weeks, and most installs take a few hours to two days.
 
 ## Questions people ask
 
 ### How do I reduce echo in a conference room?
 
-Put acoustic panels on the ceiling over the table, the side walls and the rear wall facing the camera. Aim for about 0.6 to 0.8 s of echo.
+Put panels on the walls at seated head height and, in a bigger or taller room, on the ceiling too. Treat the walls and ceiling around any glass first.
+
+### What echo time should a meeting room have?
+
+Roughly 0.4 to 0.6 s for a small meeting room, and a little more in a big boardroom. That is our working target, not a promise.
 
 ### Will a new video bar or microphone fix the echo?
 
-No, not on its own. It captures the echo as faithfully as it captures the voice. Treat the room first, then set up the system.
+Not by itself. It cancels the far-end voice, not the ringing of the room. Treat the room first.
 
 ### Can panels go on a glass wall?
 
-No. We treat the walls around the glass and the ceiling instead. A closed blind helps a little.
+Yes, if the glass is the main problem. They cut echo and soften voices, but do not block speech. We normally treat the walls and ceiling around the glass first.
 
-### What is a good echo time for a meeting room?
+### How many panels does a meeting room need?
 
-About 0.6 to 0.8 s. That is general guidance, not a rule.
-
-### How many panels does a conference room need?
-
-Many meeting rooms take 8 to 12 wall panels, and more if there is a glass wall or a concrete ceiling. The exact count comes from photos or a visit.
+It depends on the size, the glass and the ceiling. Start with all the free wall at seated height. Amazon's room, for six to eight people, took about 30 m² of wall with full coverage.
 
 ### Is ceiling or wall treatment better?
 
-The ceiling over the table usually does the most, with walls adding to it. See our [ceiling guide](/blog/acoustic-ceiling-panels-singapore).
+In a small room the walls do most. In a bigger or taller room the ceiling matters more. Ceiling plus two neighbouring walls is the safest mix.
 
 ### Can you work around our Teams or Zoom Room kit?
 
-Yes. Share the layout of the screen, camera and mics, and we keep panels clear of them.
+Yes. At Amazon we mounted the TV and video bar back on top of the new walls.
 
 ## Get a straight answer for your room
 
-During the site visit we bring sample panels so you can hear the difference in your own room before you decide. The first step is a free virtual assessment: send photos or a short video of the room on WhatsApp (+65 8930 1905), with the rough size.
+Send photos or a short video of the room on WhatsApp (+65 8930 1905), with the rough size. That gets you a free virtual assessment. If you want to hear the panels before you decide, ask for the free sample trial when we visit.
 
 **[WhatsApp us a photo](https://wa.me/6589301905)** · **[Request a free quote](/contact)** · **[See prices](/pricing)**
 

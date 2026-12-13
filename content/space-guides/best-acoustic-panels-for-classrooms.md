@@ -1,7 +1,7 @@
 ---
 title: "The Best Acoustic Panels for Classrooms and Tuition Centres"
 seo_title: "Best Acoustic Panels for Classrooms"
-meta_description: "Clouds, wall panels or both? What works in a classroom: teacher voice, back-row students, aircon noise, tough fabrics, and a calculated pilot design."
+meta_description: "What echo does to a teacher's voice, what makes a classroom panel hold up, where it goes, what echo time to aim for and what a first stage can do."
 slug: "best-acoustic-panels-for-classrooms"
 url: "https://www.justacoustics.co/blog/best-acoustic-panels-for-classrooms"
 primary_keyword: "best acoustic panels for classrooms"
@@ -11,7 +11,7 @@ main_image_alt: "Classroom with suspended acoustic clouds and fabric wall panels
 infographic: "images/best-acoustic-panels-for-classrooms-infographic.png"
 author: "Remus Fung, Just Acoustics"
 updated: "2026-12-13"
-infographic_points: [["Target 0.6 s", "The usual classroom goal"], ["Clouds plus walls", "Clouds plus the rear wall"], ["Tough fabric", "Fixed high, fire safe, hides marks"], ["Install in holidays", "So lessons carry on"]]
+infographic_points: [["Back rows lose it", "Consonants blur in the echo"], ["Target 0.6 to 0.8 s", "BB93; ANSI 0.6 s up to 283 m³"], ["Firm core, fixed high", "96 kg/m³ core, above reach"], ["Walls, then ceiling", "0.6 s takes many more panels"]]
 infographic_title: "Classroom panels"
 photo: "school"
 ---
@@ -20,93 +20,67 @@ photo: "school"
 
 *Updated 13 December 2026 · By Remus Fung, Just Acoustics*
 
-> **Quick answer:** The best acoustic panels for classrooms are tough fabric panels fixed high on the rear and side walls, with ceiling clouds hung a little below the slab. The usual target is about 0.6 s of echo (ANSI/ASA S12.60, BB93). In our school pilot design, 9 clouds and 12 wall panels cut a calculated 3.35 s to 1.96 s, which is a big step but still above 0.6 s, so more ceiling coverage is needed for the full target.
+> **Quick answer:** In a bare classroom the teacher's voice bounces off the back wall and ceiling and returns late, so students at the back hear speech mixed with reflections. The usual target is about 0.6 to 0.8 s of echo time (UK BB93), and the US standard ANSI S12.60 asks 0.6 s in rooms up to about 283 m³. The best panel for it is a firm one: a 96 kg/m³ glass wool core wrapped in fabric, fixed above reach on the rear and side walls. Reaching 0.6 s in a bare room takes more coverage than most budgets expect.
 
-**Key takeaways**
+## What the room does to a teacher's voice
 
-- Back-row students hear the teacher plus the echo. Treat the rear wall and the ceiling.
-- Aim for about 0.6 s. A pilot design got to 1.96 s, so full target needs more ceiling.
-- Choose tough, fire-safe, formaldehyde-safe fabric, fixed high.
-- Install in school holidays and phase by room.
+A classroom has a hard floor, bare walls, a flat ceiling and big windows. The teacher's voice bounces off the back wall and ceiling and returns late. Students at the front hear speech clearly. Students at the back hear it mixed with a wash of reflections, and consonants blur. Aircon and fans add steady noise that hides the quiet parts of speech.
 
-## Why do classrooms echo?
+Teachers raise their voices to cope. At The Nuggets Academy, Vibratone Academy and Bhaskar's Arts Academy, the problem was the same: hard floors and bare walls, teachers straining and lessons getting tiring. We supplied and installed durable panels mounted firmly on the walls, out of the way of everyday knocks, planned around the lesson timetable. The teacher's voice now carries without shouting and students follow instructions more easily. See [teacher voice strain](/blog/teacher-voice-strain-classroom-echo).
 
-A classroom has a hard floor, bare plaster or board walls, a flat ceiling and big windows. A teacher's voice bounces off the back wall and ceiling and returns as echo. Students near the front hear speech clearly. Students at the back hear the voice mixed with a wash of late reflections, and consonants blur.
+## What makes a panel hold up in a school
 
-Aircon units and ceiling fans add steady noise on top. That noise masks the quiet parts of speech, so echo and background noise together are worse than either alone.
+A contractor on a school job once asked why we use a 96 kg/m³ core and not a softer 48. On paper the two look the same: at 50 mm, 48 and 96 absorb echo almost exactly the same, and classroom echo is mostly voices and everyday noise, which both handle. I replied point by point. The numbers do not show how the panel is built.
 
-Teachers raise their voices to compensate, which makes the room louder and tires the voice. See [teacher voice strain](/blog/teacher-voice-strain-classroom-echo).
+Ours have no wood frame inside, and the edges are resin hardened, so the board has to hold its shape and keep the fabric tight. 96 is firm enough. 48 is very soft. Edges and corners crush easily, and the fabric can wrinkle or sag over time, especially in Singapore humidity. With bags, chairs and students bumping into the walls, it will not hold up as well, and it needs a wood frame to do the job, which costs more.
 
-## What target should a classroom aim for?
+We do build wood-framed, lower-density panels, mostly for professional music studios fighting bass. For a classroom, a firm 96 core without a frame is the better choice.
 
-About 0.6 s of echo time (RT60), the usual guidance in ANSI/ASA S12.60 and BB93. It means a clap fades in about half a second. Many bare classrooms sit well above 1 s. See [what is RT60?](/blog/what-is-rt60-acoustic-treatment).
+## What echo time to aim for
 
-## Which panels work best?
+Echo time (RT60) is how long a clap takes to fade. For classrooms, UK school guidance (BB93) asks about 0.6 to 0.8 s, and ANSI S12.60 asks 0.6 s for rooms up to about 283 m³ and 0.7 s up to about 566 m³. Both specify the empty room. People absorb sound, so a full room rings less than an empty one. When someone quotes a figure, ask whether it is for the empty room or with the class in. See [what is RT60?](/blog/what-is-rt60-acoustic-treatment).
 
-**Clouds under the ceiling.** Panels hung on wire kits a little below the slab, with a small air gap above. Sound reaches both faces, and the air gap helps with lower tones, so clouds are the strongest option per panel. See [acoustic ceiling panels in Singapore](/blog/acoustic-ceiling-panels-singapore).
+The bare classrooms we have looked at are estimated at 2 s and more. Those are our estimates. We have no measured figures for them.
 
-**Wall panels.** Fit panels on the rear wall and high on the side walls, out of reach. The rear wall matters most for the back row. See [reduce echo in a classroom](/blog/reduce-echo-training-room-classroom-singapore).
+## What a first stage can and cannot do
 
-**Flush ceiling panels.** Where the ceiling is low or there are sprinklers close by, panels fitted flush work. They do less than clouds.
+A rough sum, not a design: a classroom of about 200 m³ that starts at an estimated 2.5 s needs over 30 m² more absorption to reach 0.7 s. A 1200 × 600 mm panel at NRC 1.00 gives roughly 0.7 m², so that is dozens of panels. The targets are for the empty room, so the class in the seats is a bonus and not part of the sum.
 
-## What about tuition centres?
-
-A tuition room is a small classroom in a shop unit or office, often with a glass front and a low false ceiling. The same rules apply on a smaller scale: panels on the rear wall and high on one side wall, and flush panels on the false ceiling if the room still rings. Rooms side by side also leak sound to each other, which panels do not stop.
-
-Use 50 mm (NRC 1.00) for classrooms. Fabric panels in 25 mm (NRC 0.80) suit corridors.
+Walls can get a long way in a small room. In a big bare classroom they run out once the board, windows, doors and cupboards are left clear. Clouds earn their place where wall space runs out. A first stage on the back wall is a fair way to start and hear the difference, but it will not bring a big bare classroom to the standard on its own. So be clear about what you are buying.
 
 ![Infographic: classroom acoustic panels](images/best-acoustic-panels-for-classrooms-infographic.png)
 
-## What about pin-up use and tough fabrics?
+## When outside noise is part of the complaint
 
-Pupils touch walls. Fix panels above reach height on the walls, and use darker colours or prints that hide marks. Keep the lower wall for pin-up boards and display. Felt pinboards are for display, not echo. Hang panels above them.
+Schools and training centres often tell us two things at once: the room echoes, and noise gets in from the corridor. Usually the walls and ceiling are solid and the noise comes in through doors that aren't sealed. I tell people upfront that panels won't make the room soundproof. What they do is stop the room adding to the problem: in a bare room, whatever gets in bounces around and sounds louder and longer than it is. Sealing the doors deals with the noise coming in. Panels deal with the echo. A room like that needs both, and the echo is the part that makes teaching hard.
 
-Our panels are fire safe and formaldehyde safe. We prepare method statements and risk assessments for school management or the facilities team. Fire-safety papers and any sign-off are done with third-party consultants and the school's side. We coordinate, but we do not certify. We keep panels clear of aircon, fans, lights and sprinklers. See [are acoustic panels safe for children](/blog/are-acoustic-panels-safe-for-children).
+## Where the panels go
 
-> **Not sure what your room needs?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). We'll tell you how many panels, where they go and the price. See our [acoustic panels for schools](/spaces/education) and [classroom panels](/acoustic-treatment/acoustic-panels-for-classrooms).
+On the rear wall, and high on the side walls, out of reach. Pupils touch walls, so mid or darker colours hide marks. Keep the lower wall for pin-up boards and display. A thin felt pinboard absorbs very little, so hang panels above it. Printed panels absorb far less than plain fabric, so use them only where looks matter. Keep panels off windows, doors, cupboards and the board, and clear of fans, aircon, lights and sprinklers.
 
-## A pilot classroom we designed
+The panels are fire safe and formaldehyde safe. If the school needs fire-safety papers, we coordinate the documents with your consultants. We are not a certifying body.
 
-For a school, we designed a pilot classroom of about 257 m³ with 9 suspended clouds plus 12 wall panels, then ran the design through our room calculator. It has not been installed.
+## Tuition rooms
 
-| Room | Panels | Echo time | Speech Transmission Index (STI) | How it was got |
-| --- | --- | --- | --- | --- |
-| Pilot classroom, 257 m³ | 9 suspended clouds, 12 wall panels | 3.35 s to 1.96 s | 0.39 to 0.54 | Calculated design |
-| Keyboard music lab, about 128 m³ | 33 wall panels, 22 flush ceiling panels | 2.72 s to 0.49 s | Not calculated | Calculated design |
+One home tuition room we did was about 2.6 by 2.4 m for four to six students. The family's top priority was speech clarity, and the room was already tight, so we made the panels narrower so four fit in a row on the wall, in a darker beige. We also told them honestly that wall panels only help a bit with sound going out of the room, and that most of that depends on how well the new glass door seals. We talked about adding ceiling panels later to help the room even more.
 
-The pilot cut the echo by about 40%, and the calculated Speech Transmission Index (STI, a 0 to 1 score where higher means clearer speech) rose from 0.39 to 0.54. That is a real step. 1.96 s is still well above the 0.6 s target. To reach it, the room needs more ceiling coverage, which means more clouds across the ceiling.
+## Install and cost
 
-The music lab shows what happens when ceiling and walls both get covered: 55 panels took 2.72 s to 0.49 s in a smaller room. Both are calculated by our room calculator, not measured.
-
-## What have we installed in schools?
-
-We have done ceiling and wall panels at Pei School of Dance, in studios, corridors and stairs over 2 to 3 floors. We have also treated The Nuggets Academy, Vibratone Academy and Bhaskar's Arts Academy.
-
-## How many panels and what does it cost?
-
-As a rule of thumb, the total panel area is roughly 20 to 40% of the room's wall area, with the top end for loud, hard rooms. Those panels can go on the walls, the ceiling or both. The target echo time sets the final count. For a standard 8 × 6 m classroom, 20 to 28 panels is common. At S$185 per 50 mm panel supplied and installed, that is S$3,700 to S$5,180 as example maths. That count is a strong first stage. Getting all the way to 0.6 s usually means covering most of the ceiling as well. Clouds are quoted by kit and height. Scaffolding, night or Sunday work and custom sizes are quoted separately. The exact count comes from photos or a visit. See [classroom panel cost](/blog/classroom-acoustic-panels-cost-singapore).
-
-## Will panels stop noise from the next classroom?
-
-No. Not on their own. They do not stop noise from the next classroom or the corridor. Panels cut echo inside the room. For noise through walls you need walls to the slab, sealed doors and solid construction. They also do not stop road noise through open windows.
-
-## How does the install work in a school?
-
-Install in school holidays so lessons carry on. A classroom takes a few hours to 1 to 2 days. Panels are made to order on our production schedule, about 4 to 6 weeks, so book early before holidays. Standard installs run Monday to Saturday. Night or Sunday work is possible with a surcharge. We supply method statements and risk assessments. Treat the loudest rooms first, then phase the rest in the same colours. See [school holiday installation](/blog/school-holiday-acoustic-panel-installation) and [phasing a whole school](/blog/phasing-acoustic-treatment-whole-school).
+We install in the school holidays or after hours, so lessons carry on. Most installs take a few hours to two days. Panels are made to order, usually 4 to 6 weeks, so book before the holidays. Classrooms and tuition rooms start from about S$1,000. Larger rooms or multi-room rollouts are quoted by room count and scope. Tall panels and ceiling clouds are quoted after we see the room, and ceiling work above about 3 m needs scaffold, quoted separately.
 
 ## Questions people ask
 
 ### What are the best acoustic panels for a classroom?
 
-50 mm fabric panels on the rear and upper side walls, with ceiling clouds hung a little below the slab. Fabric should be tough, fire safe and fixed high.
+Firm 96 kg/m³ glass wool core panels in fabric, fixed above reach on the rear and side walls. Add ceiling clouds where wall space runs out.
 
 ### What echo time should a classroom have?
 
-About 0.6 s (ANSI/ASA S12.60, BB93). It is general guidance.
+About 0.6 to 0.8 s in the UK guidance, and 0.6 s in the US standard for rooms up to about 283 m³. Both are for the empty room.
 
 ### Will walls alone do it?
 
-Rarely. Ceiling coverage does the most in a classroom. In our pilot design, 9 clouds and 12 wall panels reached 1.96 s, and more ceiling was needed for the full target.
+In a small room they can get a long way. In a big bare classroom the wall space tends to run out first, and reaching 0.6 s needs ceiling coverage as well, and a lot of it.
 
 ### Do panels interfere with aircon or fans?
 
@@ -114,19 +88,19 @@ No. We keep them clear of aircon outlets, fans, lights and sprinklers.
 
 ### Are panels safe for children?
 
-Our panels are fire safe and formaldehyde safe, and fixed mechanically at height. See [are acoustic panels safe for children](/blog/are-acoustic-panels-safe-for-children).
+They are fire safe and formaldehyde safe. The glass wool core is fully wrapped in fabric, and the panels are mounted firmly on the wall above reach. See [are acoustic panels safe for children](/blog/are-acoustic-panels-safe-for-children).
 
 ### Can we install during the holidays?
 
-Yes. Plan a term ahead, because holidays book up and panels are made to order.
+Yes. We plan around term breaks. Book ahead, because panels are made to order and usually take 4 to 6 weeks.
 
-### Do pin-up boards count as acoustic treatment?
+### Will panels stop noise from the next classroom?
 
-No. Felt boards are too thin to cut echo much. Hang panels above them.
+No, not on their own. Panels cut echo inside the room. Noise from the next room goes through walls, doors and gaps, and that needs soundproofing work. We supply and install soundproof doors and seals.
 
 ## Get a straight answer for your room
 
-During the site visit we bring sample panels so you can hear the difference in your own room before you decide. The first step is a free virtual assessment: send photos or a short video of the classroom on WhatsApp (+65 8930 1905), with the ceiling height.
+Send photos or a short video of the classroom on WhatsApp (+65 8930 1905) with the ceiling height, and we will give you a free virtual assessment. The free sample trial happens at the site visit.
 
 **[WhatsApp us a photo](https://wa.me/6589301905)** · **[Request a free quote](/contact)** · **[See prices](/pricing)**
 

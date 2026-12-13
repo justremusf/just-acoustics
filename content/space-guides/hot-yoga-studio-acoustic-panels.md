@@ -1,144 +1,106 @@
 ---
-title: "Acoustic Panels in Hot Yoga and Hot Pilates Studios: What Works"
-seo_title: "Acoustic Panels in Hot Yoga and Hot Pilates Studios"
-meta_description: "Can fabric acoustic panels go in a hot yoga or hot Pilates room? A plain answer, what to treat instead, what helps the hot room, and the cost."
+title: "Acoustic Panels in a Hot Yoga or Hot Pilates Studio: An Honest Answer"
+seo_title: "Acoustic Panels in a Hot Yoga Studio: An Honest Answer"
+meta_description: "Can acoustic panels go in a hot yoga or hot Pilates room? We have not treated a heated studio. What we would check, where we would start, and what panels cost."
 slug: "hot-yoga-studio-acoustic-panels"
 url: "https://www.justacoustics.co/blog/hot-yoga-studio-acoustic-panels"
 primary_keyword: "hot yoga studio acoustic panels"
 space_type: "Gyms & fitness"
 main_image: "images/hot-yoga-studio-acoustic-panels-title.png"
-main_image_alt: "Studio with fabric acoustic panels high on the walls beside a mirror"
+main_image_alt: "Row of fabric acoustic panels on a wall"
 infographic: "images/hot-yoga-studio-acoustic-panels-infographic.png"
 author: "Remus Fung, Just Acoustics"
 updated: "2026-12-13"
-infographic_points: [["Dry rooms only", "Fabric needs dry, cool rooms"], ["Around the heat", "Lobby and unheated rooms"], ["Help the hot room", "Headset mic and lower music"], ["About S$185", "Per panel installed, for dry rooms"]]
+infographic_points: [["Not yet done", "We have not treated a hot room"], ["Look first", "Heat and humidity, with you"], ["Start elsewhere", "Lobby and cool rooms first"], ["From S$185", "Standard 50 mm wall panel"]]
 infographic_title: "Hot studio acoustics"
 photo: "flexi"
 ---
 
-# Acoustic Panels in Hot Yoga and Hot Pilates Studios: What Works
+# Acoustic Panels in a Hot Yoga or Hot Pilates Studio: An Honest Answer
 
 *Updated 13 December 2026 · By Remus Fung, Just Acoustics*
 
-> **Quick answer:** We are careful with heated rooms. Fabric acoustic panels belong in dry, air-conditioned spaces, and a hot, humid, sweaty yoga or Pilates room is not that. In most heated studios we treat the lobby, the waiting area and any unheated rooms first. We only treat the hot room itself if we have seen it and it is dry enough, with panels high and away from heaters, steam and towels. If it is not suitable, we say so.
+We have not treated a heated yoga or Pilates room. I would rather tell you that at the top than write a confident page about something we have not done.
 
-**Key takeaways**
+> **Quick answer:** Our fabric panels are made for normal indoor use, and we are comfortable fitting them in dry, air-conditioned rooms. We have no job in a heated studio, so for a hot room we would look at the heat and humidity with you first, and tell you plainly if we advise against fabric. A lobby or an unheated second studio is an easier place to start. Wall panels are from S$185 each, supplied and installed.
 
-- Heat, steam and sweat are a poor match for fabric. We would rather say no than fit panels that will not last.
-- The lobby, waiting area and unheated studios are where panels work well.
-- A headset mic, lower music and speakers placed close to the class help the hot room without panels.
-- A converted room that now runs on normal aircon can be treated like any studio.
+## What we know and what we don't
 
-## Why do heated studios echo so badly?
+We know the product. The Flexi panel has a high-density glass wool core, 96 kg/m3, wrapped in polyester acoustic fabric, and the page for it says it is safe for normal indoor use. It also says to avoid soaking the panel, harsh chemicals and scrubbing the fabric. That is the care guidance we have.
 
-Hot rooms are built to be wiped down. Hard, sealed floors, tiled or painted walls, mirrors and glass all resist moisture, and all of them bounce sound. There is also little soft stuff to absorb it: no carpet, no curtains, and no wall hangings that would soak up sweat.
+We do not have a test of fabric panels after months of heat, steam and sweat, and I will not invent one. I once explained to a school why we use a firm 96 kg/m3 core and not a soft 48 kg/m3 one: the soft board's edges crush easily, and the fabric can wrinkle or sag over time, especially with Singapore humidity. That is everyday humidity. It tells you nothing about a room kept hot on purpose, so please don't read it as a yes.
 
-The result is a long RT60, the time a sound takes to fade. A hot Pilates room with reformers and springs adds rattle on top. A hot yoga room with a headset mic and a playlist can ring for two seconds or more, so the teacher turns the volume up and the room gets harder to listen in. A calm speech room sits nearer 0.6 to 0.8 s, which is general guidance.
+If you want a printed finish, the site says that finish is wipeable and more moisture-resistant than fabric, but not waterproof. We approve the artwork and the material suitability before production. Printed panels can absorb up to roughly 30% less than fabric ones, so it is a trade-off, not a fix.
 
-## Why are hot rooms a problem for fabric panels?
+## Why a hot room still echoes
 
-Our rule is to keep fabric panels away from water, steam, heat and open flames. A hot room is warm and humid for hours every day, and sweat lands on everything. That is not a fair test for any fabric product. Moisture and sweat can mark fabric, and we do not put it close to heaters.
+Heat does not stop a room from echoing. Hot rooms are often built to be wiped down, with hard floors, mirrors, glass and smooth walls, and all of that reflects sound. A hard room like that has a long RT60, the time sound takes to fade. Add a playlist and a teacher on a headset mic, and students at the back lose the cues just as they would in a cool room.
 
-## Is every heated room the same?
+## How hot, how wet, how long
 
-No. Some studios run a warm room that stays fairly dry. Some run hot and very humid. Some heat a room for part of the day and run normal aircon the rest. Hot Pilates rooms vary too, and the same questions apply: how hot, how humid, and for how many hours.
+Heated studios are not all the same. Some run a warm room that stays fairly dry. Some run hot and very humid. Some heat only for part of the day and use the room as a normal studio the rest of the time.
 
-We need to see the room, or at least photos and the heating hours, before we say anything.
+Before I said yes to fabric in any of them, I would ask for the temperature, the humidity, how many hours a day the room is heated, and whether the walls and ceiling are dry. Photos of the walls and ceiling help. We would look at it with you case by case. If the honest answer is not fabric, you will hear that from us before you spend anything.
 
-## Which rooms in a hot studio should I treat?
+## Where I would start
 
-Start with the spaces that stay dry.
+The places I am sure about are the ones that are not hot. Lobbies often have hard floors and glass, and that is the first sound a new student hears. A changing area can ring too, but I would only treat one that stays dry, well away from the showers. An unheated second studio for mat classes, workshops or sound baths is a normal yoga room, and our guide to [acoustic panels for yoga studios](/blog/acoustic-panels-for-yoga-studios) applies to it.
 
-- **Lobby and reception.** The first sound a new student hears. Hard floors and a glass front make it ring. Panels here set the mood before class.
-- **Waiting area and changing corridor.** Students gather before and after class, and noise spills into the studio.
-- **An unheated second studio.** A room for mat classes, workshops or sound baths is a normal yoga room. See [acoustic panels for yoga studios](/blog/acoustic-panels-for-yoga-studios).
-- **Office and retail corner.** Small, bright and hard, and easy to improve.
+If you want the hot room treated as well, we would rather decide that with real numbers on temperature and humidity than guess.
 
-![Hot yoga and fabric panels infographic](images/hot-yoga-studio-acoustic-panels-infographic.png)
+> **Unsure about your room?** [Send photos on WhatsApp](https://wa.me/6589301905) or [ask for a quote](/contact). Tell us how hot the room runs and for how long, and we will say what suits. See our [gym and studio acoustic panels](/spaces/gym-and-activity-spaces).
 
-## What helps the hot room itself?
+## What helps the hot room without panels
 
-Small steps can cut the strain without putting fabric in the heat.
+None of these shortens the echo the way absorption does, but they make the room easier to live with.
 
-- **A headset mic.** The teacher speaks at normal volume, so you can keep the music low.
-- **Lower music.** The echo time stays the same, but a lower level leaves the voice less to compete with.
-- **More, smaller speakers.** Several small speakers close to the class, each turned down, put less sound into the room than one loud speaker at the front.
-- **Mats and bodies.** A full class on thick mats absorbs more than an empty room, so judge the sound with people in it.
+A headset mic helps the teacher be heard, though it does not change how long the room rings. Louder music makes the teacher talk louder over it, so aim the speakers at the class and turn them down. And judge the sound with a full class in the room. People absorb sound too, so an empty studio always sounds worse than a full one.
 
-These are modest fixes. None of them shortens the echo the way panels do in a dry room.
+## The nearest job we have done
 
-> **Not sure what your room needs?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). Tell us how hot the room runs and for how long, and we will say what suits. See our [gym and studio acoustic panels](/spaces/gym-and-activity-spaces).
+The closest thing we have is Schola Pilates Studio, an air-conditioned reformer studio. The team told us it sounded "a little echo-y". We hung 22 fabric panels from the ceiling as clouds between the beams, fitted around the track lights and two aircon units. It is not a heated room, and we have no measured before and after figures for it. We installed on a Saturday after the last class. The job was done in one afternoon and no classes were missed. Read the [Schola project page](/projects/schola-pilates-studio).
 
-## What if the hot room is dry enough?
+## What it costs
 
-Occasionally it is. If the room is warm but dry, well ventilated and kept at moderate heat, we can place panels high on the walls, away from heaters and steam outlets and out of reach of towels, mats and sweat. We will tell you plainly what to expect, and we choose the position before we promise anything.
+A standard 50 mm wall panel is from S$185, supplied and installed. For scale, eight panels come to about S$1,480. Supply only starts from S$120 a panel. Ceiling panels, scaffolding for high ceilings, custom sizes and night or Sunday work are quoted after we see the room. Panels are made to order, usually in 4 to 6 weeks.
 
-On the ceiling, the options are flush to concrete, flush to a false ceiling or suspended lower, and the lower a panel hangs the harder it works. In a heated room we are cautious about all three, because heaters are often mounted overhead and warm air rises. We keep panels well clear of heaters, steam outlets and sprinklers, and we may decide the ceiling is not suitable at all.
+## What panels will not do
 
-## What if we convert the hot room to a normal studio?
-
-Once heaters and humidifiers are gone and the room runs on normal aircon, it can be treated like any dry studio. Before we confirm, check three things.
-
-1. Walls and ceiling are dry, with no damp patches, peeling paint or mould. Fix damp and repaint first.
-2. The aircon keeps the room cool and dry during classes.
-3. You are not planning to go back to hot classes. If you will, fabric is not suitable.
-
-Hot rooms echo because they are hard, and without the heat panels can finally fix that.
-
-## What does it cost?
-
-For dry rooms, we use our normal price: from S$185 per 50 mm panel, supplied and installed. Supply-only starts from S$120 per panel. Scaffolding for ceilings above about 3 m, custom sizes and night or Sunday work are quoted separately.
-
-- **Reception or waiting area:** often fewer than 10 panels. Eight panels is about S$1,480 installed.
-- **A converted 8 by 6 m studio with a 2.8 m ceiling:** about 22 to 32 panels at 20 to 30% coverage, which is about S$4,070 to S$5,920 installed.
-
-As a rule of thumb, the total panel area is roughly 20 to 40% of the room's wall area, with the top end for loud, hard rooms. Those panels can go on the walls, the ceiling or both. The target echo time sets the final count, and the exact number comes from photos or a visit.
-
-## An unheated studio we treated
-
-Heated rooms are the exception for us, so here is an unheated example. [Schola Pilates Studio](/projects/schola-pilates-studio) is an air-conditioned, dry studio, which is where we are comfortable fitting fabric. Its ceiling carries 22 clouds. We have no measured before and after figures for it, so we do not give any. The same approach, ceiling first, would suit the unheated rooms of a hot studio. For calculated echo times in a calm unheated studio, see [acoustic panels for yoga studios](/blog/acoustic-panels-for-yoga-studios).
-
-## What will panels not do?
-
-Panels reduce echo inside a room. They will not stop sound reaching the neighbouring unit, footsteps or music bass through the slab. Not on their own. Seals, solid doors, walls built to the slab and floating floors do that. They also do nothing against heat or damp, so they are not a fix for a wet room.
-
-## How does the install work?
-
-An unheated lobby or studio is typically a few hours to a day or two. Panels are made to order in about 4 to 6 weeks, on our production schedule. Standard installs run Monday to Saturday, with night or Sunday work possible at a surcharge. We photograph and put back equipment and supply method statements and risk assessments for building management.
+Panels reduce echo inside a room. They do nothing about heat or damp, and they do not stop noise passing through walls, floors or doors. If noise next door is the real problem, we also supply and install soundproof doors, windows and door seals.
 
 ## Questions people ask
 
 ### Can fabric acoustic panels go in a hot yoga room?
 
-Usually not. They need dry, air-conditioned rooms. We assess each room case by case, and if it is not suitable, we will tell you.
+We have not done it, so I will not say yes. We are comfortable in dry, air-conditioned rooms. For a heated room we would look at the heat and humidity with you first.
 
 ### What about a warm but dry studio?
 
-Possibly. Send photos and tell us the temperature and how many hours it is heated. If it is dry enough, we place panels high and away from heaters and steam.
+That is the easiest heated room to say yes to, but I would still want the numbers first. Send photos, the temperature range and the hours the room is heated, and we will tell you plainly what we would do.
 
 ### Does this apply to hot Pilates too?
 
-Yes. A hot Pilates room has the same heat and sweat, plus reformer rattle. The same rule applies, and the unheated rooms are where panels go.
+Yes, the same heat and humidity questions apply, with reformer noise on top. We have treated a reformer studio with aircon, not a heated one.
 
 ### Will sweat damage the panels?
 
-Sweat, steam and heat are things we keep fabric panels away from. That is why we place them high or treat other rooms instead.
+I do not know, and I would not guess. We do know to avoid soaking the fabric, and for cleaning the guidance is to vacuum gently or wipe lightly with a dry or slightly damp cloth. That is why we want to see how the room is run first.
 
 ### Can I treat the lobby and leave the hot room alone?
 
-Yes, and it is the most common plan. Calmer front-of-house sound sets the mood before class, and the cost is small.
+Yes. A lobby or an unheated studio is a straightforward job, and you can come back to the hot room later.
 
-### What else reduces echo in a hot room?
+### What if we convert the hot room to a normal studio?
 
-A headset mic, lower music and several small speakers close to the class. These help without putting fabric in the heat.
+Once it runs on normal aircon, we can treat it like any studio, as long as the walls and ceiling are dry.
 
 ### What about saunas and steam rooms?
 
-No. Those are wet, hot spaces and fabric panels do not belong there. Treat the dry lounge or reception outside.
+We would not use fabric panels there.
 
 ## Get a straight answer for your room
 
-During the site visit we bring sample panels so you can hear the difference in your own room before you decide. The first step is a free virtual assessment: send photos or a short video of your studio on WhatsApp (+65 8930 1905), with the room temperature and hours of heating. Quotes from photos are free.
+WhatsApp photos or a short video of the studio to +65 8930 1905, and tell us how hot the room runs and for how long. The assessment is free, and we will say honestly what we would and would not fit. If we visit, we bring sample panels and the free sample trial happens in your room.
 
 **[WhatsApp us a photo](https://wa.me/6589301905)** · **[Request a free quote](/contact)** · **[See prices](/pricing)**
 

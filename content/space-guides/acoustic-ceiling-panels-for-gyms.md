@@ -1,7 +1,7 @@
 ---
 title: "Acoustic Ceiling Panels for a Gym: What Works and Where They Go"
 seo_title: "Acoustic Ceiling Panels for Gyms in Singapore"
-meta_description: "Mirrors, racks and rubber floors leave the ceiling to do the work. Flush, hung clouds or baffles, around sprinklers and lights, with real numbers."
+meta_description: "Flush, hung clouds or baffles over a gym floor, how we work around sprinklers, lights and aircon, and what a ceiling on its own can and cannot do."
 slug: "acoustic-ceiling-panels-for-gyms"
 url: "https://www.justacoustics.co/blog/acoustic-ceiling-panels-for-gyms"
 primary_keyword: "acoustic ceiling panels for gym"
@@ -11,7 +11,7 @@ main_image_alt: "Gym floor with rows of fabric acoustic clouds hung below a conc
 infographic: "images/acoustic-ceiling-panels-for-gyms-infographic.png"
 author: "Remus Fung, Just Acoustics"
 updated: "2026-12-13"
-infographic_points: [["Walls are taken", "Mirrors and racks fill the walls"], ["Lower works harder", "Clouds work on both faces"], ["Work around services", "Sprinklers and lights set the layout"], ["Be realistic", "Ceiling alone gives a modest cut"]]
+infographic_points: [["Ceiling first", "Walls are often already full"], ["Hung beats flush", "Air behind adds absorption"], ["Services set layout", "Sprinklers, lights, aircon"], ["Add walls next", "Bare walls keep the echo going"]]
 infographic_title: "Gym ceiling panels"
 photo: "clouds"
 ---
@@ -20,115 +20,105 @@ photo: "clouds"
 
 *Updated 13 December 2026 · By Remus Fung, Just Acoustics*
 
-> **Quick answer:** In most gyms the walls are already used by mirrors, racks, glass and padding, so the ceiling is the surface that can take acoustic panels. You can fix panels flush to a concrete ceiling or false ceiling, or hang them lower as clouds or baffles. The lower they hang, the harder they work. A ceiling on its own gives a modest cut in a big, hard room, and wall panels add the rest.
+> **Quick answer:** In many gyms the walls are already taken by mirrors, racks and glass, so the ceiling is the surface that can carry acoustic panels. You can fix panels flush to the ceiling or hang them lower as clouds. A hung panel has air behind it and absorbs more than the same panel flat on the slab. A ceiling on its own does less than the simple sums suggest when the walls stay hard and bare, and wall panels take it further.
 
-**Key takeaways**
+Look up before you buy anything. In many gyms the walls are spoken for: a mirror on one or two of them, racks and machines against the rest, sometimes a glass front. The ceiling is the one big surface nobody has used, and it sits over every person on the floor.
 
-- The ceiling is the biggest free surface in most gyms.
-- Hung clouds work harder than flush panels because sound reaches both faces.
-- Sprinklers, lights, ducts and aircon decide the layout, not the other way round.
-- Expect a real but modest drop in echo from the ceiling alone in a large hard room.
+Echo time, or RT60, is how long a sound takes to die away by 60 dB. In a big gym with a bare slab, a hard floor and mirrors, it runs to seconds. The German DIN 18041 guideline for sports rooms gives a useful yardstick: about 1.25 seconds for a room of around 1,000 m³ with people in it. When the room rings, coaches speak up and the music goes up to cover them. Panels help cut the echo and the loudness inside the room, so the same music can often run lower.
 
-## Why does a gym sound so harsh?
+## Four ways to put panels on a gym ceiling
 
-A gym is a box of hard surfaces. The floor is rubber or concrete, one or two walls are mirrors, the rest is painted brick or glass, and the ceiling is usually bare concrete with exposed pipes. Music, plates, treadmills and coaches all bounce between those surfaces for a long time before they fade. We call that time the echo time, or RT60. A bare gym often sits above 3 seconds, which means a clap rings for about three seconds. A calm room for speech is nearer 0.6 to 0.8 seconds.
+The first is flush to the concrete slab, fixed straight to it. It is neat and loses no headroom, but it is the weakest option for sound. Only one face is open to the room and there is no air behind it.
 
-Coaches raise their voices, the music goes up to cover them, and everyone ends up shouting. Lowering the echo time lets the same music sound clearer at a lower level.
+On a false ceiling we also go flush. We put hooks in the ceiling and spring loops on the panel. We only use a wire suspension set when the panels hang lower.
 
-## Why start with the ceiling?
+Clouds are the third way. Panels hang on wires below the slab like floating tiles. We use 1200 x 600 x 50 mm clouds about 300 mm below the slab, between the beams.
 
-Mirrors cannot take panels, racks and machines stand against the rest, and many gyms have glass fronts. The ceiling is usually the largest untouched surface, it sits above every person in the room, and nothing is stored on it. Panels there reach the whole floor and never get in the way of equipment or a barbell swing.
+The fourth is baffles: long thin panels hung upright in rows. We can supply them, though we have not hung a baffle job yet. They suit tall units where a flush panel would sit far above the floor.
 
-## What are the ceiling options?
+## Why a hung panel does more
 
-**Flush to a concrete ceiling.** Panels sit directly against the slab. This is neat, loses no headroom and suits low rooms. It is also the weakest option for sound, because only one face is open to the room and there is no air gap behind.
+Our rule is "the lower the panels, the higher the efficiency". Here is why it holds. A panel on the slab is open on one face with nothing behind it. A hung panel has air behind it, and sound reaches both faces, so it absorbs more per panel, especially in the lower tones. A 50 mm panel still does little down at 125 Hz, so don't expect miracles for bass.
 
-**Flush to a false ceiling.** Panels hang from hooks in the ceiling with spring loops on the panel. It looks tidy and suits retail-style gyms with a finished ceiling.
+I won't pretend that hanging lower fixes a room by itself. Enough panels matters most. Lower is a way to get more from each one.
 
-**Hung clouds.** Panels hang on wire kits below the slab and look like floating tiles. We hang 1200×600×50 mm clouds about 300 mm below the slab between beams. Sound reaches both faces, and the air above helps with lower tones.
+## Sprinklers, lights and aircon decide the layout
 
-**Baffles.** Long thin panels hung vertically in rows. They suit gyms in tall industrial units, where a flush panel would sit many metres above the floor.
+The ceiling is not empty. Before we draw anything we note the sprinklers, detectors, lights and aircon outlets, from photos or the building's ceiling plan, and then we confirm the positions on site before anything is made. The final panel count follows what we measure there.
 
-Our rule of thumb applies to all of these: the lower the panels hang, the harder they work. Sound reaches both faces, the air gap above helps with lower tones, and the panel sits closer to the people making the noise. If your slab is high, hanging panels lower is usually a better use of money than adding more flush ones.
+The sprinkler clearance is not ours to choose. On one job, building management asked for the sprinkler side to be reviewed, with written confirmation that our work would not affect the system. We went to the original sprinkler engineer. Our first drawing had every panel at least 300 mm clear of a head. The engineer wanted 600 mm to the panel edge, so we redrew it. On the next ceiling we drew, we started at 600 mm. No sprinkler head is moved, covered or modified, and we cover no lights, aircon diffusers, detectors or exit signs.
 
-## What do sprinklers, lights, ducts and aircon change?
+At Schola Pilates Studio (below), the clouds went around the track lights and two aircon units. There is more in [panels around aircon, sprinklers and lights](/blog/acoustic-panels-aircon-sprinklers-lights).
 
-Services decide where panels can go. We map every sprinkler head, smoke detector, light, speaker and aircon outlet from a photo or a reflected ceiling plan, then fit panels into the gaps. We follow sprinkler clearances and keep panels clear of heads, detectors and the path of air. Hatches stay reachable.
-
-Clouds can hang between and below exposed ducts and trays, and rows can follow the lights. See [panels around aircon, sprinklers and lights](/blog/acoustic-panels-aircon-sprinklers-lights). Building management usually wants a layout, a method statement and a risk assessment. We prepare the method statement and risk assessment. Fire-safety papers and any QP or PE sign-off go through third-party consultants and the owner's side, and we coordinate with them.
+Many managed buildings want a layout, a method statement and a risk assessment before work starts. We prepare all three. Fire-safety papers go through your consultants, and we coordinate. If the building asks for extra drawings or approvals, a one-time fee can apply, and we check with them first.
 
 ![Gym ceiling panel options infographic](images/acoustic-ceiling-panels-for-gyms-infographic.png)
 
-## Do dark ceilings and colours matter?
+## One thing I'd skip
 
-Many gyms paint the ceiling black so pipes disappear. We have 39 fabric colours, so you can match the black, or choose a colour that stands out from it. Printed panels can carry a logo or artwork. Leave rig tops, wall-ball targets and rope zones clear.
+Put a bare slab in front of some people and acoustic spray comes up. We don't recommend it. It is less cost-effective, the absorption is less predictable than a panel's, it is messy to apply, and it doesn't look as clean.
 
-> **Not sure what your room needs?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). Photos of the ceiling and the floor are enough for a first answer.
+## What a ceiling alone leaves behind
 
-## Which panel should a gym use?
+When every panel is on the ceiling and the walls stay hard and flat, sound keeps bouncing sideways between the walls, under the panels. We tested this on our own ray tracer. With the same ceiling treatment in the same room, the echo time came out about twice as long with flat, bare walls as with walls that broke the sound up. A small room and a large hall gave the same answer. When we split the same panels between the ceiling and two walls, the gap closed. Covering both usually works best.
 
-For a gym, choose 50 mm (NRC 1.00) over 25 mm (NRC 0.80). Gyms have loud, full-range sound from music, plates and voices, and the thicker panel absorbs further down into the lower tones. Deep bass from the speakers is still beyond a 50 mm panel. A larger air gap behind a hung cloud helps a little with that. Sizes are 600×600, 1200×600 and 1800×600 mm. The 1200×600 size is the usual cloud. Keep fabric panels away from water, steam and heat, so not in showers or hot rooms. See [cleaning panels in a gym](/blog/cleaning-acoustic-panels-gym).
+A treated ceiling can also make a flutter between two bare facing walls easier to hear. So the ceiling is the first move in a gym, and I would plan for some wall panels at head height to follow.
 
-## Big gym floors, ceiling or wall panels?
+## A ceiling we hung: Schola Pilates Studio
 
-On a large floor most people are far from the walls and under the ceiling, so ceiling panels do more. Wall panels earn their place in small rooms and class studios, where bare walls face each other a few metres apart, and they need no wire kits or high access. Most gyms we plan use mainly ceiling panels with some high wall panels. The full picture for large sites is in our guide to [commercial gym acoustics](/blog/commercial-gym-acoustics).
+The studio team told us the room sounded "a little echo-y". It is about 900 sq ft with a bare concrete ceiling over 3 metres high, a full wall of mirrors, glass-block windows and a hard floor. After a free site visit we gave them two options: ceiling panels only, or ceiling plus wall panels. They chose ceiling only, so the mirrors and walls stay clear.
 
-## Ceiling clouds in studios: one install, one design
+We hung 22 fabric clouds in neat rows between the beams, on a Saturday after the last class. We started at 1.30pm and were done by about 7.30pm, with no classes missed. Every reformer was photographed, marked, moved, wrapped and put back. In a gym we would agree the equipment moves with you at the site visit.
 
-We have hung ceiling clouds in several fitness and Pilates studios, including Schola Pilates Studio. There the layout was 22 clouds in rows between the beams, worked around track lights and two aircon units. The crew came on a Saturday after the last class, and each of the studio's roughly 12 reformers was photographed, wrapped and put back afterwards. The result is on [the Schola project page](/projects/schola-pilates-studio).
+I can't give you an echo time for Schola because we didn't measure one, before or after. The full story is on [the Schola project page](/projects/schola-pilates-studio).
 
-For a gym with real numbers, we designed hung clouds for two one-to-one personal training studios, each about 300 m³. This is a design, not finished work, and the figures come from our room calculator, not a site measurement.
+## Which panel for a gym
 
-| Room | Echo time before | After ceiling clouds only | How we got it |
-| --- | --- | --- | --- |
-| Studio A, about 300 m³ | 3.52 s | 2.97 s to 2.79 s | Calculated, design |
-| Studio B, about 300 m³ | 3.36 s | 2.79 s to 2.54 s | Calculated, design |
+Our standard is the 50 mm panel (NRC 1.00). The 25 mm panel (NRC 0.80) costs less, but for a loud, full-range room I'd choose 50 mm. Neither treats deep bass. A 50 mm panel is a broadband absorber, and it isn't built for anything below 125 Hz.
 
-The range covers three tiers of 28, 38 and 54 clouds across both studios. The cut is only 16 to 23 percent. A clap would still ring for nearly 3 seconds. A ceiling alone cannot fix a big hard room. Walls add the rest, and in a studio with mirrors on one wall the other walls matter a great deal.
+Sizes are 600 x 600, 1200 x 600 and 1800 x 600 mm. There are 39 fabric colours, black among them, so you can match a dark ceiling or stand out from it. The panels are fire safe and formaldehyde safe, and every panel has a 1-year warranty on defects. Panels can be printed with a logo or artwork. Avoid soaking the fabric, and keep panels away from wet zones. See [cleaning panels in a gym](/blog/cleaning-acoustic-panels-gym).
 
-## How many panels and what does it cost?
+## What it costs
 
-As a rule of thumb, the total panel area is roughly 20 to 40% of the room's wall area, with the top end for loud, hard rooms. Those panels can go on the walls, the ceiling or both. The target echo time sets the final count, and the exact number comes from photos or a visit.
+Our 50 mm wall panels are S$185 each supplied and installed, so 10 panels come to about S$1,850 and 20 to about S$3,700. Ceiling panels and clouds are not priced like that. We quote them after we see the room, because the access, the mounting and the layout change the work. Send photos and the ceiling height and we can usually give an indicative range first. Scaffold for high ceilings, night or Sunday work and custom sizes are quoted separately. More in [acoustic panel prices](/blog/acoustic-panels-singapore-price).
 
-As example maths at S$185 per 50 mm panel supplied and installed with standard fixings, 20 panels is S$3,700 and 40 panels is S$7,400. Hung clouds cost more than that, because of the wire kits and the levelling. Supply-only starts from S$120 per panel. Scaffolding for ceilings above about 3 m, night or Sunday work and custom sizes are quoted separately. Clouds on wire kits are priced from the plan. See [acoustic panel prices](/blog/acoustic-panels-singapore-price).
+## Where ceiling panels stop
 
-## What will ceiling panels not do?
+Ceiling panels will not stop sound reaching your neighbours. Dropped weights, footsteps and bass travel through the structure, and panels only deal with sound in the air. Rubber flooring and lifting platforms come from a flooring contractor. For a door that leaks sound, we supply soundproof doors, windows and seals. Read [acoustic treatment vs soundproofing](/blog/acoustic-treatment-vs-soundproofing-singapore).
 
-Ceiling panels will not stop sound reaching neighbours, and they will not stop footsteps, dropped weights or bass going through the slab. Not on their own. What does work: rubber flooring and lifting platforms, seals and solid doors, and walls that run to the slab. Read [acoustic treatment vs soundproofing](/blog/acoustic-treatment-vs-soundproofing-singapore).
+## How long it takes
 
-## How does the install work?
-
-Panels are made to order in about 4 to 6 weeks, per our production schedule. Installation takes a few hours to 1 to 2 days for a studio, longer for a big floor. Standard installs run Monday to Saturday, and night or Sunday installs are possible with a surcharge. Equipment is photographed, moved and put back. Ceilings above about 3 m need scaffold or a lift, which is quoted separately.
+Panels are made to order, and that usually takes 4 to 6 weeks. The install can be done after the gym closes, and most take between a few hours and two days.
 
 ## Questions people ask
 
 ### Do acoustic ceiling panels work in a gym?
 
-Yes, and in most gyms they are the first place to treat because walls are full. Expect a real drop in echo, but a modest one if the room is large and hard. Our design for two studios of about 300 m³ went from about 3.5 s to between 2.5 and 3.0 s with ceiling clouds alone.
+They reduce the echo inside the room, and in many gyms the ceiling is the first place to treat. In a large, hard room it is a good first move, not the whole answer.
 
 ### Should I hang clouds or fix panels flat?
 
-Clouds work harder because both faces are open and there is air behind them. Flat panels are simpler and suit low ceilings. If the slab is high, hang lower.
+Hang them if you have the height. Each panel does more that way. Flush panels are simpler and lose no headroom, and in a low room they may be the only choice.
 
 ### How far below the slab should clouds hang?
 
-We often hang 1200×600×50 clouds about 300 mm below the slab between beams. In taller units we go lower, or use baffles. The right height depends on the beams, ducts and sprinklers.
+We have used about 300 mm below the slab, between the beams. In a taller room we can hang them lower or offer baffles. The beams, ducts and sprinklers set what is possible.
 
 ### Can panels go near sprinklers?
 
-Panels never cover sprinkler heads, and we follow the sprinkler clearances. We map heads before drawing a layout and confirm it with the building.
+Yes, with clearance. We never cover a head. On one job the fire engineer's rule was 600 mm from a head to the panel edge. We confirm the layout on site and with the building.
 
-### Will black or dark ceilings be a problem?
+### Will a black ceiling be a problem?
 
-No. Pick a fabric colour from our 39 to match the ceiling or to contrast with it. Panels can also be printed with a logo.
+No. Black is one of our 39 fabric colours, and you can choose a colour that contrasts with it instead.
 
-### Will ceiling panels stop my neighbours complaining?
+### Will ceiling panels stop the neighbours complaining?
 
-Not on their own. They reduce echo inside your room. Dropped weights and bass travel through the structure, and flooring, platforms and wall build-ups handle that.
+Not on their own. They cut echo inside your room. Noise through the slab, walls and doors needs soundproofing work.
 
 ## Get a straight answer for your room
 
-During the site visit we bring sample panels so you can hear the difference in your own room before you decide. The first step is a free virtual assessment: send photos or a short video of the floor and ceiling on WhatsApp (+65 8930 1905), with the ceiling height if you know it. We will tell you where panels go, how many and what it costs.
+If you would rather start from your phone, send photos or a short video of the floor and ceiling by WhatsApp (+65 8930 1905), with the ceiling height if you know it. That is our free virtual assessment, and we will tell you where panels would go, roughly how many, and an indicative range. When you are ready, the site visit is free too, and we can bring sample panels.
 
 **[WhatsApp us a photo](https://wa.me/6589301905)** · **[Request a free quote](/contact)** · **[See prices](/pricing)**
 

@@ -1,144 +1,112 @@
 ---
-title: "Fine Dining Restaurant Acoustics: Hear Your Own Table, Not the Next One"
+title: "Fine Dining Restaurant Acoustics: Quiet Enough to Hear Your Own Table"
 seo_title: "Fine Dining Restaurant Acoustics in Singapore"
-meta_description: "How acoustic panels help a fine dining room: lower echo, discreet colour-matched panels, ceiling clouds, omakase counters and private rooms. Costs and RT60."
+meta_description: "Fine dining acoustics: why there is no single echo target, hiding panels, working around lights and sprinklers, and private rooms. We have not treated one yet."
 slug: "fine-dining-restaurant-acoustics"
 url: "https://www.justacoustics.co/blog/fine-dining-restaurant-acoustics"
 primary_keyword: "fine dining restaurant acoustics"
 space_type: "Restaurants & F&B"
 main_image: "images/fine-dining-restaurant-acoustics-title.png"
-main_image_alt: "Quiet fine dining room with discreet ceiling acoustic panels above set tables"
+main_image_alt: "Fabric colour swatches for acoustic panels"
 infographic: "images/fine-dining-restaurant-acoustics-infographic.png"
 author: "Remus Fung, Just Acoustics"
 updated: "2026-12-13"
-infographic_points: [["Lower target", "About 0.6 to 0.8 s"], ["Discreet panels", "Colour-matched or printed"], ["Own table first", "Hear your table, not the next"], ["Private rooms", "Doors and walls give privacy"]]
+infographic_points: [["No single target", "Restaurants have no one RT60"], ["Discreet panels", "Colour-matched or printed"], ["Own table first", "Cut the wash of reflections"], ["Private rooms", "Doors and walls give privacy"]]
 infographic_title: "Fine dining sound"
-photo: "rest"
+photo: "swatches"
 ---
 
-# Fine Dining Restaurant Acoustics: Hear Your Own Table, Not the Next One
+# Fine Dining Restaurant Acoustics: Quiet Enough to Hear Your Own Table
 
 *Updated 13 December 2026 · By Remus Fung, Just Acoustics*
 
-> **Quick answer:** A fine dining room should aim lower than a casual restaurant: an echo time of about 0.6 to 0.8 s, so guests hear their own table and service stays quiet and confident. That usually means ceiling clouds or flush ceiling panels plus discreet wall panels in fabric colour-matched to timber or plaster, or printed to suit the design. Panels do not make a private dining room private. Our price is from S$185 per panel, supplied and installed.
+Fine dining is the room where it is easiest to get acoustics wrong in both directions. Leave it bare and every table is hearing every other table. Over-treat it and the room goes flat, which is not what guests paid for either.
 
-**Key takeaways**
+We have not treated a fine dining restaurant yet. What follows is how we would approach one, built on the restaurants we have treated, and I will say where each piece comes from.
 
-- Guests judge a fine dining room by what they can hear. A low, even echo lets a table talk without raising voices.
-- Discreet is the brief. Colour-matched or printed panels and ceiling clouds can read as design.
-- Omakase counters and private rooms need their own plan.
-- Panels cut echo inside the room. They do not give speech privacy through a door or a thin wall.
+> **Quick answer:** A fine dining room needs less echo, not no echo. There is no single RT60 target for a restaurant, so we plan for a room where each table can hear itself while the room keeps some life. Colour-matched or printed panels on the ceiling and walls can hide in a design-led room. Panels do not make a private dining room private. That takes a solid door, good seals and walls built up to the slab. Wall panels start from S$185 installed, and ceilings are quoted after we see the room.
 
-## What should a fine dining room sound like?
+## What quiet should mean in this room
 
-Not silent. A good fine dining room has a soft, even murmur, enough that tables feel private without the room feeling empty. Panels do this by taking down the wash of reflected sound from the whole room. The voice of the table right beside you still reaches you directly. Spacing, banquette backs and soft furnishing deal with that. That is why the target is lower than a casual restaurant. General guidance puts comfortable restaurants at around 0.8 to 1.0 s. For a fine dining room we aim lower, closer to 0.6 to 0.8 s.
+RT60 is the time sound takes to fade away. For classrooms there is a clear number to aim for. For restaurants there is not. The German room-acoustics standard DIN 18041 puts restaurants in a group where it asks for a minimum amount of absorption for the size of the room, not one decay time.
 
-The measure is RT60, the time a sound takes to fade. At 0.7 s a clap fades almost at once and voices stay close to their source. At 2 s or more, every voice joins a wash of sound, and guests lean in and speak up. Servers have to repeat themselves, which spoils the calm.
+That suits a fine dining room. The voice of your own table reaches you directly, and absorption does not touch that. What it takes down is the wash of reflected sound from the whole room. Once the wash drops, the neighbouring tables compete with yours a lot less.
 
-## Why do fine dining rooms still echo?
+You can also go too far. A room with almost no reflected sound feels flat. We balance coverage and placement so the echo comes down without the energy going with it. That is what I would want in a dining room where people are meant to relax.
 
-Fine dining design uses hard, beautiful finishes: stone, glass, polished timber, lacquer and mirrors, with little soft furnishing. White tablecloths and chairs absorb something, but a hard ceiling and glass walls still carry the sound. Ceilings are often high for a sense of space.
+## Private dining rooms and omakase counters
 
-Quiet service adds its own demand. When guests are whispering, even small noises, such as cutlery, a trolley or the pass, become audible.
+We have not done either, so this is advice and not a case study.
 
-## Where should the panels go?
+A private room is about keeping a conversation inside. Panels reduce the echo in the room, so the table is clearer. They do not make the room private. Sound leaks through the weakest point, so for privacy you look at a solid door with seals, walls built up to the slab and no gaps above the ceiling. A small gap can leak as much as a whole wall. We supply and install soundproof doors, windows and door seals, so we can tell you honestly which one your room needs.
 
-The ceiling is usually the best place, because it is the largest bare surface and keeps the walls clean. The lower the panels hang, the harder they work. Sound reaches both faces, the air gap behind helps with lower tones, and the panel sits closer to the diners.
+An omakase counter has a chef speaking quietly to a few guests, so the aim is clear speech at close range and less of it bouncing back off the wall behind the guests. I would put panels on that wall and keep everything clear of the cooking. See [omakase and fine dining acoustics](/blog/omakase-fine-dining-acoustics).
 
-Ceiling options:
+## Hiding the panels
 
-1. **Flush to a concrete ceiling.** The most discreet. Choose a colour close to the ceiling.
-2. **Flush to a false ceiling.** Hooks in the ceiling with spring loops on the panel.
-3. **Suspended clouds at a set height.** Wire kits hang them, often lined up with pendant lights so they read as a design feature.
+The brief in a design-led room is that the treatment should disappear. We have done that three ways on restaurants we have treated, though none of them are fine dining.
 
-We keep clear of sprinklers and follow the sprinkler clearances. We also work around track lights and aircon, and keep fabric away from the pass, grease and steam.
+At Rise Bakehouse, a café, we hung white panels under an open concrete ceiling. They blend into it, so the café keeps its open, industrial look. At Acqua E Farina we matched new wall panels to the colour and size of the earlier ones, so the room looks like one design. At BaconKing we matched wine-red panels to the red feature wall.
 
-On the walls, panels go behind banquettes, in alcoves and on long plain runs. Fabric can be matched to timber, painted plaster or an accent colour. Printed panels can carry artwork.
+There are 39 fabric colours in the Flexi range, so a panel can sit close to timber or an accent wall. The edge is straight or bevelled. There is also a 25 mm panel (NRC 0.80) where a slimmer profile matters more than the last bit of absorption. Printed panels can carry artwork, though a printed finish can absorb up to roughly 30% less than the same panel in fabric, depending on the print and finish. Colour matching and custom prints usually cost more than standard fabric.
 
-![Fine dining acoustics infographic](images/fine-dining-restaurant-acoustics-infographic.png)
+## Ceiling, walls or both
 
-## How do you hide panels in a design-led room?
+It depends on the room. Walls at head height work well when they are free, and the same panels on the walls give about the same result as on the ceiling. Walls are also cheaper to fit, because ceiling work takes more labour. At Acqua the free wall turned out to be a row above the banquette and a rear alcove.
 
-Three tools do the work.
+In a dining room the walls are often taken by windows, shelving, banquettes or the pass, and then the ceiling does the work. If you can, do some of each, so the absorption is spread around the room. See [restaurant ceiling panels: suspended or flat-mounted](/blog/restaurant-ceiling-panels-suspended-vs-flat-mounted).
 
-- **Colour matching.** There are 39 fabric colours. We match the wall or ceiling so the panel nearly disappears.
-- **Printed panels.** A print can carry a pattern, a mural or a brand mark, so the panel looks like wall art.
-- **Clouds as features.** Suspended panels in simple shapes, spaced evenly, can look like part of the lighting design.
+## Around the lights, the sprinklers and the aircon
 
-Flexi fabric panels come in 600×600, 1200×600 and 1800×600 mm, in 25 mm (NRC 0.80) or 50 mm (NRC 1.00). Fine dining wants broad absorption, so 50 mm is the usual choice. White melamine ceiling panels are also available.
+A restaurant ceiling is often busy. At Rise Bakehouse the clouds are staggered around the cable trays, lights and aircon. When we got there, the aircon was not quite where the plan showed, so we moved a few panels and agreed the changes in person with the team.
 
-> **Not sure what your room needs?** [Send us a photo on WhatsApp](https://wa.me/6589301905) or [request a free quote](/contact). We will tell you how many panels, where they go and the price. See our [restaurant acoustic panels](/spaces/restaurants).
+Track lights fix the rows. Sprinklers get the same rule each time: panels stay clear of every head, and the count is final only after we measure on site. The right clearance depends on the building and its fire engineer, who can ask for more room than we drew, and we redraw if so.
 
-## What about omakase counters and private dining rooms?
+## Price
 
-An omakase counter has a chef speaking quietly to a few guests across a hard counter, so the key is clear speech at close range and a low echo behind the chef. Panels go on the wall behind the guests and on the ceiling over the counter, clear of any cooking, steam or open flame. See [omakase and fine dining acoustics](/blog/omakase-fine-dining-acoustics).
+The 50 mm wall panel is from S$185 each, supplied and installed, and supply only is from S$120. Ten panels come to about S$1,850. Most restaurants and cafés we quote fall in the usual S$2,000 to S$6,000 range, and a larger room costs more. Anything on the ceiling, plus scaffolding, night or Sunday work and custom sizes, we price once we have seen the room.
 
-A private dining room gives a different problem. Guests want a conversation that stays inside the room. Panels reduce the echo inside, so the table is clearer. They do not make the room private. Panels cannot do that on their own. For speech privacy you need a solid door with seals, walls built up to the slab and no gaps above the ceiling. For bars and wine rooms, see [wine bar acoustics](/blog/wine-bar-acoustics-singapore).
+## Where panels stop helping
 
-## How many panels, and what does it cost?
+Panels reduce echo inside the room. They do not stop sound reaching the next unit, and they do not remove the noise of an extraction fan or a rattling compressor. Those need their own fix.
 
-As a rule of thumb, the total panel area is roughly 20 to 40% of the room's wall area, with the top end for loud, hard rooms. Those panels can go on the walls, the ceiling or both. The target echo time sets the final count. A fine dining room often needs the top end because the target is lower.
+## Installing without closing the room
 
-A worked example: a dining room with 80 m² of wall at 40% coverage with 1200×600 panels needs about 44 panels. At S$185 per panel, supplied and installed, that is about S$8,140. Supply-only starts from S$120 per panel. Scaffolding for high ceilings, wire kits, night or Sunday work and custom sizes are quoted separately. Your exact count comes from photos or a visit.
-
-## What do real rooms show?
-
-We have no fine dining job on file, so these are restaurant examples. Please read them as that.
-
-[Acqua E Farina](/projects/acqua-e-farina) is an Italian restaurant where we fitted custom ceiling clouds plus wall panels, about 20 or more panels. The ceiling was the biggest hard surface, so most of the treatment went overhead. Guests can talk without shouting. We have no echo-time figures for it.
-
-We also designed a restaurant of 632 m³. These figures are calculated by our room calculator from the design, not measured on site.
-
-| Stage | RT60 | How we got it |
-|---|---|---|
-| Untreated room | 3.9 s | Calculated, design |
-| Walls only | 2.1 s | Calculated, design |
-| More wall panels | 1.9 s | Calculated, design |
-| Walls plus 23 ceiling panels | 1.5 s | Calculated, design |
-
-On the calculator the room moved from nearly 4 s to 1.5 s. A fine dining room wants to go lower still, towards 0.6 to 0.8 s, so it would need more coverage, softer furnishing or both. The step from walls to ceiling is the useful lesson. Adding more wall panels took off only about a tenth of a second. Adding the ceiling took off another 0.4 s.
-
-## What will panels not do?
-
-Panels reduce echo inside the room. They do not stop sound reaching the next unit, and they do not make a private dining room private. Not on their own. Doors with seals and solid walls to the slab do that. A noisy kitchen fan or a rattling compressor also needs its own fix.
-
-## How does the install work?
-
-A fine dining fit takes a few hours to one or two days. Panels are made to order in about 4 to 6 weeks, on our production schedule. We work Monday to Saturday, with night or Sunday installs possible at a surcharge, so the dining room is clean for service. We supply method statements and risk assessments for building management.
+Lead time is usually 4 to 6 weeks, because panels are made to order. Most installs take a few hours to two days. Rise's 22 clouds went up in one day, on the café's closed day. We schedule installs outside service hours, and for managed buildings we prepare a method statement and risk assessment.
 
 ## Questions people ask
 
 ### What is the right echo time for a fine dining restaurant?
 
-About 0.6 to 0.8 s is a good aim. Casual restaurants are comfortable at around 0.8 to 1.0 s. This is general guidance, and the final target depends on the room and the style of service.
+There is no single figure for a restaurant. We aim for a room where each table can talk at a normal volume and hear itself, and the room still feels alive.
 
 ### Will panels make the room feel dead?
 
-Not at the right coverage. We aim to remove the wash of sound and leave a soft, even murmur. A room with almost no echo can feel flat, so we do not push to the extreme.
+Not if the coverage is balanced. A room with almost no echo can feel flat, so we stop short of that.
 
 ### Can the panels match my timber or wall finish?
 
-Yes. There are 39 fabric colours, and printed panels can match artwork. Ceiling panels can sit close to the ceiling colour and nearly disappear.
+They can be colour-matched from 39 fabric colours, or printed with artwork. Matching and prints usually cost more than standard fabric.
 
 ### Will panels make a private dining room private?
 
-No, not on their own. They reduce echo inside the room, so the table is clearer. Voices still pass through the door and the wall. For privacy you need seals, a solid door and walls to the slab.
+No. They make the room less echoey. Privacy comes from a solid, sealed door and walls built up to the slab.
 
 ### How do I treat an omakase counter?
 
-Treat the wall behind the guests and the ceiling over the counter, clear of the cooking. The chef's voice then carries across the counter without being raised.
+We have not done one. I would put panels on the wall behind the guests, clear of any cooking, steam or flame.
 
 ### Do clouds spoil the lighting design?
 
-We line them up with the lights and keep clear of sprinklers and aircon outlets. Many clouds sit alongside pendant lights as part of the plan.
+They shouldn't. We plan clouds around your lights, sprinklers and aircon outlets, and the lighting stays where your designer put it.
 
-### Can you install between services?
+### Do we have to close for the install?
 
-We usually install outside opening hours. Night or Sunday work is possible with a surcharge.
+Usually not. We install outside opening hours, often on a closed day. Night or Sunday work is quoted separately.
 
 ## Get a straight answer for your room
 
-During the site visit we bring sample panels so you can hear the difference in your own room before you decide. The first step is a free virtual assessment: send photos or a short video of the dining room on WhatsApp (+65 8930 1905), with the ceiling height and the hours you are busiest.
+Send photos of the dining room on WhatsApp (+65 8930 1905), with the ceiling and lights in the shot, and we will say honestly what we would fit and what we would leave alone. The assessment from photos is free. When we come to the room, there is a free sample trial with real panels.
 
 **[WhatsApp us a photo](https://wa.me/6589301905)** · **[Request a free quote](/contact)** · **[See prices](/pricing)**
 
