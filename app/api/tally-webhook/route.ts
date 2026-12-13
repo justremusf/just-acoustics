@@ -2,14 +2,18 @@ import { createHmac, timingSafeEqual } from 'node:crypto'
 import { NextRequest, NextResponse } from 'next/server'
 import { Resend } from 'resend'
 import { escapeHtml } from '@/lib/escapeHtml'
+import { BodyTooLargeError, clientIp, singleEmail, withinRateLimit } from '@/lib/requestGuards'
 
 export async function POST(req: NextRequest) {
   const resend = new Resend(process.env.RESEND_API_KEY)
   const fromEmail = process.env.RESEND_FROM_EMAIL || 'Just Acoustics <onboarding@resend.dev>'
   const signingSecret = process.env.TALLY_WEBHOOK_SECRET
   const teamEmail = 'info@justacoustics.co'
+  // The Tally webhook is not signed yet. Once TALLY_WEBHOOK_SECRET is set here and in Tally, every request is verified.
   try {
+    if (Number(req.headers.get('content-length') || 0) > 256_000) throw new BodyTooLargeError()
     const rawBody = await req.text()
+    if (Buffer.byteLength(rawBody) > 256_000) throw new BodyTooLargeError()
 
     if (signingSecret) {
       const receivedSignature = req.headers.get('tally-signature')
@@ -39,7 +43,7 @@ export async function POST(req: NextRequest) {
 
     const normalisedFields = Object.fromEntries(
       fields.map((field) => [
-        field.label.toLowerCase().trim().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, ''),
+        String(field.label ?? '').toLowerCase().trim().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, ''),
         field.value,
       ])
     )
@@ -55,14 +59,19 @@ export async function POST(req: NextRequest) {
       consentState,
     })
 
-    const getName = () => fields.find((f) => f.label.toLowerCase().includes('name'))?.value || 'there'
-    const getEmail = () => fields.find((f) => f.label.toLowerCase().includes('email'))?.value || ''
+    const getName = () => fields.find((f) => String(f.label ?? '').toLowerCase().includes('name'))?.value || 'there'
+    const getEmail = () => fields.find((f) => String(f.label ?? '').toLowerCase().includes('email'))?.value || ''
 
-    const name = getName()
-    const email = getEmail()
+    const name = String(getName()).slice(0, 120)
+    const email = singleEmail(getEmail())
 
     if (!email) {
-      return NextResponse.json({ error: 'No email found in submission' }, { status: 400 })
+      return NextResponse.json({ error: 'No valid email found in submission' }, { status: 400 })
+    }
+
+    // Signed requests come from Tally, but a replayed or looped submission must not flood one inbox.
+    if (!(await withinRateLimit('tally-email', email, 5, 60)) || !(await withinRateLimit('tally-ip', clientIp(req), 60, 60))) {
+      return NextResponse.json({ error: 'Too many submissions' }, { status: 429 })
     }
 
     // Send confirmation to the enquirer
@@ -181,6 +190,7 @@ export async function POST(req: NextRequest) {
 
     return NextResponse.json({ success: true })
   } catch (err) {
+    if (err instanceof BodyTooLargeError) return NextResponse.json({ error: 'Payload too large' }, { status: 413 })
     console.error('Tally webhook error:', err)
     return NextResponse.json({ error: 'Webhook processing failed' }, { status: 500 })
   }

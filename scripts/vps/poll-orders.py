@@ -3,15 +3,24 @@
 import json
 import os
 import sys
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 from urllib.error import HTTPError, URLError
 
 url = os.environ.get('ORDER_RECONCILE_URL', '')
 secret = os.environ.get('CRON_SECRET', '')
 if not url.startswith('https://') or not secret:
     sys.exit('Configure HTTPS ORDER_RECONCILE_URL and CRON_SECRET.')
+
+
+class NoRedirect(HTTPRedirectHandler):
+    # Never follow a redirect: it would forward the bearer secret to another URL.
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise HTTPError(req.full_url, code, 'Redirect refused', headers, fp)
+
+
+opener = build_opener(NoRedirect)
 try:
-    with urlopen(Request(url, headers={'Authorization': 'Bearer ' + secret}), timeout=290) as response:
+    with opener.open(Request(url, headers={'Authorization': 'Bearer ' + secret}), timeout=290) as response:
         result = json.load(response)
     print(json.dumps(result))
     if result.get('reviews', 0):

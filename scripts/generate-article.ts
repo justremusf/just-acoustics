@@ -83,7 +83,7 @@ const ImagePromptSchema = z.object({
 
 const ArticleSchema = z.object({
   title: z.string(),
-  slug: z.string(),
+  slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).max(120),
   metaTitle: z.string(),
   metaDescription: z.string(),
   excerpt: z.string(),

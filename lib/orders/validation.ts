@@ -19,7 +19,7 @@ export const selectionSchema = z.object({
 export const checkoutSchema = z.object({
   requestId: z.uuid(), customer: customerSchema,
   items: z.array(z.object({slug: z.string().min(1).max(200), quantity: z.number().int().min(1).max(500), selection: selectionSchema,
-    unitPrice: z.number().nonnegative(), options: z.array(z.object({label: z.string(), value: z.string().optional()})).optional(),
+    unitPrice: z.number().nonnegative(), options: z.array(z.object({label: z.string().max(200), value: z.string().max(500).optional()})).max(20).optional(),
   })).min(1).max(50),
 })
 export type Customer = z.infer<typeof customerSchema>

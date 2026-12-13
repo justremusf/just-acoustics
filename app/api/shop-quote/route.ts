@@ -10,24 +10,25 @@ import {
   resolveShopSelection,
   type ShopQuoteSelection,
 } from '@/lib/shopPricing'
+import { BodyTooLargeError, clientIp, readJsonLimited, withinRateLimit } from '@/lib/requestGuards'
 
 const quoteSchema = z.object({
-  slug: z.string().min(1),
+  slug: z.string().min(1).max(200),
   selection: z.object({
-    sizeId: z.string().optional(),
-    thicknessId: z.string().optional(),
-    colourId: z.string().optional(),
-    installationId: z.string().optional(),
-    packageId: z.string().optional(),
-    quantity: z.number().int().min(1),
+    sizeId: z.string().max(100).optional(),
+    thicknessId: z.string().max(100).optional(),
+    colourId: z.string().max(100).optional(),
+    installationId: z.string().max(100).optional(),
+    packageId: z.string().max(100).optional(),
+    quantity: z.number().int().min(1).max(1000),
     customPrint: z.boolean().default(false),
   }),
   customer: z.object({
-    name: z.string().min(1),
-    email: z.string().email(),
-    phone: z.string().optional(),
-    roomType: z.string().optional(),
-    notes: z.string().optional(),
+    name: z.string().trim().min(1).max(120),
+    email: z.string().email().max(254),
+    phone: z.string().max(40).optional(),
+    roomType: z.string().max(120).optional(),
+    notes: z.string().max(2000).optional(),
   }),
 })
 
@@ -65,12 +66,16 @@ function validateSelection(item: ShopItem, selection: ShopQuoteSelection) {
 
 export async function POST(req: NextRequest) {
   try {
-    const parsed = quoteSchema.safeParse(await req.json())
+    const parsed = quoteSchema.safeParse(await readJsonLimited(req, 32_000))
     if (!parsed.success) {
       return NextResponse.json({ error: 'Invalid quote request' }, { status: 400 })
     }
 
     const { slug, selection, customer } = parsed.data
+    // This route emails the address it is given, so cap how often one visitor or one address can use it.
+    if (!(await withinRateLimit('quote-ip', clientIp(req), 8, 60)) || !(await withinRateLimit('quote-email', customer.email, 3, 60))) {
+      return NextResponse.json({ error: 'Too many quote requests. Please try again later or WhatsApp us.' }, { status: 429 })
+    }
     const item = await getShopItemBySlug(slug).catch(() => null) as ShopItem | null
     if (!item || item.inStock === false) {
       return NextResponse.json({ error: 'Product is not available' }, { status: 404 })
@@ -166,6 +171,7 @@ export async function POST(req: NextRequest) {
       currency: price.currency,
     })
   } catch (err) {
+    if (err instanceof BodyTooLargeError || err instanceof SyntaxError) return NextResponse.json({ error: 'Invalid quote request' }, { status: 400 })
     console.error('Shop quote error:', err)
     return NextResponse.json({ error: err instanceof Error ? err.message : 'Quote request failed' }, { status: 500 })
   }

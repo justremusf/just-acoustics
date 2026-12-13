@@ -22,10 +22,13 @@ export function matchPayments(orders: MatchableOrder[], payments: IncomingPaymen
   const matches: {orderId: string; transactionId: string; receivedAt: string}[] = []
   const reviews: {transactionId: string; reason: string}[] = []
   for (const {payment, possible} of candidates) {
-    if (possible.length === 1 && candidates.filter(c=>c.possible.some(o=>o.id === possible[0].id)).length === 1) {
+    // Only a payment that quotes the order reference is matched automatically. An amount-only match could be an
+    // unrelated transfer of the same amount, so it goes to manual review instead of marking the order paid.
+    const quotesReference = possible.length === 1 && payment.reference.includes(possible[0].reference)
+    if (quotesReference && candidates.filter(c=>c.possible.some(o=>o.id === possible[0].id)).length === 1) {
       matches.push({orderId:possible[0].id,transactionId:payment.id,receivedAt:payment.receivedAt})
     } else if (possible.length || /JA-\d{6}-/.test(payment.reference)) {
-      reviews.push({transactionId:payment.id,reason:possible.length ? 'Ambiguous order or multiple payments; manual review required' : 'Order reference found but amount or timing does not match'})
+      reviews.push({transactionId:payment.id,reason:possible.length ? (possible.length === 1 && !payment.reference.includes(possible[0].reference) ? `Amount matches order ${possible[0].reference} but the payment has no order reference; confirm manually` : 'Ambiguous order or multiple payments; manual review required') : 'Order reference found but amount or timing does not match'})
     }
   }
   return {matches,reviews}
