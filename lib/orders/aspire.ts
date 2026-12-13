@@ -35,7 +35,7 @@ export async function reconcileOrders() {
     for(const order of needingEmails) await queueEmails(order as Order)
     // Email retries must still run when Aspire is temporarily unavailable.
     const earlierEmail = await flushEmails().catch(()=>({processed:0,failed:1,manualReview:0}))
-    const orders = await db`SELECT * FROM ja_orders WHERE status='awaiting_payment' ORDER BY created_at`
+    const orders = await db`SELECT * FROM ja_orders WHERE status='awaiting_payment' AND created_at > NOW()-INTERVAL '30 days' ORDER BY created_at LIMIT 500`
     let matched=0, reviews=0, fetched=0, rejected=0
     if (orders.length) {
       const since = new Date(Math.max(Date.parse(orders[0].created_at),Date.now()-30*86400000)).toISOString()
