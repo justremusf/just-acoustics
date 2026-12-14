@@ -11,7 +11,7 @@ main_image_alt: "Conference room with a long table, acoustic wall panels and a g
 infographic: "images/improve-speech-clarity-conference-room-infographic.png"
 author: "Remus Fung, Just Acoustics"
 updated: "2026-12-13"
-infographic_points: [["Walls first", "Small rooms: seated head height"], ["Ceiling next", "Bigger, taller rooms need it"], ["Glass", "Treat around it, or cover it"], ["Room before mics", "Mics can't remove the echo"]]
+infographic_points: [["Walls first", "Small rooms: seated head height"], ["Ceiling next", "Bigger, taller rooms need it"], ["Glass", "Treat the walls around it"], ["Room before mics", "Mics can't remove the echo"]]
 infographic_title: "Clear conference calls"
 photo: "office"
 ---
@@ -50,7 +50,7 @@ If you have to choose, pick the ceiling and two walls that meet at a corner. In 
 
 Treat the walls and ceiling around the glass first. A drone training centre we treated asked whether its long run of windows needed panels. We told them the windows were not the main cause of the echo and are hard to cover, and that panels on the walls cut the build-up in the whole room.
 
-When the glass is the problem, we can fix panels over it. For one glass partition we proposed rows of panels across it, and told the client plainly that they would cut the echo and soften voices from the room next door, but would not fully block speech through glass. A heavy curtain, closed, helps a little. I would not pay extra for an acoustic curtain. Panels do more for the money. See [echo in glass-walled meeting rooms](/blog/how-to-reduce-echo-in-glass-walled-meeting-rooms).
+We don't fix panels to glass, windows or glass partitions. The solid walls and the ceiling carry the panels, and in most glass rooms that is enough. If you want soft cover over the glass as well, a heavy acoustic curtain is the option, and you can draw it back for the view. None of this blocks speech through the glass. That takes seals and a solid partition. See [echo in glass-walled meeting rooms](/blog/how-to-reduce-echo-in-glass-walled-meeting-rooms).
 
 ## Microphones, video bars and speakers
 
@@ -86,7 +86,7 @@ Not by itself. It cancels the far-end voice, not the ringing of the room. Treat 
 
 ### Can panels go on a glass wall?
 
-Yes, if the glass is the main problem. They cut echo and soften voices, but do not block speech. We normally treat the walls and ceiling around the glass first.
+We don't fix panels to glass. We treat the solid walls and the ceiling around it, and a heavy acoustic curtain can cover the glass if you want more.
 
 ### How many panels does a meeting room need?
 
