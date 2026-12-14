@@ -76,7 +76,7 @@ const config: PaidSearchPageConfig = {
     { title: 'We plan the panels', copy: 'We choose the number, size, colour and spots for the panels so they take out the most echo and suit the space.' },
     { title: 'We make and install them', copy: 'Panels are made to order in your sizes and colours, and our team installs them neatly and cleans up after.' },
   ],
-  pricing: 'Panels are from S$185 each, supplied and installed. Most home rooms fall around S$1,000–S$3,000 and meeting rooms start from about S$2,500. Larger spaces and ceiling panels are quoted after we see the room.',
+  pricing: 'Panels are from S$185 each, supplied and installed. Most home rooms, offices and small meeting rooms fall around S$1,000–S$3,000. Larger spaces and ceiling panels are quoted after we see the room.',
   proof: ['Panels sized and placed for your room', 'Wall and ceiling panels', 'Many colours, sizes and prints', 'Installed across Singapore'],
   faq: [
     { q: 'How much do acoustic panels cost in Singapore?', a: 'Our fabric panels start from S$185 each, supplied and installed. The total depends on how many panels the room needs, the sizes and whether any go on the ceiling. The estimator above gives a typical range for your space in a minute.' },

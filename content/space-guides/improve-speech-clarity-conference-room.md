@@ -68,7 +68,7 @@ At Capital Asia Investments we treated several spaces across the office. Hard su
 
 ## What it costs
 
-Standard wall panels start from S$185 supplied and installed, or from S$120 supply-only. As an example, 10 standard panels come to about S$1,850. Meeting rooms usually start from about S$2,500. Tall panels, ceiling work and custom sizes are quoted after we see the room. Panels are made to order, usually 4 to 6 weeks, and most installs take a few hours to two days.
+Standard wall panels start from S$185 supplied and installed, or from S$120 supply-only. As an example, 10 standard panels come to about S$1,850. Most offices and small meeting rooms fall around S$1,000 to S$3,000. Tall panels, ceiling work and custom sizes are quoted after we see the room. Panels are made to order, usually 4 to 6 weeks, and most installs take a few hours to two days.
 
 ## Questions people ask
 
