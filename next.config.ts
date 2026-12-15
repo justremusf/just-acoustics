@@ -50,6 +50,13 @@ const nextConfig: NextConfig = {
     return [
       // Videos and PDFs moved to Sanity's CDN; keep links already sent to clients working.
       ...Object.entries(mediaCdn).map(([source, destination]) => ({ source, destination, permanent: true })),
+      // Old Shopify URLs still used by Google Ads sitelinks (disapproved as 404). Point straight at the final page, no chains.
+      { source: '/wall-panels', destination: '/shop/flexi-acoustic-panels', permanent: true },
+      { source: '/ceiling-panels', destination: '/shop/flexi-acoustic-panels', permanent: true },
+      { source: '/collections/all', destination: '/shop', permanent: true },
+      { source: '/pages/faq', destination: '/#faq', permanent: true },
+      { source: '/pages/gallery', destination: '/projects', permanent: true },
+      { source: '/pages/page-2', destination: '/shop', permanent: true },
       // Retired test landing pages.
       { source: '/studio-lander', destination: '/spaces/studios', permanent: true },
       { source: '/studio-landing-page', destination: '/spaces/studios', permanent: true },
