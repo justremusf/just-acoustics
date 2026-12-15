@@ -1,6 +1,7 @@
 'use client'
 
 import { track as vercelTrack } from '@vercel/analytics'
+import posthog from 'posthog-js'
 import { readAnalyticsConsent } from '@/lib/analyticsConsent'
 import { trackFirstPartyEvent, type InsightProperties } from '@/lib/insights/client'
 import { recordProductView } from '@/lib/whatsappContext'
@@ -153,6 +154,10 @@ export function trackEvent(eventName: string, params: object = {}, deliveryOptio
     } catch {
       // Vercel Analytics must never break the page.
     }
+    // link_url can carry a contact address or phone number, so it stays out of PostHog events.
+    const posthogProps = flatProps(eventParams)
+    delete posthogProps.link_url
+    posthog.capture(eventName, posthogProps)
   }
 
   let gaAccepted = false

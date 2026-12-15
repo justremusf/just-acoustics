@@ -5,6 +5,8 @@ import { findRequest, publicOrder, queueEmails, requestHash, saveOrder } from '@
 import { flushEmails } from '@/lib/orders/emails'
 import type { ShopItem } from '@/lib/types'
 import { clientIp, readJsonLimited, withinRateLimit } from '@/lib/requestGuards'
+import { getPostHogServer } from '@/lib/posthog-server'
+import { emitPostHogLog, flushPostHogLogs } from '@/lib/posthog-logs'
 
 const NO_STORE = { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' }
 
@@ -19,6 +21,7 @@ export async function POST(req: NextRequest) {
   const { requestId, customer } = parsed.data
 
   let order = await findRequest(requestId).catch(() => undefined)
+  let newlyPlaced = false
   // A retry of the same checkout must come from the same customer before the private order link is returned.
   if (order && order.customer?.email?.toLowerCase() !== customer.email.toLowerCase()) return fail('This checkout has changed. Please refresh and try again.', 409)
   if (!order) {
@@ -40,14 +43,57 @@ export async function POST(req: NextRequest) {
     }
     try {
       order = await saveOrder(requestId, requestHash({ customer, items }), customer, items)
+      newlyPlaced = true
     } catch (error) {
       const changed = error instanceof Error && error.message.startsWith('This checkout has changed')
       if (!changed) console.error('Order could not be saved. Check DATABASE_URL and the ja_orders table.')
+      if (!changed) {
+        emitPostHogLog('error', 'order_save_failed', { item_count: items.length })
+        after(flushPostHogLogs)
+      }
       return changed ? fail(error.message, 409) : fail("We couldn't save your order just now. Please try again in a moment. Do not pay until your order is saved.", 503)
     }
   }
 
   const saved = order
+  // The browser's PostHog ids arrive via tracing headers; with none there is no one to attribute the event to, so skip it.
+  const phDistinctId = req.headers.get('x-posthog-distinct-id')
+  const phSessionId = req.headers.get('x-posthog-session-id')
+  if (newlyPlaced) {
+    // No customer details or request body: only the order reference and totals.
+    emitPostHogLog('info', 'order_saved', {
+      order_reference: saved.reference,
+      item_count: saved.items.length,
+      total: saved.total_cents / 100,
+      ...(phDistinctId ? { posthogDistinctId: phDistinctId } : {}),
+      ...(phSessionId ? { sessionId: phSessionId } : {}),
+    })
+    after(flushPostHogLogs)
+  }
+  if (newlyPlaced && phDistinctId) {
+    after(async () => {
+      try {
+        const posthog = getPostHogServer()
+        if (!posthog) return
+        posthog.capture({
+          distinctId: phDistinctId,
+          event: 'order_placed',
+          properties: {
+            order_reference: saved.reference,
+            item_count: saved.items.length,
+            subtotal: saved.subtotal_cents / 100,
+            delivery: saved.delivery_cents / 100,
+            total: saved.total_cents / 100,
+            currency: 'SGD',
+            ...(phSessionId ? { $session_id: phSessionId } : {}),
+          },
+        })
+        await posthog.flush().catch(() => {})
+      } catch {
+        // Analytics must never fail the order.
+      }
+    })
+  }
   after(async () => {
     try {
       await queueEmails(saved)
