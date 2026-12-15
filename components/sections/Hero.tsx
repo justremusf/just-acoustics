@@ -1,9 +1,12 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import Link from 'next/link'
 import Image, { getImageProps } from 'next/image'
-import ShimmerButton from '@/components/ui/shimmer-button'
+import HomeCtaButtons from '@/components/sections/HomeCtaButtons'
+import RotatingWord from '@/components/sections/RotatingWord'
+
+// "space" first: it is what the server renders. The rest follow won-revenue order (lib/spaceOrder.ts).
+const ECHOEY_WORDS = ['space', 'studio', 'office', 'church', 'classroom', 'home', 'restaurant'] as const
 
 const HERO_IMAGES = [
   {
@@ -134,11 +137,10 @@ export default function Hero() {
       <div className="relative z-10 mx-auto max-w-[1580px] px-4 sm:px-5">
         <div className="grid grid-cols-1 gap-10">
           <div className="max-w-[760px]">
-            <span className="mb-4 inline-flex items-center gap-1.5 rounded-[100px] border border-white/18 bg-white/10 px-3 py-1.5 text-[10px] font-medium uppercase tracking-[0.14em] text-white/84 backdrop-blur-sm sm:gap-2 sm:px-4 sm:py-2 sm:text-[12px] sm:tracking-[0.18em]">
-              Acoustic Panels Singapore
-            </span>
+            {/* Same type as the original hero; the visitor's kind of space cycles in the first line. */}
             <h1
-              className="m-0 max-w-[15ch] text-white sm:max-w-[18ch]"
+              aria-label="Echoey space? We get rid of the echo."
+              className="m-0 text-white"
               style={{
                 fontFamily: 'var(--font-heading)',
                 fontSize: 'clamp(30px, 7.2vw, 50px)',
@@ -147,19 +149,16 @@ export default function Hero() {
                 letterSpacing: '-1.4px',
               }}
             >
-              Acoustic Panel Specialists for Echo Reduction
+              <span aria-hidden="true" className="block whitespace-nowrap">
+                Echoey <RotatingWord words={ECHOEY_WORDS} />?
+              </span>{' '}
+              <span aria-hidden="true" className="block">We get rid of the echo.</span>
             </h1>
             <p className="mt-5 max-w-[58ch] text-[15px] leading-7 text-white/82 sm:text-[16px] sm:leading-7 md:text-[17px]">
-              We supply and install acoustic panels for home studios, churches, offices, restaurants, and schools. Fixing sound quality &amp; speech clarity.
+              We supply and install acoustic panels for studios, offices, churches, schools, homes and restaurants across Singapore.
             </p>
 
-            <div className="mt-12 mb-4 flex flex-col gap-3 sm:mt-14 sm:mb-8 sm:flex-row sm:flex-wrap sm:items-center">
-              <Link href="/contact" className="no-underline">
-                <ShimmerButton className="h-auto w-full px-7 py-4 text-[14px] font-semibold sm:min-w-[212px] sm:w-auto">
-                  Free Acoustic Consultation
-                </ShimmerButton>
-              </Link>
-            </div>
+            <HomeCtaButtons source="home_hero" className="mt-12 mb-4 sm:mt-14 sm:mb-8" />
           </div>
         </div>
       </div>

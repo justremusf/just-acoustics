@@ -93,10 +93,10 @@ export default function Spaces({ spaces }: Props) {
               className="home-heading text-[var(--color-dark-100)]"
               style={{ width: 'min(100%, 886px)' }}
             >
-              Acoustic Treatment For Every Space
+              Which space is yours?
             </h2>
             <p className="home-copy mt-5 max-w-[54ch]">
-              Different rooms create different acoustic problems. These are some of the environments we most often help transform.
+              Every room echoes differently. Pick yours to see projects like it and how we fix it.
             </p>
           </div>
         </div>

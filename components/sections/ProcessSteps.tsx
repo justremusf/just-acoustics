@@ -30,7 +30,7 @@ export default function ProcessSteps() {
     <section className="px-4 py-10 md:px-5 md:py-12">
       <div className="home-shell section-shell-pad mx-auto max-w-[1580px]">
         <div className="mb-10 text-center md:mb-12">
-          <h2 className="home-heading text-[var(--color-dark-100)]">How to get started?</h2>
+          <h2 className="home-heading text-[var(--color-dark-100)]">What happens next</h2>
           <p className="home-copy mx-auto mt-5 max-w-[48ch]">We are there from diagnosis to installation.</p>
         </div>
 

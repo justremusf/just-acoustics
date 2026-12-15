@@ -2,7 +2,6 @@ import type { Metadata } from 'next'
 import dynamic from 'next/dynamic'
 import Hero from '@/components/sections/Hero'
 import BrandScroller from '@/components/sections/BrandScroller'
-import ProductsGrid from '@/components/sections/ProductsGrid'
 import Spaces from '@/components/sections/Spaces'
 import ProcessSteps from '@/components/sections/ProcessSteps'
 import ContactCTA from '@/components/sections/ContactCTA'
@@ -10,9 +9,9 @@ import HomeEstimator from '@/components/sections/HomeEstimator'
 import ScrollToTopOnMount from '@/components/ScrollToTopOnMount'
 import LazyInteractiveVSL from '@/components/LazyInteractiveVSL'
 import { landingVslConfig } from '@/data/vslConfig'
+import { HOME_FAQS } from '@/data/homeFaqs'
 import {
   getSiteSettings,
-  getAllShopItems,
   getAllSpaces,
   getFeaturedTestimonials,
 } from '@/sanity/lib/queries'
@@ -36,20 +35,23 @@ export const metadata: Metadata = pageMetadata({
 })
 
 export default async function HomePage() {
-  const [settings, products, spaces, testimonials] = await Promise.all([
+  const [settings, spaces, testimonials] = await Promise.all([
     getSiteSettings().catch(() => null),
-    getAllShopItems().catch(() => []),
     getAllSpaces().catch(() => []),
     getFeaturedTestimonials().catch(() => []),
   ])
 
+  // Order follows the questions a paid visitor has: right place? trustworthy? does it work?
+  // for my kind of room? how much? what happens next? last doubts, then reviews and the ask.
+  // The shop stays in the menu; it is off this page so paid visitors see an installer, not a store.
   return (
     <>
       <ScrollToTopOnMount />
       <Hero />
       <div data-home-reveal><BrandScroller logos={settings?.brandLogos} /></div>
+      {/* Echo is invisible, so hearing the before and after is the fastest proof it works. */}
+      <div data-home-reveal><HearTheDifference /></div>
       <div data-home-reveal><Spaces spaces={spaces} /></div>
-      {/* After visitors see we handle their kind of space: what it costs. Before the shop, so the page reads as a service first. */}
       <HomeEstimator />
       <div data-home-reveal>
         <LazyInteractiveVSL
@@ -57,12 +59,17 @@ export default async function HomePage() {
           pageLocation="/"
         />
       </div>
-      <div data-home-reveal><HearTheDifference /></div>
       <div data-home-reveal><ProcessSteps /></div>
+      <div data-home-reveal>
+        <FAQ
+          items={HOME_FAQS}
+          title="Questions people ask us"
+          subtitle="The ones we hear most, answered straight."
+          showLabel={false}
+        />
+      </div>
       <div data-home-reveal><Testimonials testimonials={testimonials} /></div>
-      <div data-home-reveal><ProductsGrid products={products} /></div>
-      <div data-home-reveal><FAQ showLabel={false} /></div>
-      <div data-home-reveal><ContactCTA showBadge={false} /></div>
+      <div data-home-reveal><ContactCTA showBadge={false} variant="home" /></div>
     </>
   )
 }
