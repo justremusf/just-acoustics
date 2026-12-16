@@ -244,7 +244,7 @@ export async function getSiteSettings() {
     return await client.fetch(`
       *[_type == "siteSettings" && !(_id in path("drafts.**"))][0] {
         phone, whatsapp, email, address, socialLinks, brandLogos, googleReviewLink,
-        shopPage
+        shopPage, homepageBeforeAfterVideos
       }
     `)
   } catch (error) {
