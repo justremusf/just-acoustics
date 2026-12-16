@@ -1,8 +1,8 @@
 export const beforeAfterVideos = [
-  { id: 'elim', title: 'Elim' },
-  { id: 'techcov', title: 'Techcov' },
-  { id: 'cafe', title: 'Café' },
-  { id: 'capital-asia-blue-room', title: 'Capital Asia Blue Room' },
+  { id: 'elim', title: 'Elim', label: 'Church Meeting Room' },
+  { id: 'techcov', title: 'Techcov', label: 'Office Space' },
+  { id: 'cafe', title: 'Café', label: 'Restaurant / Café' },
+  { id: 'capital-asia-blue-room', title: 'Capital Asia Blue Room', label: 'Meeting Room' },
 ] as const
 
 export type BeforeAfterVideo = (typeof beforeAfterVideos)[number]

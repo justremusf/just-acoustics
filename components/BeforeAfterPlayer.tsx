@@ -115,14 +115,14 @@ export default function BeforeAfterPlayer({
   const progress = duration > 0 ? time / duration : 0
 
   return (
-    <article aria-label={clip.title} className="w-[86%] shrink-0 snap-start md:w-full">
+    <article aria-label={clip.label} className="w-[86%] shrink-0 snap-start md:w-full">
       <div
         ref={playerRef}
         className="relative isolate mx-auto aspect-[9/16] max-h-[65svh] overflow-hidden rounded-[24px] bg-black shadow-lg md:max-h-[550px] [&:fullscreen]:max-h-none [&:fullscreen]:rounded-none"
       >
         <video
           ref={videoRef}
-          aria-label={`${clip.title} before and after treatment`}
+          aria-label={`${clip.label} before and after treatment`}
           className="absolute inset-0 h-full w-full object-contain"
           poster={`/assets/before-after/${clip.id}.webp`}
           playsInline
@@ -191,7 +191,7 @@ export default function BeforeAfterPlayer({
           />
         )}
       </div>
-      <h3 className="mt-3 text-center text-lg font-medium text-[var(--color-dark-100)]">{clip.title}</h3>
+      <h3 className="mt-3 text-center text-lg font-medium text-[var(--color-dark-100)]">{clip.label}</h3>
     </article>
   )
 }
