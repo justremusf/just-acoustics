@@ -11,6 +11,20 @@ import { capturePostHogEvent } from '@/lib/sitePostHog'
 
 const controlClass = 'inline-flex size-11 items-center justify-center rounded-[14px] border border-white/20 bg-black/40 text-white backdrop-blur-xl hover:bg-black/60 focus-visible:outline-2 focus-visible:outline-[var(--color-brand-orange)]'
 
+function loadVideo(video: HTMLVideoElement, fullSrc: string, lightSrc: string) {
+  if (video.hasAttribute('src')) return
+
+  const { connection } = navigator as Navigator & {
+    connection?: { saveData?: boolean; effectiveType?: string; downlink?: number }
+  }
+  const compactScreen = window.matchMedia('(max-width: 767px)').matches
+  const limitedConnection = connection?.saveData
+    || ['slow-2g', '2g', '3g'].includes(connection?.effectiveType ?? '')
+    || (connection?.downlink ?? Infinity) <= 2
+  // Both files contain the original audio, so unmuting never reloads the clip.
+  video.src = compactScreen || limitedConnection ? lightSrc : fullSrc
+}
+
 function timeLabel(seconds: number) {
   const total = Math.floor(seconds)
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`
@@ -33,7 +47,8 @@ export default function BeforeAfterPlayer({
   const [failed, setFailed] = useState(false)
   const [time, setTime] = useState(0)
   const [duration, setDuration] = useState(0)
-  const src = mediaUrl(`/media/before-after/${clip.id}.mp4`)
+  const fullSrc = mediaUrl(`/media/before-after/${clip.id}.mp4`)
+  const lightSrc = mediaUrl(`/media/before-after/${clip.id}-light.mp4`)
 
   useEffect(() => {
     const frame = frameRef.current
@@ -48,20 +63,20 @@ export default function BeforeAfterPlayer({
         return
       }
       if (hasInteracted.current || reducedMotion.matches || video.error) return
-      if (!video.src) video.src = src
+      loadVideo(video, fullSrc, lightSrc)
       video.defaultMuted = true
       video.muted = true
       void video.play().catch(() => {})
     }, { threshold: 0.55 })
     observer.observe(frame)
     return () => observer.disconnect()
-  }, [src])
+  }, [fullSrc, lightSrc])
 
   function playVideo(withAudio: boolean) {
     const video = videoRef.current
     if (!video) return
     hasInteracted.current = true
-    if (!video.src) video.src = src
+    loadVideo(video, fullSrc, lightSrc)
     if (video.error) {
       setFailed(false)
       video.load()
