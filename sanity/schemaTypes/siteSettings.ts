@@ -1,4 +1,5 @@
 import { defineField, defineType } from 'sanity'
+import { beforeAfterVideos } from '@/data/beforeAfterVideos'
 
 export default defineType({
   name: 'siteSettings',
@@ -56,6 +57,22 @@ export default defineType({
       title: 'Google Review Link',
       type: 'url',
       description: 'Link to your Google Business reviews',
+    }),
+    defineField({
+      name: 'homepageBeforeAfterVideos',
+      title: 'Homepage Before & After Videos',
+      type: 'array',
+      of: [{
+        type: 'string',
+        options: { list: beforeAfterVideos.map(({ id, title }) => ({ title, value: id })) },
+      }],
+      description: 'Choose three videos in display order. Leave blank to show Elim, Techcov and Café.',
+      options: { sortable: true },
+      validation: (rule) => rule.unique().length(3).custom((videos) =>
+        !videos || videos.every((id) => beforeAfterVideos.some((video) => video.id === id))
+          ? true
+          : 'Choose videos from the available list.'
+      ),
     }),
     defineField({
       name: 'shopPage',

@@ -57,7 +57,7 @@ export default async function HomePage() {
           pageLocation="/"
         />
       </div>
-      <div data-home-reveal><HearTheDifference /></div>
+      <div data-home-reveal><HearTheDifference selection={settings?.homepageBeforeAfterVideos} /></div>
       <div data-home-reveal><ProcessSteps /></div>
       <div data-home-reveal><Testimonials testimonials={testimonials} /></div>
       <div data-home-reveal><ProductsGrid products={products} /></div>
