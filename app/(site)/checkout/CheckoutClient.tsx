@@ -25,6 +25,7 @@ import { useCart, type CartItem } from "@/components/cart/CartContext";
 import CheckoutHelp from "@/components/checkout/CheckoutHelp";
 import CheckoutSteps from "@/components/checkout/CheckoutSteps";
 import InstallationEnquiry from "@/components/cart/InstallationEnquiry";
+import { capturePostHogEvent } from "@/lib/sitePostHog";
 import { trackEvent } from "@/components/analytics/trackEvent";
 import { getAttributionEventParams } from "@/lib/tallyAttribution";
 import {
@@ -384,6 +385,11 @@ export default function CheckoutClient() {
         // Clearing the cart after payment is a convenience only.
       }
 
+      capturePostHogEvent("order_placed", {
+        item_count: itemCount,
+        value: typeof body.total === "number" ? body.total : total,
+        currency: "SGD",
+      }, { uuid: request.current.id, send_instantly: true });
       setPlaced(true);
       window.location.assign(body.orderUrl);
     } catch (error) {

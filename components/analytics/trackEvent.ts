@@ -1,7 +1,7 @@
 'use client'
 
 import { track as vercelTrack } from '@vercel/analytics'
-import posthog from 'posthog-js'
+import { capturePostHogEvent } from '@/lib/sitePostHog'
 import { readAnalyticsConsent } from '@/lib/analyticsConsent'
 import { trackFirstPartyEvent, type InsightProperties } from '@/lib/insights/client'
 import { recordProductView } from '@/lib/whatsappContext'
@@ -14,6 +14,7 @@ import { recordProductView } from '@/lib/whatsappContext'
  * - First-party insights          once the visitor is not in an undecided opt-in region
  * - Google Ads conversion         only when ad cookies are allowed and a label env var is set
  * - Meta pixel                    only when ad cookies are allowed
+ * - PostHog                       consent-gated, with allowlisted conversion properties
  * - Microsoft Clarity             whenever Clarity has loaded (it only loads with analytics consent)
  */
 
@@ -154,10 +155,7 @@ export function trackEvent(eventName: string, params: object = {}, deliveryOptio
     } catch {
       // Vercel Analytics must never break the page.
     }
-    // link_url can carry a contact address or phone number, so it stays out of PostHog events.
-    const posthogProps = flatProps(eventParams)
-    delete posthogProps.link_url
-    posthog.capture(eventName, posthogProps)
+    capturePostHogEvent(eventName, eventParams)
   }
 
   let gaAccepted = false

@@ -1,22 +1,18 @@
 import type { NextConfig } from 'next'
 import mediaCdn from './lib/mediaCdn.json'
 
-// Proxy PostHog through our own domain, to the region in NEXT_PUBLIC_POSTHOG_HOST: us.i.posthog.com or eu.i.posthog.com
-const posthogApiHost = new URL(process.env.NEXT_PUBLIC_POSTHOG_HOST || 'https://us.i.posthog.com').hostname
-const posthogAssetHost = posthogApiHost.replace('.i.posthog.com', '-assets.i.posthog.com')
-
 const securityHeaders = [
   {
     key: 'Content-Security-Policy',
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://connect.facebook.net https://va.vercel-scripts.com https://vercel.live https://tally.so https://www.clarity.ms https://*.clarity.ms",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://connect.facebook.net https://va.vercel-scripts.com https://vercel.live https://tally.so https://www.clarity.ms https://*.clarity.ms https://us-assets.i.posthog.com",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "img-src 'self' data: blob: https://cdn.sanity.io https://i.ytimg.com https://www.googletagmanager.com https://*.google-analytics.com https://www.google-analytics.com https://www.google.com https://www.google.com.sg https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://www.facebook.com https://*.clarity.ms https://c.bing.com https://ad.doubleclick.net",
       "font-src 'self' data: https://fonts.gstatic.com",
-      "connect-src 'self' https://vitals.vercel-insights.com https://*.vercel-insights.com https://va.vercel-scripts.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.google.com https://www.google.com.sg https://www.googleadservices.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://pagead2.googlesyndication.com https://www.facebook.com https://connect.facebook.net https://cdn.sanity.io https://*.api.sanity.io https://tally.so https://*.clarity.ms https://analytics.google.com https://ad.doubleclick.net",
-      "media-src 'self' blob: https://cdn.sanity.io",
+      "connect-src 'self' https://vitals.vercel-insights.com https://*.vercel-insights.com https://va.vercel-scripts.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.google.com https://www.google.com.sg https://www.googleadservices.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://pagead2.googlesyndication.com https://www.facebook.com https://connect.facebook.net https://cdn.sanity.io https://*.api.sanity.io https://tally.so https://*.clarity.ms https://analytics.google.com https://ad.doubleclick.net https://us.i.posthog.com https://us-assets.i.posthog.com",
       "worker-src 'self' blob:",
+      "media-src 'self' blob: https://cdn.sanity.io",
       "frame-src 'self' https://tally.so https://www.googletagmanager.com https://td.doubleclick.net https://www.youtube.com https://www.youtube-nocookie.com https://www.facebook.com",
       "frame-ancestors 'self'",
       "form-action 'self' https://tally.so https://www.facebook.com",
@@ -50,15 +46,6 @@ const nextConfig: NextConfig = {
   // ESLint runs explicitly via `npm run check`; avoid Next 15's legacy ESLint bridge.
   eslint: {
     ignoreDuringBuilds: true,
-  },
-  // Required to support PostHog trailing slash API requests
-  skipTrailingSlashRedirect: true,
-  async rewrites() {
-    return [
-      { source: '/ingest/static/:path*', destination: `https://${posthogAssetHost}/static/:path*` },
-      { source: '/ingest/array/:path*', destination: `https://${posthogAssetHost}/array/:path*` },
-      { source: '/ingest/:path*', destination: `https://${posthogApiHost}/:path*` },
-    ]
   },
   async redirects() {
     return [

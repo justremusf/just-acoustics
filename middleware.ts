@@ -25,6 +25,6 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  // Pages only: skip static files, images, API routes, the PostHog proxy and the Sanity studio.
-  matcher: ['/((?!_next/|api/|ingest/|studio|favicon.ico|robots.txt|sitemap.xml|assets/|media/|.*\\.[a-zA-Z0-9]+$).*)'],
+  // Pages only: skip static files, images, API routes and the Sanity studio.
+  matcher: ['/((?!_next/|api/|studio|favicon.ico|robots.txt|sitemap.xml|assets/|media/|.*\\.[a-zA-Z0-9]+$).*)'],
 }
