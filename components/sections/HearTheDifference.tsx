@@ -23,11 +23,12 @@ export default function HearTheDifference({ selection }: { selection?: unknown }
         <div className="mb-8 max-w-[700px] md:mb-12">
           <h2 className="home-heading text-[var(--color-dark-100)]">Listen to the results yourself</h2>
           <p className="mt-5 max-w-[52ch] text-[15px] leading-7 text-[var(--color-gray-100)] sm:text-base">
-            Turn on the sound to hear the difference before and after treatment.
+            <span className="md:hidden">Swipe to browse. Tap play to hear the before and after.</span>
+            <span className="hidden md:inline">Press play to hear the difference before and after treatment.</span>
           </p>
         </div>
 
-        <div className="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-3 md:grid md:grid-cols-3 md:gap-5 md:overflow-visible md:pb-0">
+        <div className="flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain pb-3 md:grid md:grid-cols-3 md:gap-5 md:overflow-visible md:pb-0">
           {videos.map((video) => (
             <BeforeAfterPlayer key={video.id} clip={video} onAudio={muteOtherVideos} />
           ))}
