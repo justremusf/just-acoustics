@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage() {
             <li>Information about your space and acoustic needs</li>
             <li>Photos or files you choose to share with us</li>
           </ul>
-          <p>We also collect anonymised usage data via Google Analytics to improve the website.</p>
+          <p>We use Google Analytics and PostHog to understand how people use the website. PostHog records visits, interactions and conversion events under a randomly generated browser identifier. We use heatmaps and masked session recordings to see where visitors get stuck. We exclude form contents, private order links and customer contact details from PostHog.</p>
           <h2>2. How We Use Your Data</h2>
           <ul>
             <li>To respond to your enquiry and provide consultation</li>

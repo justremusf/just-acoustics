@@ -53,6 +53,16 @@ export default function CookiePolicyPage() {
                 <td>Up to 1 year</td>
               </tr>
               <tr>
+                <td>PostHog browser storage</td>
+                <td>Remembers an anonymous browser ID and session state for website analytics and masked replay</td>
+                <td>Until cleared in browser settings or disabled here</td>
+              </tr>
+              <tr>
+                <td>ja_posthog_opt_out</td>
+                <td>Remembers when you turn off PostHog on this browser</td>
+                <td>1 year</td>
+              </tr>
+              <tr>
                 <td>_gcl_*</td>
                 <td>Google Ads, measures which ads lead to enquiries (advertising)</td>
                 <td>90 days</td>
@@ -76,6 +86,7 @@ export default function CookiePolicyPage() {
           </table>
           <h2>Managing cookies</h2>
           <p>In Singapore and most countries, cookies are on by default and you can turn advertising cookies off at any time using the setting at the top of this page. In the EU, UK and Switzerland, advertising cookies are only used if you accept them.</p>
+          <p>Use the PostHog setting above to turn off PostHog analytics, heatmaps and replay. In the EU, UK and Switzerland, PostHog only starts after you choose to allow all cookies.</p>
           <p>You can also control cookies through your browser settings. Turning cookies off will not affect your ability to use this website.</p>
           <h2>Contact</h2>
           <p>Questions? Email <TrackedAnchor href="mailto:info@justacoustics.co">info@justacoustics.co</TrackedAnchor>.</p>

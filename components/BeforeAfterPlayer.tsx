@@ -7,6 +7,7 @@ import { FullscreenIcon, SpeakerIcon } from '@/components/vsl/VSLControls'
 import VSLProgressTracker from '@/components/VSLProgressTracker'
 import type { BeforeAfterVideo } from '@/data/beforeAfterVideos'
 import { mediaUrl } from '@/lib/media'
+import { capturePostHogEvent } from '@/lib/sitePostHog'
 
 const controlClass = 'inline-flex size-11 items-center justify-center rounded-[14px] border border-white/20 bg-black/40 text-white backdrop-blur-xl hover:bg-black/60 focus-visible:outline-2 focus-visible:outline-[var(--color-brand-orange)]'
 
@@ -72,7 +73,13 @@ export default function BeforeAfterPlayer({
       hasPlayedWithAudio.current = true
     }
     if (video.ended) video.currentTime = 0
-    void video.play().catch(() => setPlaying(false))
+    void video.play().then(() => {
+      capturePostHogEvent('comparison_video_played', {
+        clip_id: clip.id,
+        method: withAudio ? 'audio' : 'muted',
+        page_path: window.location.pathname,
+      })
+    }).catch(() => setPlaying(false))
   }
 
   function togglePlayback() {
