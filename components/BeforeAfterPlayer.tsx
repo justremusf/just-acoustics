@@ -153,6 +153,7 @@ export default function BeforeAfterPlayer({
             showCheckpoints={false}
             progress={progress}
             progressFillRef={progressRef}
+            sliderClassName="after:absolute after:inset-x-0 after:top-0 after:h-6 after:content-['']"
             elapsedLabel={timeLabel(time)}
             totalLabel={timeLabel(duration)}
             onSeek={(fraction) => {
@@ -161,7 +162,7 @@ export default function BeforeAfterPlayer({
           />
         )}
 
-        <div className="absolute inset-x-3 top-5 z-30 flex justify-between">
+        <div className="absolute inset-x-3 top-7 z-30 flex justify-between">
           <button type="button" className={controlClass} onClick={togglePlayback} aria-label={playing ? 'Pause video' : 'Play video'}>
             {playing ? <Pause size={18} aria-hidden="true" /> : <Play size={18} aria-hidden="true" />}
           </button>

@@ -10,6 +10,7 @@ type VSLProgressTrackerProps = {
   showCheckpoints?: boolean
   showProgressFill?: boolean
   progressFillRef?: RefObject<HTMLDivElement | null>
+  sliderClassName?: string
 }
 
 const progressFillStyle = {
@@ -25,6 +26,7 @@ export default function VSLProgressTracker({
   showCheckpoints = true,
   showProgressFill = true,
   progressFillRef,
+  sliderClassName = '',
 }: VSLProgressTrackerProps) {
   const safeProgress = Math.min(Math.max(progress, 0), 1)
   const handleSeek = (clientX: number, track: HTMLDivElement) => {
@@ -36,7 +38,7 @@ export default function VSLProgressTracker({
   return (
     <div className="absolute inset-x-0 top-0 z-40 px-0">
       <div
-        className="group relative h-2 cursor-pointer touch-none overflow-visible rounded-t-[24px] bg-black/24 shadow-[0_12px_30px_rgba(0,0,0,0.18)] backdrop-blur-xl sm:h-2.5"
+        className={`group relative h-2 cursor-pointer touch-none overflow-visible rounded-t-[24px] bg-black/24 shadow-[0_12px_30px_rgba(0,0,0,0.18)] backdrop-blur-xl sm:h-2.5 ${sliderClassName}`}
         role="slider"
         aria-label="Video progress"
         aria-valuemin={0}
