@@ -1,3 +1,4 @@
+import { DELIVERY_CENTS } from '@/lib/paymentCopy'
 import { NextRequest, NextResponse, after } from 'next/server'
 import { getShopItemBySlug } from '@/sanity/lib/queries'
 import { checkoutSchema, priceOrderItem, type OrderItem } from '@/lib/orders/validation'
@@ -22,6 +23,10 @@ export async function POST(req: NextRequest) {
   // A retry of the same checkout must come from the same customer before the private order link is returned.
   if (order && order.customer?.email?.toLowerCase() !== customer.email.toLowerCase()) return fail('This checkout has changed. Please refresh and try again.', 409)
   if (!order) {
+    // Older tabs showed a different fee. Preserve retries of previously saved orders.
+    if (parsed.data.deliveryCents !== DELIVERY_CENTS) {
+      return fail('The delivery fee has changed. Refresh this page to review the new total before paying.', 409)
+    }
     // New orders send emails to the address given, so limit how many one visitor or one address can create.
     if (!(await withinRateLimit('checkout-ip', clientIp(req), 10, 60)) || !(await withinRateLimit('checkout-email', customer.email, 5, 60))) {
       return fail('Too many orders in a short time. Please wait a little or WhatsApp us.', 429)

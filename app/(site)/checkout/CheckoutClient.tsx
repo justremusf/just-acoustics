@@ -37,6 +37,7 @@ import {
   type CheckoutFields,
 } from "@/lib/checkout";
 import {
+  DELIVERY_CENTS,
   DELIVERY_DISCLOSURE,
   DELIVERY_FEE,
   JUST_ACOUSTICS_WHATSAPP_URL,
@@ -362,7 +363,7 @@ export default function CheckoutClient() {
         headers: { "Content-Type": "application/json" },
         signal: controller.signal,
         // Attribution (utm_*, gclid, lead_ref…) rides alongside, outside the idempotency snapshot.
-        body: JSON.stringify({ ...payload, requestId: request.current.id, attribution: getAttributionEventParams() }),
+        body: JSON.stringify({ ...payload, deliveryCents: DELIVERY_CENTS, requestId: request.current.id, attribution: getAttributionEventParams() }),
       });
       const body = await response.json().catch(() => null);
 

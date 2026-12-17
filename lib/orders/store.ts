@@ -1,3 +1,4 @@
+import { DELIVERY_CENTS } from '../paymentCopy'
 import { neon } from '@neondatabase/serverless'
 import { createHash, randomBytes, randomUUID } from 'node:crypto'
 import type { Customer, OrderItem } from './validation'
@@ -16,7 +17,7 @@ export async function saveOrder(requestId: string, hash: string, customer: Custo
   const id = randomUUID(), token = randomBytes(32).toString('hex')
   const reference = `JA-${new Date().toISOString().slice(2,10).replaceAll('-','')}-${randomBytes(4).toString('hex').toUpperCase()}`
   await sql()`INSERT INTO ja_orders (id,request_id,request_hash,reference,token,customer,items,subtotal_cents,delivery_cents,total_cents)
-    VALUES (${id},${requestId},${hash},${reference},${token},${JSON.stringify(customer)}::jsonb,${JSON.stringify(items)}::jsonb,${subtotal},5000,${subtotal+5000}) ON CONFLICT (request_id) DO NOTHING`
+    VALUES (${id},${requestId},${hash},${reference},${token},${JSON.stringify(customer)}::jsonb,${JSON.stringify(items)}::jsonb,${subtotal},${DELIVERY_CENTS},${subtotal+DELIVERY_CENTS}) ON CONFLICT (request_id) DO NOTHING`
   const order = (await findRequest(requestId))!
   if (order.request_hash !== hash) throw new Error('This checkout has changed. Please reload and try again.')
   return order

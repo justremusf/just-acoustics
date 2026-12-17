@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 import Image from "@/components/ui/Image";
 import Link from "next/link";
+import { DELIVERY_DISCLOSURE } from "@/lib/paymentCopy";
 import {
   LockKeyhole,
   Minus,
@@ -478,7 +479,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
               <div className="flex items-end justify-between gap-4">
                 <div>
                   <p className="m-0 max-w-[240px] text-sm leading-6 text-[var(--color-gray-100)]">
-                    Add delivery details next, then pay by PayNow. S$50 flat-rate islandwide delivery is added after your address.
+                    Add delivery details next, then pay by PayNow. {DELIVERY_DISCLOSURE}
                   </p>
                 </div>
                 <div className="text-right">

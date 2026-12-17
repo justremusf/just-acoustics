@@ -23,13 +23,14 @@ config({path:'.env.local',quiet:true});
   await page.screenshot({path:'docs/order-flow/checkout-mobile.png',fullPage:true});
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),390);
   assert.equal(await page.locator('section.home-shell').evaluate(e=>getComputedStyle(e).opacity),'1');
+  await page.getByRole('button',{name:'Continue to PayNow · $175',exact:true}).waitFor();
   if(process.env.ORDERS_SMOKE_ONLY==='1'){
    await page.setViewportSize({width:1280,height:1100});await page.screenshot({path:'docs/order-flow/checkout-desktop.png'});
-   console.log('PASS: live colour selection, cart, S$50 address calculation, installation enquiry and mobile layout. No order submitted.');return;
+   console.log('PASS: live colour selection, cart, S$75 address calculation, installation enquiry and mobile layout. No order submitted.');return;
   }
   if(base!=='http://localhost:3344')throw new Error('Full submission tests must use the local test server.');
   const submitted=page.waitForResponse(r=>r.url().endsWith('/api/cart-checkout')&&r.request().method()==='POST');
-  await page.getByRole('button',{name:'Continue to PayNow · $150',exact:true}).click();
+  await page.getByRole('button',{name:'Continue to PayNow · $175',exact:true}).click();
   const response=await submitted;const body=await response.json();assert.equal(response.status(),200,JSON.stringify(body));reference=body.paymentReference;
   const payload=response.request().postDataJSON();
   await page.waitForURL(base+'/orders/'+reference);
@@ -38,10 +39,10 @@ config({path:'.env.local',quiet:true});
   const duplicate=await context.request.post(base+'/api/cart-checkout',{data:payload});assert.equal(duplicate.status(),200);assert.equal((await duplicate.json()).paymentReference,reference);
   const tampered=structuredClone(payload);tampered.requestId=crypto.randomUUID();tampered.items[0].unitPrice=1;
   assert.equal((await context.request.post(base+'/api/cart-checkout',{data:tampered})).status(),400);
-  const status=await context.request.get(base+'/api/orders/'+reference);assert.equal(status.status(),200);assert.equal((await status.json()).total,150);
+  const status=await context.request.get(base+'/api/orders/'+reference);assert.equal(status.status(),200);assert.equal((await status.json()).total,175);
   const anonymous=await browser.newContext();assert.equal((await anonymous.request.get(base+'/api/orders/'+reference)).status(),404);await anonymous.close();
   assert.ok(!page.url().includes(body.orderUrl.split('/').pop()));
-  console.log('PASS: real product colour → cart → address adds S$50 → saved order → payment page; duplicate POST; server price rejection; cookie access; mobile width; installation selections. Payment emails addressed only to Resend test recipient.');
+  console.log('PASS: real product colour → cart → address adds S$75 → saved order → payment page; duplicate POST; server price rejection; cookie access; mobile width; installation selections. Payment emails addressed only to Resend test recipient.');
  }finally{
   await browser.close();
   if(reference){const db=neon(process.env.DATABASE_URL);const rows=await db`SELECT id FROM ja_orders WHERE reference=${reference} AND customer->>'email'='delivered@resend.dev'`;for(const row of rows){await db`DELETE FROM ja_order_emails WHERE order_id=${row.id}`;await db`DELETE FROM ja_orders WHERE id=${row.id}`;}console.log('Test order removed.');}

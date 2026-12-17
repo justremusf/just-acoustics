@@ -3,7 +3,7 @@
 ## Customer contract
 
 - Supply-only product pricing, validated against the shared catalogue on the server.
-- S$50 delivery once per order, added after a valid Singapore address and six-digit postal code. No GST added (business is not GST registered).
+- S$75 delivery once per order, added after a valid Singapore address and six-digit postal code. No GST added (business is not GST registered).
 - Made to order; standard lead time is 4 to 6 weeks from payment confirmation to delivery (matches the site-wide copy from 3 October).
 - Sales follow-up within one business day after confirmation, address confirmation and progress updates.
 - Installation is a separate WhatsApp enquiry with cart/order selections prefilled. The customer reviews and sends the message; no installation price or automatic booking.

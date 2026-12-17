@@ -17,7 +17,7 @@ export const selectionSchema = z.object({
   packageId: z.string().max(100).optional(), quantity: z.number().int().min(1).max(500), customPrint: z.boolean(),
 })
 export const checkoutSchema = z.object({
-  requestId: z.uuid(), customer: customerSchema,
+  requestId: z.uuid(), deliveryCents: z.number().int().optional(), customer: customerSchema,
   items: z.array(z.object({slug: z.string().min(1).max(200), quantity: z.number().int().min(1).max(500), selection: selectionSchema,
     unitPrice: z.number().nonnegative(), options: z.array(z.object({label: z.string().max(200), value: z.string().max(500).optional()})).max(20).optional(),
   })).min(1).max(50),

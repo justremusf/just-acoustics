@@ -1,5 +1,6 @@
-export const DELIVERY_FEE = 50
-export const DELIVERY_DISCLOSURE = 'S$50 flat-rate islandwide delivery, added after you enter your address.'
+export const DELIVERY_FEE = 75
+export const DELIVERY_CENTS = DELIVERY_FEE * 100
+export const DELIVERY_DISCLOSURE = `S$${DELIVERY_FEE} flat-rate islandwide delivery, added after you enter your address.`
 export const ORDER_LEAD_TIME = 'Made to order. Standard lead time is 4 to 6 weeks from payment confirmation to delivery.'
 export const ORDER_FOLLOW_UP = 'Our sales team will reach out within one business day of order confirmation to confirm your delivery address and keep you updated on progress.'
 export const PAYNOW_INSTRUCTIONS = 'Pay the exact total and include your order reference in your banking app. Save the QR to import it from your photo library, or scan it using another device.'
