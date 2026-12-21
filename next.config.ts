@@ -92,8 +92,25 @@ const nextConfig: NextConfig = {
       { source: '/blog/wall-panels-vs-ceiling-panels-studio-acoustic-treatment', destination: '/blog/ceiling-panels-vs-wall-panels-acoustic-treatment-singapore', permanent: true },
     ]
   },
+  async rewrites() {
+    return [
+      // Unlisted Flexi catalogue for inbound leads (static file, not in the sitemap or nav).
+      { source: '/flexi-catalogue', destination: '/flexi-catalogue/index.html' },
+    ]
+  },
   async headers() {
     return [
+      {
+        source: '/flexi-catalogue/:path*',
+        headers: [
+          { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
+          { key: 'Cache-Control', value: 'public, max-age=3600' },
+        ],
+      },
+      {
+        source: '/flexi-catalogue',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
       {
         source: '/media/:path*',
         headers: [
