@@ -59,6 +59,32 @@ The server HTML always has the generic text (or the lander's own text). The cont
 - **Orders:** `CheckoutClient` sends an `attribution` object with the checkout POST.
 - **Every event:** contact clicks and `generate_lead` carry them as params.
 
+## Tracked links (21 Dec 2026)
+
+Every link we put anywhere outside the website carries UTM tags, so each lead says where it came from. For WhatsApp, link to **`/wa`**, never to `wa.me` directly: `/wa` stores the tags, fires `whatsapp_click` (`source: wa_redirect`) and opens WhatsApp with the lead-source block in the message. `?text=` replaces the opening sentence. Page: `app/wa/`.
+
+The CRM label each tag set gets comes from `JA Assistant/crm/evidence.py` `lead_source` (and `tally_intake.py`, kept in step).
+
+| Where | Link | CRM label |
+|---|---|---|
+| Google Business Profile, website | `https://www.justacoustics.co/?utm_source=google_maps&utm_medium=organic&utm_campaign=gbp` | Google Maps |
+| Google Business Profile, appointment / booking link | `https://www.justacoustics.co/wa?utm_source=google_maps&utm_medium=organic&utm_campaign=gbp_whatsapp` | Google Maps |
+| Google Business Profile, post buttons | `https://www.justacoustics.co/?utm_source=google_maps&utm_medium=organic&utm_campaign=gbp_post` | Google Maps |
+| Instagram bio | `https://www.justacoustics.co/link?utm_source=instagram&utm_medium=social&utm_campaign=bio` | Organic Socials |
+| Instagram story / DM reply link | `https://www.justacoustics.co/wa?utm_source=instagram&utm_medium=social&utm_campaign=story` | Organic Socials |
+| Facebook page, website | `https://www.justacoustics.co/?utm_source=facebook&utm_medium=social&utm_campaign=page` | Organic Socials |
+| Facebook page, WhatsApp button / posts | `https://www.justacoustics.co/wa?utm_source=facebook&utm_medium=social&utm_campaign=page` | Organic Socials |
+| TikTok / YouTube / LinkedIn bio | `https://www.justacoustics.co/link?utm_source=tiktok&utm_medium=social&utm_campaign=bio` (swap the source) | Organic Socials |
+| Carousell listings | `https://www.justacoustics.co/wa?utm_source=carousell&utm_medium=marketplace&utm_campaign=listing` | Carousell |
+| Email signature (all 3 inboxes) | `https://www.justacoustics.co/wa?utm_source=email&utm_medium=email&utm_campaign=signature` | Email |
+| Quote / invoice PDF footer, Flexi catalogue | `https://www.justacoustics.co/wa?utm_source=catalogue&utm_medium=referral&utm_campaign=pdf` | External Referral (forwarded copies) |
+| Business card / van sticker / flyer QR | `https://www.justacoustics.co/wa?utm_source=offline&utm_medium=qr&utm_campaign=van` (`card`, `flyer`) | Offline |
+| Partner / ID referral link | `https://www.justacoustics.co/wa?utm_source=partner&utm_medium=partner&utm_campaign=<partner-name>` | Partner |
+| Google Ads | auto-tagging (`gclid`) + final URL suffix with `utm_source=google&utm_medium=cpc` | Google Search |
+| ChatGPT and other AI answers | ChatGPT adds `utm_source=chatgpt.com` itself; the referrer covers the rest | AI Search |
+
+A WhatsApp lead with no tags at all is tagged from what the client wrote (`crm/sourcetag.py`). If nothing shows and it still reaches a quote, it is assumed Google Search (Remus, 21 Dec 2026: most untracked leads say they searched Google), with "assumed" in the deal history.
+
 ## Owner to-dos (dashboards)
 
 1. **Vercel → Project → Analytics → Enable** (Web Analytics) and **Speed Insights → Enable**, then redeploy. The `<Analytics/>` and `<SpeedInsights/>` components are already in `app/layout.tsx` and render in production builds. "Web Analytics not found" only means the dashboard toggle is off. Custom events (`track()`) appear under Analytics → Events on Pro plans.
