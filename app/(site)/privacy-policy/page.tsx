@@ -16,7 +16,7 @@ export default function PrivacyPolicyPage() {
       <section className="home-shell page-hero-shell flex flex-col gap-5">
         <span className="soft-pill">Legal</span>
         <h1 className="page-title">Privacy Policy</h1>
-        <p className="page-subtitle">Last updated: March 2025</p>
+        <p className="page-subtitle">Last updated: 26 December 2026</p>
       </section>
 
       <section className="home-shell page-hero-shell">
@@ -41,13 +41,14 @@ export default function PrivacyPolicyPage() {
           </ul>
           <h2>3. Data Sharing</h2>
           <p>We do not sell your personal data. We may share data with trusted service providers strictly for the purpose of fulfilling your request.</p>
+          <p>If you reach us through a Google ad and advertising cookies are on, we may tell Google Ads when your enquiry moves forward, such as a site visit or a first payment. We send only the ad click reference, the type of step, its date and, for a payment, the amount. We do not send your name, phone number, email address or messages. You can turn this off for future enquiries in our <Link href="/cookie-policy#settings">cookie settings</Link>.</p>
           <h2>4. Data Retention</h2>
           <p>We retain your data for as long as necessary to fulfil the purposes above, or as required by law.</p>
           <h2>5. Your Rights</h2>
           <p>Under the PDPA, you have the right to access your personal data, correct inaccurate personal data, and withdraw consent for marketing communications at any time.</p>
           <p>To exercise these rights, email <TrackedAnchor href="mailto:info@justacoustics.co">info@justacoustics.co</TrackedAnchor>.</p>
           <h2>6. Cookies</h2>
-          <p>We use cookies for analytics purposes. See our <Link href="/cookie-policy">Cookie Policy</Link> for details.</p>
+          <p>We use cookies for analytics and to measure our advertising. See our <Link href="/cookie-policy">Cookie Policy</Link> for details.</p>
           <h2>7. Contact</h2>
           <p>For privacy-related queries, contact our Data Protection Officer at <TrackedAnchor href="mailto:info@justacoustics.co">info@justacoustics.co</TrackedAnchor>.</p>
         </div>
