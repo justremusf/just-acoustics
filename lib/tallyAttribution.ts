@@ -36,6 +36,10 @@ const UTM_KEYS = [
   'utm_id',
 ] as const
 
+/** Google's own click identifiers. They only leave the browser while ad consent is on. */
+const GOOGLE_AD_PARAMS = ['gclid', 'gbraid', 'wbraid', 'gclsrc', 'gad_source', 'gad_campaignid'] as const
+const URL_KEYS = ['landing_page', 'first_landing_page', 'referrer'] as const
+
 export type AttributionKey = (typeof ATTRIBUTION_KEYS)[number]
 export type Attribution = Partial<Record<AttributionKey, string>> & {
   lead_ref?: string
@@ -62,6 +66,39 @@ function hasPersistentConsent() {
 
 function getConsentState() {
   return readAnalyticsConsent() === 'all' ? 'all' : 'analytics_only'
+}
+
+function withoutGoogleAdParams(value: string) {
+  try {
+    const url = new URL(value)
+    GOOGLE_AD_PARAMS.forEach((key) => url.searchParams.delete(key))
+    return url.toString()
+  } catch {
+    // Not a URL we can clean, so don't pass on something that may still hold a click ID.
+    return /[?&](?:gclid|gbraid|wbraid)=/i.test(value) ? '' : value
+  }
+}
+
+/**
+ * What we hand to WhatsApp and Tally. JA OS reports good leads back to Google Ads by click ID, and treats a click ID
+ * on a lead as permission, so a visitor who hasn't allowed ad cookies must never have one attached.
+ */
+export function attributionForLead(attribution: Attribution, consent = readAnalyticsConsent()): Attribution {
+  if (consent === 'all') return attribution
+  const safe: Attribution = { ...attribution }
+  // Keep the plain source, so the team still sees the lead came from Google.
+  if (!safe.utm_source && (safe.gclid || safe.gbraid || safe.wbraid)) {
+    safe.utm_source = 'google'
+    safe.utm_medium = 'cpc'
+  }
+  delete safe.gclid
+  delete safe.gbraid
+  delete safe.wbraid
+  URL_KEYS.forEach((key) => {
+    const value = safe[key]
+    if (value) safe[key] = withoutGoogleAdParams(value)
+  })
+  return safe
 }
 
 function readStoredAttribution(): Attribution | null {
@@ -225,7 +262,7 @@ export function getAttributionEventParams() {
 
 export function buildUrlWithAttribution(baseUrl: string) {
   const url = new URL(baseUrl, isBrowser() ? window.location.origin : undefined)
-  const attribution = getAttribution()
+  const attribution = attributionForLead(getAttribution())
 
   ATTRIBUTION_KEYS.forEach((key) => {
     const value = attribution[key]
@@ -281,7 +318,7 @@ function leadSourceLines(attribution: Attribution) {
 export function buildWhatsAppUrlWithAttribution(baseUrl: string) {
   const url = new URL(baseUrl)
   const own = (url.searchParams.get('text') || "Hi Just Acoustics, I'd like some advice on acoustic treatment.").replace(LEAD_BLOCK, '')
-  const text = isBrowser() ? `${own}\n\n${leadSourceLines(getAttribution()).join('\n')}` : own
+  const text = isBrowser() ? `${own}\n\n${leadSourceLines(attributionForLead(getAttribution())).join('\n')}` : own
   url.searchParams.delete('text')
   const rest = url.searchParams.toString()
   // encodeURIComponent (%20), not URLSearchParams ("+"), so every WhatsApp client shows spaces.
@@ -290,7 +327,7 @@ export function buildWhatsAppUrlWithAttribution(baseUrl: string) {
 
 export function buildTallyUrlWithAttribution(baseTallyUrl: string) {
   const tallyUrl = new URL(baseTallyUrl)
-  const attribution = getAttribution()
+  const attribution = attributionForLead(getAttribution())
 
   ATTRIBUTION_KEYS.forEach((key) => {
     const value = attribution[key]
